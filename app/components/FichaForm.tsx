@@ -96,7 +96,7 @@ export default function FichaForm() {
     } catch {
       result = {
         success: false,
-        error: "No se ha podido enviar. Mándanos los datos y las fotos por WhatsApp al 670 607 830.",
+        error: "No se ha podido enviar. Mándanos los datos y las fotos por WhatsApp al 687 465 486.",
       };
     }
     if (result.success) {
@@ -293,7 +293,7 @@ export default function FichaForm() {
         {preparando && <p className="mt-2 text-xs text-slate-500">Preparando las fotos…</p>}
         {demasiado && (
           <p role="alert" className="mt-2 text-sm text-red-600">
-            Los archivos suman {formatBytes(pesoTotal)} y el máximo son 4 MB. Quita alguno o mándalo por WhatsApp al 670 607 830.
+            Los archivos suman {formatBytes(pesoTotal)} y el máximo son 4 MB. Quita alguno o mándalo por WhatsApp al 687 465 486.
           </p>
         )}
 

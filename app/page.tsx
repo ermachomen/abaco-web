@@ -578,7 +578,7 @@ export default function Home() {
               </p>
 
               <a
-                href="https://wa.me/34670607830"
+                href="https://wa.me/34687465486"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex items-center gap-3 rounded-xl bg-green-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-green-500/25 transition hover:bg-green-400"

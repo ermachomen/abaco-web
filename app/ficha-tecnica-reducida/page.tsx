@@ -10,7 +10,7 @@ const titulo = "Ficha Técnica Reducida Online · 40 € + IVA en 1 Día";
 const descripcion =
   "Ficha técnica reducida online para matricular un coche importado sin COC: 40 € + IVA, en 1 día laborable, firmada por ingeniero colegiado. Pídela por WhatsApp.";
 
-const waHref = `https://wa.me/34670607830?text=${encodeURIComponent(
+const waHref = `https://wa.me/34687465486?text=${encodeURIComponent(
   "Hola, necesito una ficha técnica reducida. Os envío fotos de la documentación del vehículo.",
 )}`;
 
