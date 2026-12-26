@@ -159,7 +159,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
         </div>
       </section>
 
-      {esPericial && <PeritoFicha zona={`${city.nombre} y provincia de ${city.provincia}`} provincias={[city.provincia]} />}
+      {esPericial && <PeritoFicha titulo={`Empresa de peritaciones con servicio en ${city.nombre} y provincia`} zona={`${city.nombre} y provincia de ${city.provincia}`} provincias={[city.provincia]} />}
 
       {/* ── CONTEXTO LOCAL ── */}
       <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8 lg:py-20">
@@ -315,8 +315,8 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
         <div className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
           <h2 className="text-2xl font-bold tracking-tight">{config.nombre} en otras ciudades</h2>
           <p className="mt-3 text-slate-600">
-            Tenemos landings dedicadas para los principales mercados. ¿Eres de
-            otra provincia? {esPericial ? "Cuéntanos el caso y te decimos si podemos desplazarnos." : "Igualmente trabajamos contigo: el servicio es 100% online."}
+            También trabajamos en estas provincias. ¿Eres de otra?{" "}
+            {esPericial ? "Cuéntanos el caso y te decimos si podemos desplazarnos." : "Igualmente trabajamos contigo: el servicio es 100% online."}
           </p>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {otrasCiudades.map((c) => (

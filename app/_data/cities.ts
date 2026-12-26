@@ -310,17 +310,17 @@ export const CITY_SEO_OVERRIDES: Partial<Record<Servicio, Record<string, { titul
     almeria: {
       "titulo": "Perito en Almería · Peritaciones Judiciales e Informes",
       "h1": "Perito en Almería: peritaciones judiciales e informes periciales",
-      "descripcion": "Perito judicial y de parte en Almería: informes periciales de ingeniería para juicio, seguros y reclamaciones, con ratificación en la vista. Colegiado 1983."
+      "descripcion": "Empresa de peritaciones con servicio en Almería: perito judicial y de parte, informes de ingeniería para juicio, seguros y reclamaciones. Colegiado 1983."
     },
     granada: {
       "titulo": "Perito Judicial en Granada · Informes Periciales Ingeniería",
       "h1": "Perito judicial en Granada: informes periciales de ingeniería",
-      "descripcion": "Perito judicial en Granada: informes periciales de accidentes, incendios, instalaciones y daños para abogados, empresas y particulares. Ratificación en juicio."
+      "descripcion": "Empresa de peritaciones con servicio en Granada: perito judicial, informes de accidentes, incendios, instalaciones y daños. Ratificación en juicio."
     },
     malaga: {
       "titulo": "Perito Judicial en Málaga · Informes Periciales Ingeniería",
       "h1": "Perito judicial en Málaga: informes periciales de ingeniería",
-      "descripcion": "Perito judicial en Málaga y Costa del Sol: informes periciales de accidentes, instalaciones, incendios y daños para abogados, empresas y particulares."
+      "descripcion": "Empresa de peritaciones con servicio en Málaga y Costa del Sol: perito judicial, informes de accidentes, instalaciones, incendios y daños."
     },
   },
   tasaciones: {

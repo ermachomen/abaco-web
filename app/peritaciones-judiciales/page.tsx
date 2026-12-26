@@ -11,7 +11,7 @@ const siteUrl = "https://www.ingenierial.es";
 const path = "/peritaciones-judiciales";
 const titulo = "Peritaciones Judiciales en Almería, Granada y Málaga · Perito";
 const descripcion =
-  "Perito judicial ingeniero en Almería, Granada y Málaga: informes para abogados, empresas y particulares, con ratificación en juicio. Colegiado 1983.";
+  "Empresa de peritaciones con servicio en Almería, Granada y Málaga: perito judicial ingeniero, informes periciales y ratificación en juicio. Colegiado 1983.";
 
 const waHref = `https://wa.me/34687465486?text=${encodeURIComponent(
   "Hola, necesito un informe pericial. Os cuento el caso:",
@@ -233,7 +233,7 @@ export default function PeritacionesJudicialesPage() {
           </div>
         </section>
 
-        <PeritoFicha zona="Provincias de Almería, Granada y Málaga" provincias={["Almería", "Granada", "Málaga"]} />
+        <PeritoFicha titulo="Empresa de peritaciones con servicio en Almería, Granada y Málaga" zona="Provincias de Almería, Granada y Málaga" provincias={["Almería", "Granada", "Málaga"]} />
 
         <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight">Un perito ingeniero para tu procedimiento</h2>
