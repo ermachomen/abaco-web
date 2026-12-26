@@ -3,6 +3,7 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import PeritoFicha from "../components/PeritoFicha";
 import { TELEFONO_PERITACIONES } from "../_data/telefonos";
 import { CITIES } from "../_data/cities";
 
@@ -231,6 +232,8 @@ export default function PeritacionesJudicialesPage() {
             <p className="mt-6 text-sm text-slate-300">¿Tienes una fecha del juzgado? Dínosla lo primero.</p>
           </div>
         </section>
+
+        <PeritoFicha zona="Provincias de Almería, Granada y Málaga" provincias={["Almería", "Granada", "Málaga"]} />
 
         <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight">Un perito ingeniero para tu procedimiento</h2>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ContactForm from "./ContactForm";
 import SiteFooter from "./SiteFooter";
+import PeritoFicha from "./PeritoFicha";
 import { TELEFONO, TELEFONO_PERITACIONES } from "../_data/telefonos";
 import Logo from "./Logo";
 import {
@@ -157,6 +158,8 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
           </div>
         </div>
       </section>
+
+      {esPericial && <PeritoFicha zona={`${city.nombre} y provincia de ${city.provincia}`} provincias={[city.provincia]} />}
 
       {/* ── CONTEXTO LOCAL ── */}
       <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8 lg:py-20">

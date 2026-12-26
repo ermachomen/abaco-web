@@ -50,23 +50,19 @@ export async function sendGuideEmail(formData: FormData) {
           El presupuesto es cerrado.
         </p>
         <p style="margin-top:28px;font-size:12px;color:#94a3b8;">
-          Abaco Ingeniería · Ctra. de Ronda, 293, Entresuelo 2 · 04009 Almería<br/>
+          Abaco Ingeniería<br/>
           Recibes este correo porque lo has solicitado en ingenierial.es.
         </p>
       </div>
     `,
   });
 
-  if (!clientResult.success) {
-    return clientResult;
-  }
-
-  // 2) Notificación interna al despacho (si falla no bloqueamos al cliente:
-  //    la guía ya se ha enviado, solo se pierde el aviso interno)
-  await sendMail({
+  // 2) Aviso interno: sale siempre, también si el envío al cliente ha fallado
+  const enviada = clientResult.success;
+  const aviso = await sendMail({
     to: CONTACT_EMAIL,
     replyTo: email,
-    subject: `Descarga guía licencia: ${nombre}`,
+    subject: enviada ? `Descarga guía licencia: ${nombre}` : `Guía licencia SIN ENVIAR, contestar a mano: ${nombre}`,
     html: `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
         <h2 style="color: #0f172a;">Nuevo lead desde la guía descargable</h2>
@@ -90,5 +86,11 @@ export async function sendGuideEmail(formData: FormData) {
     `,
   });
 
-  return { success: true };
+  if (enviada) return { success: true };
+  return {
+    success: false,
+    error: aviso.success
+      ? "Hemos recibido tu petición, pero el envío automático ha fallado. Te contestaremos por correo."
+      : clientResult.error,
+  };
 }
