@@ -182,7 +182,7 @@ export default function HomologacionCocheUsaPage() {
           <li>· <Link href="/homologacion-coche-importado" className="text-brand-navy underline hover:no-underline">Homologación de coche importado (general UE / no UE)</Link></li>
           <li>· <Link href="/pasar-itv-coche-extranjero" className="text-brand-navy underline hover:no-underline">Pasar la ITV con un coche extranjero</Link></li>
           <li>· <Link href="/homologacion-vehiculo-historico" className="text-brand-navy underline hover:no-underline">Coches USA clásicos: catalogación como histórico</Link></li>
-          <li>· <Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Ficha técnica reducida</Link></li>
+          <li>· <Link href="/ficha-tecnica-reducida" className="text-brand-navy underline hover:no-underline">Ficha técnica reducida online</Link></li>
         </ul>
       </section>
 

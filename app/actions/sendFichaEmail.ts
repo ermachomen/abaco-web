@@ -17,7 +17,7 @@ export async function sendFichaEmail(formData: FormData) {
   const origen      = formData.get("origen") as string;
   const observaciones = formData.get("observaciones") as string;
 
-  if (!nombre || !telefono || !email || !tramite || !marca || !modelo || !vin) {
+  if (!nombre || !telefono || !tramite || !marca || !modelo) {
     return { success: false, error: "Por favor rellena todos los campos obligatorios." };
   }
 
@@ -40,20 +40,20 @@ export async function sendFichaEmail(formData: FormData) {
 
   return sendMail({
     to: CONTACT_EMAIL,
-    replyTo: email,
-    subject: `Nueva solicitud de ficha técnica – ${marca} ${modelo} (${nombre})`,
+    replyTo: email || undefined,
+    subject: `Nueva solicitud de vehículo (${tramite}) – ${marca} ${modelo} (${nombre})`,
     attachments,
     html: `
       <div style="font-family:sans-serif;max-width:640px;margin:0 auto;">
         <h2 style="color:#0f172a;border-bottom:2px solid #0ea5e9;padding-bottom:8px;margin-bottom:20px;">
-          Solicitud de Ficha Técnica Reducida
+          Solicitud de vehículo
         </h2>
 
         <h3 style="color:#0ea5e9;font-size:13px;text-transform:uppercase;letter-spacing:1px;">Solicitante</h3>
         <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
           ${row("Nombre", nombre)}
           ${row("Teléfono", telefono)}
-          ${row("Email", `<a href="mailto:${email}" style="color:#0ea5e9;">${email}</a>`)}
+          ${row("Email", email ? `<a href="mailto:${email}" style="color:#0ea5e9;">${email}</a>` : "")}
         </table>
 
         <h3 style="color:#0ea5e9;font-size:13px;text-transform:uppercase;letter-spacing:1px;">Trámite solicitado</h3>
@@ -67,7 +67,7 @@ export async function sendFichaEmail(formData: FormData) {
           ${row("Modelo", modelo)}
           ${row("Año de fabricación", anio)}
           ${row("Matrícula", matricula)}
-          ${row("VIN / Bastidor", `<span style="font-family:monospace;letter-spacing:1px;">${vin}</span>`)}
+          ${row("VIN / Bastidor", vin ? `<span style="font-family:monospace;letter-spacing:1px;">${vin}</span>` : "")}
           ${row("Cilindrada", cilindrada ? `${cilindrada} cc` : "")}
           ${row("Potencia", potencia ? `${potencia} CV` : "")}
           ${row("País de origen", origen)}

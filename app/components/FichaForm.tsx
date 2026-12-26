@@ -4,15 +4,37 @@ import { useState, useRef, useCallback } from "react";
 import { sendFichaEmail } from "../actions/sendFichaEmail";
 
 const tiposTramite = [
-  "Matriculación de vehículo",
-  "Rehabilitación de vehículo",
+  "Ficha técnica reducida",
+  "Homologación de coche importado",
   "Catalogación como vehículo histórico",
-  "Importación de vehículo",
+  "Reforma de vehículo",
+  "Rehabilitación de vehículo",
   "Otro",
 ];
 
 const MAX_FILES = 10;
-const MAX_SIZE_MB = 10;
+// El servidor admite 4,5 MB por envío; se deja margen para el resto de campos.
+const MAX_TOTAL = 4 * 1024 * 1024;
+const LADO_MAX = 1800;
+
+/** Reduce las fotos del móvil para que quepan en el envío. Si no puede, devuelve el original. */
+async function comprimir(file: File): Promise<File> {
+  if (!file.type.startsWith("image/") || file.size < 350 * 1024) return file;
+  try {
+    const bmp = await createImageBitmap(file, { imageOrientation: "from-image" });
+    const escala = Math.min(1, LADO_MAX / Math.max(bmp.width, bmp.height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bmp.width * escala);
+    canvas.height = Math.round(bmp.height * escala);
+    canvas.getContext("2d")?.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+    bmp.close();
+    const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, "image/jpeg", 0.75));
+    if (!blob || blob.size >= file.size) return file;
+    return new File([blob], file.name.replace(/\.[^.]+$/, "") + ".jpg", { type: "image/jpeg" });
+  } catch {
+    return file;
+  }
+}
 
 function formatBytes(bytes: number) {
   if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
@@ -35,26 +57,19 @@ export default function FichaForm() {
   const inputRef = useRef<HTMLInputElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
 
-  const addFiles = useCallback((newFiles: FileList | null) => {
+  const [preparando, setPreparando] = useState(false);
+
+  const addFiles = useCallback(async (newFiles: FileList | null) => {
     if (!newFiles) return;
-    const valid: File[] = [];
-    const errors: string[] = [];
-
-    Array.from(newFiles).forEach((f) => {
-      if (f.size > MAX_SIZE_MB * 1024 * 1024) {
-        errors.push(`${f.name} supera los ${MAX_SIZE_MB} MB`);
-      } else {
-        valid.push(f);
-      }
-    });
-
-    setFiles((prev) => {
-      const combined = [...prev, ...valid];
-      return combined.slice(0, MAX_FILES);
-    });
-
-    if (errors.length) alert(errors.join("\n"));
+    const nuevos = Array.from(newFiles);
+    setPreparando(true);
+    const listos = await Promise.all(nuevos.map(comprimir));
+    setFiles((prev) => [...prev, ...listos].slice(0, MAX_FILES));
+    setPreparando(false);
   }, []);
+
+  const pesoTotal = files.reduce((s, f) => s + f.size, 0);
+  const demasiado = pesoTotal > MAX_TOTAL;
 
   const removeFile = (index: number) => {
     setFiles((prev) => prev.filter((_, i) => i !== index));
@@ -68,13 +83,22 @@ export default function FichaForm() {
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (demasiado || preparando) return;
     setStatus("sending");
 
     const formData = new FormData(e.currentTarget);
     // Añadir archivos manualmente al formData
     files.forEach((f) => formData.append("archivos", f));
 
-    const result = await sendFichaEmail(formData);
+    let result: { success: boolean; error?: string };
+    try {
+      result = await sendFichaEmail(formData);
+    } catch {
+      result = {
+        success: false,
+        error: "No se ha podido enviar. Mándanos los datos y las fotos por WhatsApp al 670 607 830.",
+      };
+    }
     if (result.success) {
       setStatus("success");
       formRef.current?.reset();
@@ -110,9 +134,9 @@ export default function FichaForm() {
           </div>
           <div className="sm:col-span-2">
             <label className="block text-xs font-medium text-slate-500 mb-1">
-              Email <span className="text-sky-600">*</span>
+              Email
             </label>
-            <input type="email" name="email" required placeholder="tu@email.com"
+            <input type="email" name="email" placeholder="tu@email.com"
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
           </div>
         </div>
@@ -153,6 +177,10 @@ export default function FichaForm() {
             <input type="text" name="modelo" required placeholder="Ej: Serie 3, Focus, Ibiza..."
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
           </div>
+        </div>
+        <details className="mt-4 rounded-xl border border-slate-200 px-4 py-3">
+          <summary className="cursor-pointer text-sm font-medium text-slate-700">Añadir más datos del vehículo (opcional)</summary>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2">
           <div>
             <label className="block text-xs font-medium text-slate-500 mb-1">Año de fabricación</label>
             <input type="number" name="anio" placeholder="Ej: 1987" min="1900" max="2099"
@@ -165,9 +193,9 @@ export default function FichaForm() {
           </div>
           <div className="sm:col-span-2">
             <label className="block text-xs font-medium text-slate-500 mb-1">
-              Número de bastidor (VIN) <span className="text-sky-600">*</span>
+              Número de bastidor (VIN)
             </label>
-            <input type="text" name="vin" required placeholder="17 caracteres alfanuméricos"
+            <input type="text" name="vin" placeholder="17 caracteres alfanuméricos"
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 font-mono uppercase outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
           </div>
           <div>
@@ -185,7 +213,8 @@ export default function FichaForm() {
             <input type="text" name="origen" placeholder="Ej: Alemania, Francia, EE.UU..."
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
           </div>
-        </div>
+          </div>
+        </details>
       </div>
 
       {/* Observaciones */}
@@ -202,8 +231,8 @@ export default function FichaForm() {
           Fotografías y documentación
         </h3>
         <p className="text-xs text-slate-500 mb-4">
-          Sube fotos del vehículo, ficha original, título de propiedad u otros documentos relevantes.
-          Máx. {MAX_FILES} archivos · {MAX_SIZE_MB} MB por archivo · JPG, PNG, PDF, DOC
+          Lo más útil son las fotos de la documentación del vehículo. Si no las tienes a mano, envía el
+          formulario sin ellas. Máx. {MAX_FILES} archivos · JPG, PNG, PDF, DOC
         </p>
 
         {/* Zona de drop */}
@@ -261,6 +290,13 @@ export default function FichaForm() {
           </ul>
         )}
 
+        {preparando && <p className="mt-2 text-xs text-slate-500">Preparando las fotos…</p>}
+        {demasiado && (
+          <p role="alert" className="mt-2 text-sm text-red-600">
+            Los archivos suman {formatBytes(pesoTotal)} y el máximo son 4 MB. Quita alguno o mándalo por WhatsApp al 670 607 830.
+          </p>
+        )}
+
         {files.length >= MAX_FILES && (
           <p className="mt-2 text-xs text-amber-600">
             Has alcanzado el límite de {MAX_FILES} archivos.
@@ -280,9 +316,9 @@ export default function FichaForm() {
         </div>
       )}
 
-      <button type="submit" disabled={status === "sending"}
+      <button type="submit" disabled={status === "sending" || preparando || demasiado}
         className="w-full rounded-xl bg-sky-600 px-6 py-4 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition hover:bg-sky-500 disabled:opacity-60 disabled:cursor-not-allowed">
-        {status === "sending" ? "Enviando solicitud..." : "Enviar solicitud de ficha técnica"}
+        {status === "sending" ? "Enviando solicitud..." : "Enviar solicitud"}
       </button>
 
       <p className="text-xs text-center text-slate-400">

@@ -74,12 +74,12 @@ const faqs = [
     a: "La ficha técnica reducida basta cuando el coche tiene homologación CE válida (la mayoría de coches comprados en países UE). La homologación individual (RD 750/2010) es obligatoria para coches sin esa homologación: vehículos de USA, Japón, UK post-Brexit, o anteriores al año 2002.",
   },
   {
-    q: "¿Puedo gestionar todo online sin ir a Almería?",
+    q: "¿Puedo gestionar todo online sin desplazarme?",
     a: "Sí. Trabajamos por correo y firmamos los documentos digitalmente con FNMT. Solo necesitas enviarnos la documentación escaneada y las fotografías. Te entregamos el proyecto técnico listo para presentar en la ITV de tu provincia.",
   },
   {
     q: "¿Cuánto tiempo tarda el proceso completo de homologación?",
-    a: "Una ficha reducida estándar se entrega en 7-15 días desde recepción de la documentación. Una homologación individual requiere 2-4 semanas adicionales. La inspección ITV y los trámites en Jefatura de Tráfico añaden 1-2 semanas según la provincia.",
+    a: "La ficha reducida se entrega en 1 día laborable desde que tenemos la documentación completa. Una homologación individual requiere 2-4 semanas adicionales. La inspección ITV y los trámites en Jefatura de Tráfico añaden 1-2 semanas según la provincia.",
   },
   {
     q: "¿Qué pasa si el coche no pasa la ITV a la primera?",
@@ -87,7 +87,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta homologar un coche importado?",
-    a: "Una ficha reducida de coche con COC oscila entre 60 € y 150 €. Una homologación individual completa parte de 600 €. A esto se añaden tasas DGT, ITV y, si procede, aranceles de aduana. Damos presupuesto cerrado tras revisar tu documentación.",
+    a: "La ficha reducida de un coche con homologación europea cuesta 40 € + IVA. Si tienes el certificado de conformidad (COC), la ITV lo acepta en lugar de la ficha. Una homologación individual completa parte de 600 €. A esto se añaden tasas DGT, ITV y, si procede, aranceles de aduana. Damos presupuesto cerrado tras revisar tu documentación.",
   },
 ];
 
@@ -208,7 +208,7 @@ export default function HomologacionCocheImportadoPage() {
           <li>· <Link href="/homologacion-coche-usa" className="text-brand-navy underline hover:no-underline">Homologación específica de coches USA / americanos</Link></li>
           <li>· <Link href="/pasar-itv-coche-extranjero" className="text-brand-navy underline hover:no-underline">Pasar la ITV con un coche extranjero</Link></li>
           <li>· <Link href="/homologacion-vehiculo-historico" className="text-brand-navy underline hover:no-underline">Homologación de vehículo histórico / clásico</Link></li>
-          <li>· <Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Ficha técnica reducida (todos los servicios)</Link></li>
+          <li>· <Link href="/ficha-tecnica-reducida" className="text-brand-navy underline hover:no-underline">Ficha técnica reducida online</Link></li>
         </ul>
       </section>
 

@@ -9,7 +9,7 @@ const path = "/ficha-tecnica-reducida-almeria";
 
 export const metadata: Metadata = {
   title: "Ficha Técnica Reducida en Almería · Ingeniero Colegiado",
-  description: "Ficha técnica reducida en Almería para matricular tu coche importado, rehabilitado o catalogado. Ingeniero colegiado, tramitación online con firma FNMT. Desde 45 €, presupuesto cerrado.",
+  description: "Ficha técnica reducida en Almería para matricular tu coche importado, rehabilitado o catalogado. Ingeniero colegiado, tramitación online con firma FNMT. 40 € + IVA, en 1 día laborable.",
   keywords: ["ficha técnica reducida Almería","ficha reducida coche importado","ficha técnica reducida El Ejido","ficha técnica reducida Roquetas de Mar","matricular coche importado Almería","certificado de conformidad COC","ficha reducida ITV Almería","homologación individual Almería","ingeniero ficha reducida Almería","precio ficha técnica reducida","rehabilitación vehículo baja Almería","ficha reducida matriculación"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/ficha-tecnica-reducida-almeria",
     siteName: "Abaco Ingeniería",
     title: "Ficha técnica reducida en Almería",
-    description: "Ficha técnica reducida en Almería para matricular tu coche importado, rehabilitado o catalogado. Ingeniero colegiado, tramitación online con firma FNMT. Desde 45 €, presupuesto cerrado.",
+    description: "Ficha técnica reducida en Almería para matricular tu coche importado, rehabilitado o catalogado. Ingeniero colegiado, tramitación online con firma FNMT. 40 € + IVA, en 1 día laborable.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Ficha técnica reducida en Almería – Abaco Ingeniería" }],
   },
   twitter: { card: "summary_large_image", title: "Ficha técnica reducida en Almería", description: "Ingeniero técnico industrial colegiado en Almería.", images: ["/images/og-abaco.jpg"] },
@@ -45,7 +45,7 @@ const serviceLd = {
     { "@type": "Country", name: "España" },
   ],
   url: "https://www.ingenierial.es/ficha-tecnica-reducida-almeria",
-  description: "Ficha técnica reducida en Almería para matricular tu coche importado, rehabilitado o catalogado. Ingeniero colegiado, tramitación online con firma FNMT. Desde 45 €, presupuesto cerrado.",
+  description: "Ficha técnica reducida en Almería para matricular tu coche importado, rehabilitado o catalogado. Ingeniero colegiado, tramitación online con firma FNMT. 40 € + IVA, en 1 día laborable.",
 };
 
 const faqs = [
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     "q": "¿Cuánto cuesta una ficha técnica reducida en Almería?",
-    "a": "Desde 45 € más IVA para un coche del Espacio Económico Europeo con homologación europea. Lo habitual es un rango de 70 € a 250 € según el tipo de vehículo y su procedencia. Si el caso requiere homologación individual, el importe es superior y parte de unos 600 €. Te damos presupuesto cerrado tras revisar tu documentación, con estudio previo y sin compromiso."
+    "a": "40 € + IVA para un coche con homologación europea, con entrega en 1 día laborable desde que tenemos la documentación completa. Si el caso requiere homologación individual, el importe es superior y parte de unos 600 €. Te damos presupuesto cerrado tras revisar tu documentación, con estudio previo y sin compromiso."
   },
   {
     "q": "Quiero rehabilitar un coche dado de baja definitiva, ¿me sirve la ficha reducida?",
@@ -97,7 +97,7 @@ const bloques = [
   },
   {
     "titulo": "Precio orientativo de la ficha reducida en Almería",
-    "cuerpo": "Para un coche procedente del Espacio Económico Europeo y con contraseña de homologación europea, la ficha técnica reducida arranca desde 45 € más IVA. El precio se mueve habitualmente entre 70 € y 250 € en función del tipo de vehículo, su procedencia y de si conserva o no el certificado de conformidad. Cuando el caso exige homologación individual el coste es mayor y parte de unos 600 €, porque el trabajo técnico es más amplio. Frente a los agregadores nacionales que solo compiten en precio, aquí tienes a un ingeniero colegiado desde 1983 que revisa tu documentación, te da presupuesto cerrado sin sorpresas y responde personalmente por el trabajo firmado."
+    "cuerpo": "Para un coche procedente del Espacio Económico Europeo y con contraseña de homologación europea, la ficha técnica reducida cuesta 40 € + IVA y se entrega en 1 día laborable desde que tenemos la documentación completa. Cuando el caso exige homologación individual el coste es mayor y parte de unos 600 €, porque el trabajo técnico es más amplio. La revisa y la firma un ingeniero colegiado desde 1983, que responde personalmente del trabajo."
   },
   {
     "titulo": "Tramitación online e ITV en la provincia (El Ejido, Roquetas)",

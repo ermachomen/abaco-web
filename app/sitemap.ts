@@ -203,6 +203,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: alt("/tasaciones"),
     },
     {
+      url: `${siteUrl}/ficha-tecnica-reducida`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.95,
+      alternates: alt("/ficha-tecnica-reducida"),
+    },
+    {
       url: `${siteUrl}/fichas-tecnicas`,
       lastModified: now,
       changeFrequency: "monthly",

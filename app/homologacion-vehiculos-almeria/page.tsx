@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     "q": "¿Cuánto cuesta homologar un vehículo en Almería?",
-    "a": "Depende del trámite. Una ficha técnica reducida de un coche con homologación europea suele moverse entre 60 y 150 euros; una homologación individual completa parte de unos 600 euros; y una reforma varía según el código del Manual de Reformas (enganche, camper, motor, suspensión). Por eso hacemos un estudio previo y damos un presupuesto cerrado antes de empezar, sin sorpresas."
+    "a": "Depende del trámite. La ficha técnica reducida de un coche con homologación europea cuesta 40 € + IVA; una homologación individual completa parte de unos 600 euros; y una reforma varía según el código del Manual de Reformas (enganche, camper, motor, suspensión). Por eso hacemos un estudio previo y damos un presupuesto cerrado antes de empezar, sin sorpresas."
   },
   {
     "q": "Compré un coche en Alemania o en Estados Unidos, ¿qué necesito para circular en Almería?",

@@ -7,7 +7,7 @@ import Logo from "../components/Logo";
 const siteUrl = "https://www.ingenierial.es";
 
 export const metadata: Metadata = {
-  title: "Homologación y Fichas Técnicas Reducidas para Vehículos · Toda España",
+  title: "Homologación de Vehículos en España · Importados y Reformas",
   description:
     "Homologación y ficha técnica reducida para coches importados (UE, USA, Japón, UK), vehículos históricos, reformas, motos y quads. 100% online con firma digital FNMT, ámbito nacional, presupuesto sin compromiso.",
   keywords: [
@@ -118,6 +118,11 @@ const pasos = [
 
 const tiposVehiculo = [
   {
+    titulo: "Ficha técnica reducida",
+    desc: "Para matricular un vehículo con homologación europea que no tiene certificado de conformidad (COC). 40 € + IVA, en 1 día laborable.",
+    href: "/ficha-tecnica-reducida",
+  },
+  {
     titulo: "Coche importado UE",
     desc: "Vehículos comprados en Alemania, Francia, Italia, Holanda… con homologación europea y certificado de conformidad.",
     href: "/homologacion-coche-importado",
@@ -183,14 +188,14 @@ const faqs = [
   },
   {
     q: "¿Cuánto tarda el trámite y cuál es el plazo total?",
-    a: "Una ficha técnica reducida estándar se entrega en 7-15 días hábiles desde que tenemos toda la documentación. Para homologaciones individuales más complejas el plazo es de 2-4 semanas. La inspección ITV y los trámites en Jefatura de Tráfico añaden 1-2 semanas adicionales según la provincia.",
+    a: "La ficha técnica reducida se entrega en 1 día laborable desde que tenemos toda la documentación. Para homologaciones individuales más complejas el plazo es de 2-4 semanas. La inspección ITV y los trámites en Jefatura de Tráfico añaden 1-2 semanas adicionales según la provincia.",
   },
   {
     q: "¿Cuánto cuesta homologar o tramitar la ficha reducida?",
-    a: "Una ficha técnica reducida de un coche con homologación CE oscila entre 60 € y 150 € según urgencia. Una homologación individual completa parte de 600 €. Las reformas dependen del alcance (suspensión, llantas, motor, etc.). Tras revisar tu documentación damos presupuesto cerrado sin compromiso.",
+    a: "La ficha técnica reducida de un coche con homologación europea cuesta 40 € + IVA. Una homologación individual completa parte de 600 €. Las reformas dependen del alcance (suspensión, llantas, motor, etc.). Tras revisar tu documentación damos presupuesto cerrado sin compromiso.",
   },
   {
-    q: "¿Trabajáis a toda España? ¿Tengo que ir a Almería?",
+    q: "¿Trabajáis en toda España? ¿Tengo que desplazarme?",
     a: "Trabajamos en toda España de forma 100% online. La documentación se intercambia por email y se firma digitalmente con FNMT, válida ante cualquier ITV y Jefatura Provincial de Tráfico. No necesitas desplazarte: el trámite no lo requiere.",
   },
   {
@@ -312,7 +317,7 @@ export default function FichasTecnicasPage() {
             </a>
           </div>
           <p className="mt-6 text-sm text-slate-400">
-            Desde 60 € · Entrega habitual en 7-15 días · Presupuesto cerrado sin compromiso
+            Ficha técnica reducida: 40 € + IVA, en 1 día laborable · Homologaciones y reformas: presupuesto cerrado
           </p>
         </div>
       </section>

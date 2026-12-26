@@ -193,6 +193,7 @@ export default function Page() {
           <li>·{" "}<Link href="/homologacion-reforma-vehiculo" className="text-sky-700 underline hover:no-underline">{"Reformas de vehículos y códigos de reforma"}</Link></li>
           <li>·{" "}<Link href="/homologacion-coche-importado" className="text-sky-700 underline hover:no-underline">{"Homologar un coche importado"}</Link></li>
           <li>·{" "}<Link href="/pasar-itv-coche-extranjero" className="text-sky-700 underline hover:no-underline">{"Pasar la ITV con un coche extranjero"}</Link></li>
+          <li>·{" "}<Link href="/ficha-tecnica-reducida" className="text-sky-700 underline hover:no-underline">{"Ficha técnica reducida online"}</Link></li>
           <li>·{" "}<Link href="/fichas-tecnicas" className="text-sky-700 underline hover:no-underline">{"Fichas técnicas y homologaciones"}</Link></li>
         </ul>
       </section>

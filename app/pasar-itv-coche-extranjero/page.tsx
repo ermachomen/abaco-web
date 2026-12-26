@@ -81,7 +81,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta el proceso completo de ITV + matriculación?",
-    a: "Tasa ITV: 50-150 €. Ficha reducida: 60-150 €. Homologación individual: desde 600 €. Impuesto de matriculación: depende de emisiones y precio del coche (0% a 14,75%). Damos presupuesto cerrado para nuestra parte tras revisar tu caso.",
+    a: "Tasa ITV: 50-150 €. Ficha reducida de un coche con homologación europea: 40 € + IVA. Homologación individual: desde 600 €. Impuesto de matriculación: depende de emisiones y precio del coche (0% a 14,75%). Damos presupuesto cerrado para nuestra parte tras revisar tu caso.",
   },
 ];
 
@@ -175,6 +175,7 @@ export default function PasarItvCocheExtranjeroPage() {
           <li>· <Link href="/homologacion-coche-importado" className="text-brand-navy underline hover:no-underline">Homologación de coche importado (UE y fuera UE)</Link></li>
           <li>· <Link href="/homologacion-coche-usa" className="text-brand-navy underline hover:no-underline">Homologación específica de coche americano (USA)</Link></li>
           <li>· <Link href="/homologacion-vehiculo-historico" className="text-brand-navy underline hover:no-underline">Vehículo histórico / clásico</Link></li>
+          <li>· <Link href="/ficha-tecnica-reducida" className="text-brand-navy underline hover:no-underline">Ficha técnica reducida online</Link></li>
           <li>· <Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Todos los servicios de homologación</Link></li>
         </ul>
       </section>

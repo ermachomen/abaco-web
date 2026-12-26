@@ -36,6 +36,7 @@ export default function SiteFooter() {
               <li><Link href="/peritaciones-judiciales" className="hover:text-sky-700">Peritaciones judiciales</Link></li>
               <li><Link href="/tasaciones" className="hover:text-sky-700">Tasaciones técnicas</Link></li>
               <li><Link href="/fichas-tecnicas" className="hover:text-sky-700">Homologación de vehículos</Link></li>
+              <li><Link href="/ficha-tecnica-reducida" className="hover:text-sky-700">· Ficha técnica reducida</Link></li>
               <li><Link href="/homologacion-coche-importado" className="hover:text-sky-700">· Coche importado</Link></li>
               <li><Link href="/homologacion-coche-usa" className="hover:text-sky-700">· Coche americano (USA)</Link></li>
               <li><Link href="/pasar-itv-coche-extranjero" className="hover:text-sky-700">· Pasar ITV coche extranjero</Link></li>
