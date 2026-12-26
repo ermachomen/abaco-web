@@ -1,8 +1,9 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import { CITIES } from "../_data/cities";
+import { TELEFONO, type Telefono } from "../_data/telefonos";
 
-export default function SiteFooter() {
+export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefono }) {
   const year = new Date().getFullYear();
 
   return (
@@ -71,8 +72,8 @@ export default function SiteFooter() {
             </h3>
             <ul className="mt-4 space-y-2 text-sm">
               <li>
-                <a href="tel:+34670607830" className="hover:text-sky-700">
-                  670 607 830
+                <a href={`tel:${telefono.tel}`} className="hover:text-sky-700">
+                  {telefono.texto}
                 </a>
               </li>
               <li>

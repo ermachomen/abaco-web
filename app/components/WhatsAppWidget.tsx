@@ -1,10 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-
-const WA_NUMBER = "34670607830"; // WhatsApp: prefijo país + móvil, sin +
-const TEL = "+34670607830";
-const TEL_DISPLAY = "670 607 830";
+import { usePathname } from "next/navigation";
+import { telefonoDeRuta } from "../_data/telefonos";
 
 const DEFAULT_MSG =
   "Hola, me gustaría información sobre sus servicios de ingeniería.";
@@ -44,6 +42,7 @@ function WhatsAppGlyph({ className }: { className?: string }) {
 }
 
 export default function WhatsAppWidget() {
+  const telefono = telefonoDeRuta(usePathname());
   const [open, setOpen] = useState(false);
   const [msg, setMsg] = useState(DEFAULT_MSG);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -82,7 +81,7 @@ export default function WhatsAppWidget() {
     if (open) textareaRef.current?.focus();
   }, [open]);
 
-  const waHref = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(
+  const waHref = `https://wa.me/${telefono.wa}?text=${encodeURIComponent(
     msg.trim() || DEFAULT_MSG,
   )}`;
 
@@ -183,7 +182,7 @@ export default function WhatsAppWidget() {
 
             {/* Alternativa: llamar */}
             <a
-              href={`tel:${TEL}`}
+              href={`tel:${telefono.tel}`}
               className="flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold text-brand-navy transition hover:border-brand-navy hover:bg-brand-navy/5"
             >
               <svg
@@ -199,7 +198,7 @@ export default function WhatsAppWidget() {
               >
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
-              Llamar al {TEL_DISPLAY}
+              Llamar al {telefono.texto}
             </a>
           </div>
         </div>
@@ -207,8 +206,8 @@ export default function WhatsAppWidget() {
 
       {/* ── Botón de llamada, solo en móvil ── */}
       <a
-        href={`tel:${TEL}`}
-        aria-label={`Llamar al ${TEL_DISPLAY}`}
+        href={`tel:${telefono.tel}`}
+        aria-label={`Llamar al ${telefono.texto}`}
         className="fixed bottom-6 left-4 z-[60] flex items-center gap-2 rounded-full bg-brand-navy px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-slate-900/30 transition hover:scale-105 md:hidden"
       >
         <svg

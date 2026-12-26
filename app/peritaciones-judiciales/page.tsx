@@ -3,6 +3,7 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_PERITACIONES } from "../_data/telefonos";
 import { CITIES } from "../_data/cities";
 
 const siteUrl = "https://www.ingenierial.es";
@@ -11,7 +12,7 @@ const titulo = "Peritaciones Judiciales en Almería, Granada y Málaga · Perito
 const descripcion =
   "Perito judicial ingeniero en Almería, Granada y Málaga: informes para abogados, empresas y particulares, con ratificación en juicio. Colegiado 1983.";
 
-const waHref = `https://wa.me/34670607830?text=${encodeURIComponent(
+const waHref = `https://wa.me/34687465486?text=${encodeURIComponent(
   "Hola, necesito un informe pericial. Os cuento el caso:",
 )}`;
 
@@ -53,7 +54,7 @@ const serviceLd = {
     "@id": `${siteUrl}/#organization`,
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
+    telephone: "+34687465486",
     email: "info@abacoingenieria.es",
     image: `${siteUrl}/images/og-abaco.jpg`,
   },
@@ -197,7 +198,7 @@ export default function PeritacionesJudicialesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      <SiteHeader />
+      <SiteHeader telefono={TELEFONO_PERITACIONES} />
       <main className="bg-white text-slate-900">
         <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 py-4 text-sm text-slate-500 lg:px-8">
           <ol className="flex flex-wrap items-center gap-2">
@@ -217,8 +218,8 @@ export default function PeritacionesJudicialesPage() {
               industrial colegiado desde 1983, que inspecciona el caso, redacta el dictamen y lo defiende en la vista.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <a href="tel:+34670607830" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-sky-400">
-                Llamar 670 607 830
+              <a href="tel:+34687465486" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-sky-400">
+                Llamar 687 465 486
               </a>
               <a href={waHref} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-green-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-green-500">
                 Contar el caso por WhatsApp
@@ -408,7 +409,7 @@ export default function PeritacionesJudicialesPage() {
           </ul>
         </section>
       </main>
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_PERITACIONES} />
     </>
   );
 }
