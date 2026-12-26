@@ -36,6 +36,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
     throw new Error(`Ciudad no encontrada en app/_data/cities.ts: ${citySlug}`);
   }
   const config = SERVICIOS[servicio];
+  const esPericial = servicio === "peritaciones";
   const path = `${config.pathPrefix}${citySlug}`;
   const contextoLocal = CITY_CONTEXT[servicio][citySlug];
   const faqs = CITY_FAQS[servicio][citySlug];
@@ -261,16 +262,15 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-navy">
-                Servicio nacional · 100% online
+                {esPericial ? "Inspección, informe y ratificación" : "Servicio nacional · 100% online"}
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-                Tramitación sin desplazamientos, estés donde estés
+                {esPericial ? "Vamos a verlo, lo escribimos y lo defendemos" : "Tramitación sin desplazamientos, estés donde estés"}
               </h2>
               <p className="mt-5 text-base leading-8 text-slate-600">
-                Abaco Ingeniería trabaja en toda España. La documentación se
-                envía por correo electrónico y se firma digitalmente con FNMT,
-                con plena validez ante cualquier ayuntamiento, juzgado, ITV o
-                Jefatura Provincial de Tráfico. No necesitas desplazarte: si hay que ver el local o el vehículo, vamos nosotros.
+                {esPericial
+                  ? "Puedes enviarnos la documentación por correo electrónico o WhatsApp. La inspección la hacemos en persona, el informe se entrega firmado digitalmente con certificado FNMT y, si te citan a juicio, el perito que lo ha firmado acude a explicarlo."
+                  : "Abaco Ingeniería trabaja en toda España. La documentación se envía por correo electrónico y se firma digitalmente con FNMT, con plena validez ante cualquier ayuntamiento, juzgado, ITV o Jefatura Provincial de Tráfico. No necesitas desplazarte: si hay que ver el local o el vehículo, vamos nosotros."}
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -311,8 +311,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
           <h2 className="text-2xl font-bold tracking-tight">{config.nombre} en otras ciudades</h2>
           <p className="mt-3 text-slate-600">
             Tenemos landings dedicadas para los principales mercados. ¿Eres de
-            otra provincia? Igualmente trabajamos contigo: el servicio es 100%
-            online.
+            otra provincia? {esPericial ? "Cuéntanos el caso y te decimos si podemos desplazarnos." : "Igualmente trabajamos contigo: el servicio es 100% online."}
           </p>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {otrasCiudades.map((c) => (

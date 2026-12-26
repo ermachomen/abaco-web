@@ -194,7 +194,10 @@ export const ESPECIALIDADES: Record<
 export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: string; href: string }[]>>> = {
   peritaciones: {
     almeria: [
+      { label: "Peritaciones judiciales: cómo trabajamos y qué dice la ley", href: "/peritaciones-judiciales" },
       { label: "Perito judicial en Almería", href: "/perito-judicial-almeria" },
+      { label: "Peritaciones judiciales en Granada", href: "/peritaciones-granada" },
+      { label: "Peritaciones judiciales en Málaga", href: "/peritaciones-malaga" },
       { label: "Perito ingeniero industrial en Almería", href: "/perito-ingeniero-industrial-almeria" },
       { label: "Perito de incendios en Almería", href: "/perito-incendios-almeria" },
       { label: "Perito de accidentes en Almería", href: "/perito-accidentes-almeria" },
@@ -203,6 +206,42 @@ export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: 
       { label: "Perito de humedades y vicios ocultos", href: "/perito-humedades-vicios-ocultos-almeria" },
       { label: "Perito de daños en invernaderos", href: "/perito-danos-invernadero-almeria" },
       { label: "Tasador en Almería", href: "/tasaciones-almeria" },
+    ],
+    granada: [
+      {
+        "label": "Peritaciones judiciales: cómo trabajamos y qué dice la ley",
+        "href": "/peritaciones-judiciales"
+      },
+      {
+        "label": "Perito judicial en Almería",
+        "href": "/perito-judicial-almeria"
+      },
+      {
+        "label": "Peritaciones judiciales en Málaga",
+        "href": "/peritaciones-malaga"
+      },
+      {
+        "label": "Tasaciones periciales en Granada",
+        "href": "/tasaciones-granada"
+      }
+    ],
+    malaga: [
+      {
+        "label": "Peritaciones judiciales: cómo trabajamos y qué dice la ley",
+        "href": "/peritaciones-judiciales"
+      },
+      {
+        "label": "Peritaciones judiciales en Granada",
+        "href": "/peritaciones-granada"
+      },
+      {
+        "label": "Perito judicial en Almería",
+        "href": "/perito-judicial-almeria"
+      },
+      {
+        "label": "Tasaciones periciales en Málaga",
+        "href": "/tasaciones-malaga"
+      }
     ],
   },
   tasaciones: {
@@ -269,9 +308,19 @@ export const CITY_SEO_OVERRIDES: Partial<Record<Servicio, Record<string, { titul
   },
   peritaciones: {
     almeria: {
-      titulo: "Perito en Almería · Peritaciones Judiciales y de Seguros",
-      h1: "Perito ingeniero en Almería: peritaciones judiciales, de seguros e informes periciales",
-      descripcion: "Perito judicial y perito de seguros en Almería: informes periciales de incendios, accidentes, vehículos, instalaciones y daños. Ingeniero colegiado.",
+      "titulo": "Perito en Almería · Peritaciones Judiciales e Informes",
+      "h1": "Perito en Almería: peritaciones judiciales e informes periciales",
+      "descripcion": "Perito judicial y de parte en Almería: informes periciales de ingeniería para juicio, seguros y reclamaciones, con ratificación en la vista. Colegiado 1983."
+    },
+    granada: {
+      "titulo": "Perito Judicial en Granada · Informes Periciales Ingeniería",
+      "h1": "Perito judicial en Granada: informes periciales de ingeniería",
+      "descripcion": "Perito judicial en Granada: informes periciales de accidentes, incendios, instalaciones y daños para abogados, empresas y particulares. Ratificación en juicio."
+    },
+    malaga: {
+      "titulo": "Perito Judicial en Málaga · Informes Periciales Ingeniería",
+      "h1": "Perito judicial en Málaga: informes periciales de ingeniería",
+      "descripcion": "Perito judicial en Málaga y Costa del Sol: informes periciales de accidentes, instalaciones, incendios y daños para abogados, empresas y particulares."
     },
   },
   tasaciones: {
@@ -322,6 +371,40 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
         "Informe pericial de humedades, filtraciones o defectos ocultos en una vivienda o un local.",
       ],
     },
+    granada: {
+      "titulo": "Cuándo te hace falta un perito ingeniero en Granada",
+      "parrafos": [
+        "Si lo que se discute es cómo funciona, por qué falló o cuánto cuesta reparar una instalación, una máquina o un equipo, el informe lo tiene que firmar un técnico con la titulación de esa materia. En Abaco Ingeniería lo firma un ingeniero técnico industrial colegiado desde 1983.",
+        "Trabajamos como perito de parte, para el informe que aporta tu abogado, y como perito designado por el juzgado. También revisamos el informe de la otra parte: miramos si el método y los datos sostienen lo que concluye, y preparamos con tu abogado las preguntas para la vista.",
+        "Muchos asuntos no llegan a juicio. Un informe claro, con las causas y el coste de la reparación, suele servir para cerrar antes un acuerdo con el proveedor, la constructora o el seguro."
+      ],
+      "casosTitulo": "Asuntos que atendemos en la provincia",
+      "casos": [
+        "Instalaciones que no cumplen lo contratado o su reglamento, y lo que costaría corregirlas.",
+        "Obras facturadas y no ejecutadas, o ejecutadas a medias: qué se hizo y cuánto vale.",
+        "Accidentes con máquinas o equipos de trabajo.",
+        "Incendios en locales, naves y viviendas: origen, causa y daños.",
+        "Averías de maquinaria y equipos de frío o climatización en hostelería.",
+        "Desacuerdos con la aseguradora sobre la causa o el importe del daño."
+      ]
+    },
+    malaga: {
+      "titulo": "Informes periciales en Málaga para abogados, empresas y particulares",
+      "parrafos": [
+        "Un accidente en una obra, una instalación de climatización que nunca ha funcionado, un incendio en un local o una factura que no corresponde a lo ejecutado tienen algo en común: alguien tiene que explicarle al tribunal qué pasó, con datos. Ese es el trabajo del perito ingeniero.",
+        "El informe lo firma un ingeniero técnico industrial colegiado desde 1983, que es quien inspecciona y quien contesta a las preguntas en la vista. Si te lo ha pedido un despacho, hablamos directamente con él para ajustar el alcance a lo que se discute en el pleito.",
+        "Antes de encargar el informe hacemos un estudio de la documentación. Así sabes qué se puede sostener técnicamente y qué no, cuánto costará y si llegamos a la fecha del juzgado."
+      ],
+      "casosTitulo": "Asuntos que atendemos en la provincia",
+      "casos": [
+        "Accidentes laborales con plataformas, elevadores, cables, máquinas o herramientas.",
+        "Instalaciones de hoteles, restaurantes y comunidades: climatización, electricidad, agua y gas.",
+        "Incendios y daños por agua en viviendas, locales y garajes.",
+        "Defectos en reformas y en instalaciones de vivienda nueva.",
+        "Contraperitaje frente al informe de la otra parte o de la aseguradora.",
+        "Valoración de trabajos, equipos y daños en conflictos entre empresas."
+      ]
+    },
   },
   tasaciones: {
     almeria: {
@@ -349,6 +432,109 @@ export const CITY_GUIA: Partial<Record<Servicio, Record<string, {
   bloques: { titulo: string; parrafos: string[]; lista?: string[] }[];
   fuentes: string[];
 }>>> = {
+  peritaciones: {
+    "almeria": {
+      "titulo": "Encargar un informe pericial en Almería, paso a paso",
+      "intro": "Lo que conviene saber antes de llamar a un perito si tu asunto se va a ver en los juzgados de la provincia de Almería.",
+      "bloques": [
+        {
+          "titulo": "Dónde se ve el asunto",
+          "parrafos": [
+            "La provincia tiene ocho partidos judiciales. Vamos a inspeccionar y a ratificar a todos ellos."
+          ],
+          "lista": [
+            "Capital y Poniente: Almería, Roquetas de Mar, El Ejido y Berja.",
+            "Levante: Vera y Huércal-Overa.",
+            "Interior y norte: Purchena y Vélez-Rubio."
+          ]
+        },
+        {
+          "titulo": "Qué hacer en las primeras horas",
+          "parrafos": [
+            "En un incendio, un temporal o un accidente, lo que se pierde los primeros días no se recupera. Fotografía todo con fecha, guarda las piezas rotas y no repares ni retires nada que no sea peligroso. Si hay que actuar por seguridad, haz antes fotos generales y de detalle y apunta quién estaba presente.",
+            "En invernaderos y almacenes el tiempo corre todavía más, porque la campaña obliga a volver a producir. Avísanos pronto y priorizamos la inspección."
+          ]
+        },
+        {
+          "titulo": "Qué recibe tu abogado",
+          "parrafos": [
+            "Un informe con antecedentes, comprobaciones propias, análisis y conclusiones numeradas, y con las fotografías, mediciones y documentos en anexos. En el procedimiento civil se presenta con la demanda o con la contestación, así que lo ideal es encargarlo antes de redactarlas."
+          ]
+        }
+      ],
+      "fuentes": [
+        "Partidos judiciales: Directorios Judiciales de la Junta de Andalucía (Portal Adriano), consultados en diciembre de 2026.",
+        "Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, artículos 335 a 348 (texto consolidado del BOE)."
+      ]
+    },
+    "granada": {
+      "titulo": "Peritaciones judiciales en Granada: juzgados, plazos y preparación",
+      "intro": "Una guía breve para quien tiene que aportar un informe pericial en la provincia de Granada.",
+      "bloques": [
+        {
+          "titulo": "Los nueve partidos judiciales",
+          "parrafos": [
+            "El asunto puede verse en la capital o en cualquiera de los otros ocho partidos. Nos desplazamos a todos, tanto para la inspección como para la vista."
+          ],
+          "lista": [
+            "Granada y su área metropolitana: Granada y Santa Fe.",
+            "Costa y Alpujarra: Motril, Almuñécar y Órgiva.",
+            "Norte: Guadix, Baza y Huéscar.",
+            "Poniente granadino: Loja."
+          ]
+        },
+        {
+          "titulo": "Encárgalo antes de la demanda",
+          "parrafos": [
+            "La Ley de Enjuiciamiento Civil pide aportar el dictamen con la demanda o la contestación. Si no se puede, hay que anunciarlo en ese escrito y presentarlo después, dentro de los plazos que marca la propia ley. Empezar pronto evita trabajar con prisas y permite decidir, con la documentación ya estudiada, si compensa demandar."
+          ]
+        },
+        {
+          "titulo": "Cuando se discute lo que se pagó y lo que se hizo",
+          "parrafos": [
+            "Pasa entre empresas y proveedores, y también en reformas de viviendas. El informe compara contrato, facturas y fechas con lo que hay ejecutado, y pone precio a cada partida. Para eso necesitamos el contrato, el presupuesto, las facturas, los justificantes de pago, el proyecto y los correos en los que se hablara de los trabajos."
+          ]
+        }
+      ],
+      "fuentes": [
+        "Partidos judiciales: Directorios Judiciales de la Junta de Andalucía (Portal Adriano), consultados en diciembre de 2026.",
+        "Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, artículos 335 a 348 (texto consolidado del BOE)."
+      ]
+    },
+    "malaga": {
+      "titulo": "Cómo preparar una peritación judicial en Málaga",
+      "intro": "Lo que conviene tener claro antes de encargar un informe pericial en la provincia de Málaga.",
+      "bloques": [
+        {
+          "titulo": "Once partidos judiciales, de la costa al interior",
+          "parrafos": [
+            "Inspeccionamos y ratificamos informes en toda la provincia."
+          ],
+          "lista": [
+            "Málaga capital y Axarquía: Málaga, Vélez-Málaga y Torrox.",
+            "Costa occidental: Torremolinos, Fuengirola, Marbella y Estepona.",
+            "Interior: Coín, Antequera, Archidona y Ronda."
+          ]
+        },
+        {
+          "titulo": "Conservar la pieza que falló",
+          "parrafos": [
+            "En un accidente o una avería, la prueba suele ser un objeto: un cable, un rodamiento, un cuadro eléctrico. Guárdalo sin limpiar ni desmontar, identificado y en un sitio cerrado, y reúne el manual, el marcado y las revisiones del equipo. Si ya no existe, trabajaremos con fotografías y documentos, pero el informe tendrá más limitaciones y así lo diremos en él."
+          ]
+        },
+        {
+          "titulo": "La vista: qué hace el perito",
+          "parrafos": [
+            "En el juicio civil las partes pueden pedir que el perito explique el informe, responda a preguntas y objeciones y valore el del perito contrario. Antes de la vista repasamos con tu abogado los puntos débiles y fuertes, y las preguntas que previsiblemente hará la otra parte."
+          ]
+        }
+      ],
+      "fuentes": [
+        "Partidos judiciales: Directorios Judiciales de la Junta de Andalucía (Portal Adriano), consultados en diciembre de 2026.",
+        "Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, artículos 335 a 348 (texto consolidado del BOE)."
+      ]
+    }
+  },
   "licencia-actividad": {
     almeria: {
       titulo: "Licencia de apertura en Almería: qué dicen la ordenanza municipal y la ley andaluza",
@@ -469,10 +655,8 @@ export const CITY_CONTEXT: Record<Servicio, Record<string, string>> = {
       "Madrid concentra la mayor demanda de peritaciones judiciales de España: patologías constructivas en comunidades de propietarios, daños por humedades y aluminosis, reclamaciones a aseguradoras, peritajes laborales y de accidentes, valoraciones por herencias y divorcios, peritajes de incendios y peritajes en obras nuevas (defectos de ejecución, Ley de Ordenación de la Edificación). Comparecemos ante los juzgados de Madrid capital y provincia para ratificar informes y responder preguntas del juez y las partes. Trabajamos con bufetes y aseguradoras de toda la Comunidad de Madrid.",
     sevilla:
       "Sevilla es una de las plazas con más actividad pericial de Andalucía. Realizamos informes para los juzgados de Sevilla y provincia, especialmente peritajes constructivos (patologías, humedades, grietas, aluminosis), valoraciones de daños, peritajes laborales y de accidentes de tráfico, peritajes de incendios y peritajes en obras nuevas o reformas. Comparecemos para ratificar en sala. Trabajamos también con bufetes especializados en derecho de la edificación y derecho de seguros.",
-    malaga:
-      "Málaga concentra una alta demanda pericial vinculada a la actividad inmobiliaria y de aseguradoras: patologías constructivas en zonas costeras (humedades, salinidad, fisuras), valoraciones de daños por temporales, peritajes en obras nuevas, peritajes de incendios y peritajes laborales. Comparecemos ante los juzgados de Málaga capital, Marbella, Estepona, Torremolinos y resto de la provincia. Trabajamos con bufetes especializados en derecho de la edificación y derecho de seguros.",
-    granada:
-      "Granada presenta una demanda pericial específica vinculada a su patrimonio: patologías constructivas en edificios protegidos, humedades en cascos antiguos, peritajes de obras nuevas con condicionantes patrimoniales, valoraciones de inmuebles en zonas turísticas y peritajes laborales y de accidentes. Comparecemos ante los juzgados de Granada capital y Costa Tropical (Motril, Almuñécar, Salobreña).",
+    malaga: "En Málaga peritamos instalaciones de hoteles, restaurantes, comunidades y viviendas de la Costa del Sol, accidentes con maquinaria y equipos de elevación, incendios, averías industriales y daños discutidos con la aseguradora. Nos desplazamos a inspeccionar, firmamos el informe pericial y lo ratificamos ante los juzgados de los once partidos judiciales de la provincia, de la costa a Antequera y Ronda.",
+    granada: "En Granada peritamos instalaciones y equipos de hostelería, comercio, comunidades y viviendas, accidentes con maquinaria, incendios y averías en la industria del área metropolitana, y daños en explotaciones de la costa y de las altiplanicies de Guadix, Baza y Huéscar. Nos desplazamos a inspeccionar, firmamos el informe pericial y lo ratificamos ante los juzgados de los nueve partidos judiciales de la provincia.",
     cordoba:
       "Córdoba demanda peritajes constructivos en cascos patrimoniales (Judería, San Basilio, San Lorenzo, Santa Marina), valoraciones por herencias y divorcios, peritajes de obras nuevas y reformas, peritajes laborales y de accidentes. La actividad industrial de los polígonos también genera peritajes de daños, incendios y patologías. Comparecemos ante los juzgados de Córdoba capital y provincia.",
     cadiz:
@@ -483,8 +667,7 @@ export const CITY_CONTEXT: Record<Servicio, Record<string, string>> = {
       "Jaén tiene una demanda pericial vinculada al sector oleícola (almazaras, cooperativas), al comercio rural y a la actividad agraria. Realizamos peritajes de daños, incendios en almazaras, accidentes laborales en aceitunas y olivar, patologías constructivas y valoraciones. Comparecemos ante los juzgados de Jaén capital, Úbeda, Baeza, Linares, Andújar y Martos.",
     murcia:
       "Murcia concentra una alta demanda pericial vinculada al sector agroalimentario (huerta, conservas, almacenes), industrial y urbano. Realizamos peritajes de patologías constructivas, humedades, accidentes laborales, daños en industrias, valoraciones e incendios. Comparecemos ante los juzgados de Murcia capital, Cartagena, Lorca, Molina de Segura y resto de la Región.",
-    almeria:
-      "Almería tiene una demanda pericial vinculada a la agricultura intensiva (almacenes hortofrutícolas, invernaderos, plantas de manipulado), construcción costera y comercio. Realizamos peritajes de daños por temporales, accidentes laborales, patologías constructivas, incendios y valoraciones. Comparecemos ante los juzgados de Almería capital, El Ejido, Roquetas, Huércal-Overa, Vera y resto de la provincia.",
+    almeria: "En Almería peritamos lo que mueve la provincia: naves y almacenes hortofrutícolas, invernaderos, instalaciones, talleres y obra en la costa. Los encargos llegan por un incendio, un accidente con maquinaria, un temporal, una instalación que falla o un seguro que no cubre lo que debería. Inspeccionamos en persona, firmamos el informe pericial y lo ratificamos ante los juzgados de los ocho partidos judiciales de la provincia.",
   },
   tasaciones: {
     madrid:
@@ -608,18 +791,56 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
       { q: "¿Cuánto cuesta una peritación en Sevilla?", a: "Presupuesto cerrado tras consulta previa. Depende del alcance del informe y de si requiere ratificación en sala." },
     ],
     malaga: [
-      { q: "¿Comparecéis ante los juzgados de Málaga?", a: "Sí. Málaga capital, Marbella, Estepona, Fuengirola, Torremolinos y resto de partidos judiciales de la provincia." },
-      { q: "¿Qué peritajes específicos hacéis en Málaga?", a: "Patologías de edificios costeros (humedades, salinidad, carbonatación), daños por temporales, peritajes en obras nuevas (LOE), peritajes laborales, accidentes y valoraciones." },
-      { q: "¿Trabajáis con propiedades de extranjeros en la Costa del Sol?", a: "Sí. Reclamaciones por defectos de obra, valoraciones para herencias internacionales, peritajes para procedimientos judiciales con residentes extranjeros. Coordinamos con bufetes internacionales." },
-      { q: "¿Cuánto tarda el informe?", a: "15-30 días desde la visita. Para procedimientos urgentes priorizamos la entrega." },
-      { q: "¿Trabajáis para comunidades de propietarios?", a: "Sí. Reclamaciones a constructoras por defectos LOE, valoraciones de daños comunes, peritajes para juicios verbales y ordinarios." },
+      {
+        "q": "¿A qué juzgados vais en la provincia de Málaga?",
+        "a": "A los de sus once partidos judiciales: Antequera, Archidona, Coín, Estepona, Fuengirola, Málaga, Marbella, Ronda, Torremolinos, Torrox y Vélez-Málaga."
+      },
+      {
+        "q": "Tengo el juicio cerca, ¿llegáis a tiempo?",
+        "a": "Llámanos con la fecha y lo que haya que comprobar. Te decimos si podemos entregar un informe riguroso en ese plazo antes de que nos encargues nada. Si no llegamos, también te lo decimos."
+      },
+      {
+        "q": "¿Cuánto cuesta un perito judicial en Málaga?",
+        "a": "Hacemos primero un estudio de la documentación, con un importe que te confirmamos antes de empezar, y después te damos precio cerrado para el informe. El estudio se descuenta si nos lo encargas. La ratificación en juicio y los desplazamientos se presupuestan aparte."
+      },
+      {
+        "q": "¿Trabajáis con despachos de abogados y empresas?",
+        "a": "Sí. Hablamos directamente con el despacho o con el departamento jurídico, acordamos qué cuestiones debe contestar el informe y preparamos la ratificación con ellos."
+      },
+      {
+        "q": "¿Peritáis accidentes laborales?",
+        "a": "Peritamos la parte técnica: el estado y la idoneidad de la máquina, el equipo o la instalación, y la causa más probable del accidente. No valoramos lesiones, que corresponden a un perito médico."
+      },
+      {
+        "q": "¿Hacéis informes para comunidades de propietarios?",
+        "a": "Sí, sobre instalaciones comunes, daños por agua, incendios en garajes y trabajos mal ejecutados. El informe indica la causa, la solución y su coste, para reclamar o para llevarlo a la junta."
+      }
     ],
     granada: [
-      { q: "¿Comparecéis ante los juzgados de Granada?", a: "Sí. Granada capital y Costa Tropical (Motril, Almuñécar, Salobreña), así como Loja, Baza y Guadix." },
-      { q: "¿Qué peritajes hacéis en Granada?", a: "Patologías en cascos protegidos (Albayzín, Realejo), humedades, peritajes en obras nuevas, peritajes laborales y de accidentes, valoraciones e incendios." },
-      { q: "¿Trabajáis con vivienda turística en zonas patrimoniales?", a: "Sí. Peritajes de daños en viviendas de uso turístico, valoraciones, reclamaciones a propietarios o gestores." },
-      { q: "¿Cuánto tarda y cuánto cuesta?", a: "15-30 días para informe. Presupuesto cerrado tras consulta previa." },
-      { q: "¿Trabajáis con bufetes especializados en derecho de la edificación?", a: "Sí. Coordinamos con bufetes locales especializados en LOE, derecho de seguros y comunidades de propietarios." },
+      {
+        "q": "¿A qué juzgados vais en la provincia de Granada?",
+        "a": "A los de sus nueve partidos judiciales: Almuñécar, Baza, Granada, Guadix, Huéscar, Loja, Motril, Órgiva y Santa Fe."
+      },
+      {
+        "q": "¿Cuánto cuesta un informe pericial en Granada?",
+        "a": "Depende de la documentación y de las comprobaciones. Empezamos con un estudio del expediente, con un importe que te confirmamos antes, y después te damos precio cerrado para el informe. Si nos lo encargas, el estudio se descuenta. La ratificación y el desplazamiento van aparte."
+      },
+      {
+        "q": "¿Cuánto tarda?",
+        "a": "Entre 15 y 30 días desde la inspección, según el caso. Si tienes que presentar la demanda o contestarla, avísanos de la fecha antes de nada: el informe se aporta con ese escrito."
+      },
+      {
+        "q": "¿Podéis revisar el informe pericial de la otra parte?",
+        "a": "Sí. Comprobamos si sus datos y su método sostienen las conclusiones, y te damos un informe propio o preparamos con tu abogado las preguntas para su perito."
+      },
+      {
+        "q": "¿Hacéis peritajes de firmas, médicos o psicológicos en Granada?",
+        "a": "No. Solo peritamos asuntos de ingeniería: instalaciones, maquinaria, accidentes, incendios, vehículos, daños y valoraciones. Para lo demás necesitas un perito con esa titulación."
+      },
+      {
+        "q": "¿Tengo que tener abogado para encargar el informe?",
+        "a": "No para encargarlo. Muchas veces el informe sirve para reclamar o negociar antes del juicio. Si ya tienes abogado, lo mejor es que hablemos con él para ajustar el alcance."
+      }
     ],
     cordoba: [
       { q: "¿Comparecéis ante los juzgados de Córdoba?", a: "Sí. Córdoba capital y partidos judiciales de la provincia (Lucena, Puente Genil, Cabra, Montilla, Priego)." },
@@ -657,12 +878,30 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
       { q: "¿Cuánto cuesta?", a: "Presupuesto cerrado tras consulta previa." },
     ],
     almeria: [
-      { q: "¿Qué diferencia hay entre perito de parte y perito judicial?", a: "El perito de parte lo contratas tú y su informe lo aporta tu abogado. El perito de designación judicial lo nombra el juzgado. Actuamos en ambos casos, y en los dos comparecemos a ratificar el informe si nos citan." },
-      { q: "¿Comparecéis ante los juzgados de Almería?", a: "Sí. Almería capital, El Ejido, Huércal-Overa, Vera, Roquetas y resto de partidos judiciales. Ingeniero colegiado desde 1983." },
-      { q: "¿Qué peritajes hacéis en Almería?", a: "Patologías agrícolas (invernaderos, almacenes), accidentes laborales, daños por temporales, peritajes industriales y costeros, valoraciones e incendios." },
-      { q: "¿Trabajáis con peritajes en invernaderos y agricultura?", a: "Sí. Es uno de nuestros nichos. Daños por temporales, accidentes con maquinaria, peritajes de cubiertas, valoraciones de explotaciones." },
-      { q: "¿Cuánto tarda?", a: "15-30 días desde la visita." },
-      { q: "¿Cuánto cuesta?", a: "Presupuesto cerrado tras consulta previa." },
+      {
+        "q": "¿Qué diferencia hay entre perito de parte y perito judicial?",
+        "a": "Al perito de parte lo contratas tú y su informe lo aporta tu abogado. Al perito judicial lo designa el juzgado. Actuamos en los dos casos, y en los dos ratificamos el informe en la vista si nos citan."
+      },
+      {
+        "q": "¿A qué juzgados vais en la provincia de Almería?",
+        "a": "A los de sus ocho partidos judiciales: Almería, Berja, El Ejido, Huércal-Overa, Purchena, Roquetas de Mar, Vélez-Rubio y Vera."
+      },
+      {
+        "q": "¿Qué tipo de informes periciales hacéis en Almería?",
+        "a": "Los de ingeniería: accidentes con maquinaria, incendios, instalaciones, daños en naves e invernaderos, averías, vehículos y valoraciones. Si tu asunto es de otra materia, te lo decimos en la primera llamada."
+      },
+      {
+        "q": "¿Peritáis daños en invernaderos y almacenes?",
+        "a": "Sí. Daños por viento, granizo o agua, fallos de estructura e instalaciones, y accidentes con equipos. Conviene llamar cuanto antes, antes de retirar o reparar nada."
+      },
+      {
+        "q": "¿Cuánto tarda el informe pericial?",
+        "a": "Lo habitual es de 15 a 30 días desde la inspección. Si hay una fecha del juzgado, dínosla al llamar y te confirmamos si llegamos."
+      },
+      {
+        "q": "¿Cuánto cuesta un perito en Almería?",
+        "a": "Primero hacemos un estudio de la documentación, con un importe que te confirmamos antes de empezar. Con eso te damos precio cerrado para el informe, y el estudio se descuenta si nos lo encargas. La ratificación en juicio va aparte."
+      }
     ],
   },
   tasaciones: {
