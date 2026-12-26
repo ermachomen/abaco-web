@@ -599,7 +599,11 @@ export default function Home() {
                   <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">E-mail</p>
                   <p className="mt-2 text-sm leading-6 text-slate-300 break-all">info@abacoingenieria.es</p>
                 </a>
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-5 sm:col-span-2">
+                <a href="tel:+34687465486" className="rounded-2xl border border-white/10 bg-white/5 p-5 transition hover:border-sky-400/50 hover:bg-sky-500/10">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">Peritaciones</p>
+                  <p className="mt-2 text-sm leading-6 text-slate-300">687 465 486</p>
+                </a>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
                   <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">Horario</p>
                   <p className="mt-2 text-sm leading-6 text-slate-300">
                     Lun–Vie 9:00–14:00 · Lun–Jue 16:00–19:00

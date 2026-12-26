@@ -3,12 +3,14 @@ import { TELEFONO_PERITACIONES } from "../_data/telefonos";
 const siteUrl = "https://www.ingenierial.es";
 
 const MATERIAS = [
-  "Accidentes con maquinaria y equipos de trabajo",
-  "Incendios",
-  "Instalaciones eléctricas, térmicas y de protección contra incendios",
-  "Daños, humedades y defectos de ejecución",
+  "Accidentes laborales, con maquinaria y equipos de trabajo",
+  "Incendios y explosiones",
+  "Instalaciones eléctricas, térmicas, frigoríficas y de protección contra incendios",
+  "Humedades, grietas y defectos de construcción",
+  "Siniestros y discrepancias con la aseguradora",
   "Vehículos y maquinaria",
-  "Valoraciones y tasaciones",
+  "Daños por temporal en naves e invernaderos",
+  "Tasación de inmuebles, naves, maquinaria y vehículos",
 ];
 
 /** Datos esenciales del perito, visibles y en JSON-LD, para las páginas de peritaciones. */

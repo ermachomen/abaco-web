@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { telefonoDeRuta } from "../_data/telefonos";
+import { TELEFONO_PERITACIONES, telefonoDeRuta } from "../_data/telefonos";
 
 const DEFAULT_MSG =
   "Hola, me gustaría información sobre sus servicios de ingeniería.";
+
+const MSG_PERITACION = "Hola, necesito un perito para un informe pericial.";
 
 const TOPICS: { label: string; msg: string }[] = [
   {
@@ -14,7 +16,7 @@ const TOPICS: { label: string; msg: string }[] = [
   },
   {
     label: "Peritaje / informe",
-    msg: "Hola, necesito un perito para un informe pericial.",
+    msg: MSG_PERITACION,
   },
   {
     label: "Tasación",
@@ -42,9 +44,13 @@ function WhatsAppGlyph({ className }: { className?: string }) {
 }
 
 export default function WhatsAppWidget() {
-  const telefono = telefonoDeRuta(usePathname());
+  const telefonoRuta = telefonoDeRuta(usePathname());
   const [open, setOpen] = useState(false);
-  const [msg, setMsg] = useState(DEFAULT_MSG);
+  const [esPeritacion, setEsPeritacion] = useState(false);
+  const [borrador, setMsg] = useState<string | null>(null);
+  const telefono = esPeritacion ? TELEFONO_PERITACIONES : telefonoRuta;
+  const porDefecto = telefonoRuta === TELEFONO_PERITACIONES ? MSG_PERITACION : DEFAULT_MSG;
+  const msg = borrador ?? porDefecto;
   const panelRef = useRef<HTMLDivElement>(null);
   const fabRef = useRef<HTMLButtonElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
@@ -82,7 +88,7 @@ export default function WhatsAppWidget() {
   }, [open]);
 
   const waHref = `https://wa.me/${telefono.wa}?text=${encodeURIComponent(
-    msg.trim() || DEFAULT_MSG,
+    msg.trim() || porDefecto,
   )}`;
 
   return (
@@ -145,6 +151,7 @@ export default function WhatsAppWidget() {
                   type="button"
                   onClick={() => {
                     setMsg(t.msg);
+                    setEsPeritacion(t.msg === MSG_PERITACION);
                     textareaRef.current?.focus();
                   }}
                   className="rounded-full border border-slate-300 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-brand-navy hover:text-brand-navy"

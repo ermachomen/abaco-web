@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
+import PeritoFicha from "../components/PeritoFicha";
 import { TELEFONO_PERITACIONES } from "../_data/telefonos";
 import Logo from "../components/Logo";
 
@@ -156,6 +157,8 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+      <PeritoFicha titulo="Quién hace el informe pericial" zona="Almería y provincia de Almería" provincias={["Almería"]} />
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">

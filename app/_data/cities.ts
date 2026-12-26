@@ -198,14 +198,6 @@ export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: 
       { label: "Perito judicial en Almería", href: "/perito-judicial-almeria" },
       { label: "Peritaciones judiciales en Granada", href: "/peritaciones-granada" },
       { label: "Peritaciones judiciales en Málaga", href: "/peritaciones-malaga" },
-      { label: "Perito ingeniero industrial en Almería", href: "/perito-ingeniero-industrial-almeria" },
-      { label: "Perito de incendios en Almería", href: "/perito-incendios-almeria" },
-      { label: "Perito de accidentes en Almería", href: "/perito-accidentes-almeria" },
-      { label: "Perito de seguros en Almería", href: "/perito-seguros-almeria" },
-      { label: "Perito de vehículos en Almería", href: "/perito-vehiculos-almeria" },
-      { label: "Perito de humedades y vicios ocultos", href: "/perito-humedades-vicios-ocultos-almeria" },
-      { label: "Perito de daños en invernaderos", href: "/perito-danos-invernadero-almeria" },
-      { label: "Tasador en Almería", href: "/tasaciones-almeria" },
     ],
     granada: [
       {
@@ -426,6 +418,30 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
 };
 
 /** Guía normativa de una landing, redactada sobre el texto oficial de cada norma (ver «fuentes»). */
+/** Tabla «qué perito necesitas» de la provincia: asunto, qué contesta el informe y página donde se amplía. */
+export const CITY_MATERIAS: Partial<Record<string, {
+  titulo: string;
+  intro: string;
+  filas: { asunto: string; contesta: string; href: string; label: string }[];
+  fuera: string;
+}>> = {
+  almeria: {
+    titulo: "¿Qué perito necesitas en Almería?",
+    intro: "Depende del asunto. Estos son los que peritamos nosotros, para juicio, para reclamar al seguro o para llegar a un acuerdo.",
+    filas: [
+      { asunto: "Incendio en una vivienda, un local o una nave", contesta: "Dónde empezó, por qué, y cuánto valen los daños.", href: "/perito-incendios-almeria", label: "Perito de incendios" },
+      { asunto: "Accidente laboral o con una máquina", contesta: "Qué falló y si el equipo cumplía lo que se le exigía.", href: "/perito-accidentes-almeria", label: "Perito de accidentes" },
+      { asunto: "Coche, moto, furgoneta o camión", contesta: "Valor real, siniestro total, daños, averías y fallos mecánicos.", href: "/perito-vehiculos-almeria", label: "Perito de vehículos" },
+      { asunto: "El seguro rechaza el siniestro o paga de menos", contesta: "Causa y valoración propias para discutir las de la compañía.", href: "/perito-seguros-almeria", label: "Perito de seguros" },
+      { asunto: "Humedades, grietas u obra mal ejecutada", contesta: "De dónde viene el daño y cuánto cuesta repararlo, en vivienda, local o comunidad de propietarios.", href: "/perito-humedades-vicios-ocultos-almeria", label: "Perito de humedades y vicios ocultos" },
+      { asunto: "Instalación o maquinaria que falla", contesta: "Si está bien ejecutada, si cumple su reglamento y si el fallo es de fábrica, de montaje o de mantenimiento.", href: "/perito-ingeniero-industrial-almeria", label: "Perito ingeniero industrial" },
+      { asunto: "Invernadero o almacén dañado por un temporal", contesta: "Qué ha causado el viento, el granizo o el agua, y cuánto cuesta reponerlo.", href: "/perito-danos-invernadero-almeria", label: "Perito de invernaderos" },
+      { asunto: "Valor de un inmueble, una nave o maquinaria", contesta: "Cuánto vale para una herencia, un divorcio, un reparto entre socios o un juicio.", href: "/tasaciones-almeria", label: "Perito tasador" },
+    ],
+    fuera: "No peritamos lesiones (perito médico), firmas y documentos (calígrafo), móviles y correos electrónicos (informático) ni cuentas de empresa (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
+  },
+};
+
 export const CITY_GUIA: Partial<Record<Servicio, Record<string, {
   titulo: string;
   intro: string;

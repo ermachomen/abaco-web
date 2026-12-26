@@ -1,6 +1,7 @@
 "use server";
 
 import { sendMail, CONTACT_EMAIL } from "../lib/email";
+import { TELEFONO_PERITACIONES, telefonoDeRuta } from "../_data/telefonos";
 
 const esc = (v: string) =>
   v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -17,10 +18,12 @@ export async function sendEmail(formData: FormData) {
     return { success: false, error: "Por favor rellena todos los campos obligatorios." };
   }
 
+  const tipo = telefonoDeRuta(pagina) === TELEFONO_PERITACIONES ? "PERITACIÓN" : "consulta web";
+
   return sendMail({
     to: CONTACT_EMAIL,
     replyTo: email,
-    subject: `Nueva consulta web de ${nombre}${pagina ? ` (${pagina})` : ""}`,
+    subject: `Nueva ${tipo} de ${nombre}${pagina ? ` (${pagina})` : ""}`,
     html: `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
         <h2 style="color: #0f172a; border-bottom: 2px solid #0ea5e9; padding-bottom: 8px;">

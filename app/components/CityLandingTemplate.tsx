@@ -10,6 +10,7 @@ import {
   CITY_EXTRA_LINKS,
   CITY_EXTRA_SECTION,
   CITY_GUIA,
+  CITY_MATERIAS,
   CITY_SEO_OVERRIDES,
   CITY_FAQS,
   ESPECIALIDADES,
@@ -47,6 +48,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
   const seo = CITY_SEO_OVERRIDES[servicio]?.[citySlug];
   const extraSection = CITY_EXTRA_SECTION[servicio]?.[citySlug];
   const guia = CITY_GUIA[servicio]?.[citySlug];
+  const materias = esPericial ? CITY_MATERIAS[citySlug] : undefined;
 
   // Ciudades hermanas para linkado interno (todas menos la actual)
   const otrasCiudades = CITIES.filter((c) => c.slug !== citySlug);
@@ -160,6 +162,35 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
       </section>
 
       {esPericial && <PeritoFicha titulo={`Empresa de peritaciones con servicio en ${city.nombre} y provincia`} zona={`${city.nombre} y provincia de ${city.provincia}`} provincias={[city.provincia]} />}
+
+      {/* ── QUÉ PERITO NECESITAS ── */}
+      {materias && (
+        <section className="mx-auto max-w-5xl px-6 pt-16 lg:px-8">
+          <h2 className="text-3xl font-bold tracking-tight">{materias.titulo}</h2>
+          <p className="mt-4 text-slate-700 leading-relaxed">{materias.intro}</p>
+          <table className="mt-6 block w-full border-y border-slate-200 text-left text-slate-700 md:table">
+            <thead className="hidden text-sm text-slate-900 md:table-header-group">
+              <tr>
+                <th scope="col" className="py-3 pr-6 font-semibold">Tu asunto</th>
+                <th scope="col" className="py-3 pr-6 font-semibold">Qué contesta el informe</th>
+                <th scope="col" className="py-3 font-semibold">Más información</th>
+              </tr>
+            </thead>
+            <tbody className="block md:table-row-group">
+              {materias.filas.map((f) => (
+                <tr key={f.asunto} className="block border-t border-slate-200 py-4 first:border-t-0 md:table-row md:py-0 md:first:border-t">
+                  <th scope="row" className="block font-semibold text-slate-900 md:table-cell md:w-1/3 md:py-3 md:pr-6 md:align-top">{f.asunto}</th>
+                  <td className="mt-1 block leading-relaxed md:table-cell md:py-3 md:pr-6 md:align-top">{f.contesta}</td>
+                  <td className="mt-1 block md:table-cell md:py-3 md:align-top">
+                    <Link href={f.href} className="text-brand-navy underline hover:no-underline">{f.label}</Link>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="mt-4 text-slate-700 leading-relaxed">{materias.fuera}</p>
+        </section>
+      )}
 
       {/* ── CONTEXTO LOCAL ── */}
       <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8 lg:py-20">
