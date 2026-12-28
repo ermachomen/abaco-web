@@ -3,12 +3,13 @@ import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/homologacion-reforma-vehiculo";
 
 export const metadata: Metadata = {
-  title: "Homologación de Reformas de Vehículos · Llantas, 4x4, Camper, Motor",
+  title: "Homologación de Reformas de Vehículos · Llantas, 4x4, Camper",
   description:
     "Legalización y homologación de reformas en vehículos: cambio de llantas, suspensión, motor, transformación a camper, snorkel, defensas en 4x4. Conforme RD 866/2010 y Manual de Reformas de Vehículos. Toda España.",
   keywords: [
@@ -139,6 +140,7 @@ export default function HomologacionReformaVehiculoPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#formulario" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Homologación de Reformas de Vehículos" />
           </div>
         </div>
       </section>

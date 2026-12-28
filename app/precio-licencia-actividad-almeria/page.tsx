@@ -3,14 +3,15 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/precio-licencia-actividad-almeria";
 
 export const metadata: Metadata = {
-  title: "Cuánto Cuesta una Licencia de Actividad en Almería 2026",
+  title: "Precio de la Licencia de Actividad en Almería 2026 · Tabla",
   description:
-    "Precio orientativo de la licencia de actividad y apertura en Almería en 2026: proyecto técnico, tasas municipales, visado y gestión. Presupuesto cerrado sin compromiso.",
+    "Precio de la licencia de actividad y apertura en Almería en 2026: tabla de honorarios por tipo de negocio, tasas, plazos y qué encarece el proyecto técnico.",
   keywords: [
     "precio licencia actividad Almería",
     "cuánto cuesta licencia apertura Almería",
@@ -79,7 +80,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto son las tasas municipales en Almería?",
-    a: "El Ayuntamiento de Almería calcula la tasa en función de la superficie del local, la categoría de la calle y la actividad. Orientativamente, se sitúa entre 200 € y 800 € para locales pequeños y medianos. Puede consultarse la ordenanza fiscal vigente en la sede electrónica municipal.",
+    a: "Las fija la ordenanza fiscal del Ayuntamiento de Almería y dependen de la actividad y del local. No damos una cifra genérica: en el estudio previo te indicamos qué tasa corresponde a tu caso según la ordenanza vigente, que puede consultarse en la sede electrónica municipal.",
   },
   {
     q: "¿Cuánto cobra un ingeniero por el proyecto?",
@@ -91,7 +92,7 @@ const faqs = [
   },
   {
     q: "¿Dais presupuesto cerrado?",
-    a: "Sí. Después de una visita al local emitimos presupuesto cerrado por escrito, sin variaciones posteriores. Si el local no es viable, te lo decimos antes de cobrar nada.",
+    a: "Sí. Después de una visita al local emitimos presupuesto cerrado por escrito, sin variaciones posteriores. Si el local no es viable, te lo decimos antes de redactar el proyecto.",
   },
 ];
 
@@ -167,9 +168,7 @@ export default function PrecioLicenciaActividadAlmeria() {
       <section className="bg-slate-900 text-white">
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Precios 2026 · Almería</p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-            Cuánto cuesta una licencia de actividad en Almería
-          </h1>
+          <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Precio de una licencia de actividad y apertura en Almería</h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">
             Desglose orientativo por tipo de actividad, partidas que componen
             el coste total y presupuesto cerrado tras visita al local.
@@ -177,6 +176,7 @@ export default function PrecioLicenciaActividadAlmeria() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Pedir presupuesto exacto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Precio de una licencia de actividad y apertura en Almería" />
           </div>
         </div>
       </section>
@@ -214,12 +214,53 @@ export default function PrecioLicenciaActividadAlmeria() {
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">¿Qué partidas componen el precio total?</h2>
           <ul className="mt-8 space-y-4 text-slate-700">
             <li><strong>Honorarios del ingeniero:</strong> redacción del proyecto, cálculos, planos y certificados.</li>
-            <li><strong>Visado colegial:</strong> obligatorio en algunos tipos de proyecto. Suele rondar el 5-8% del honorario.</li>
+            <li><strong>Visado colegial:</strong> obligatorio solo en algunos tipos de proyecto.</li>
             <li><strong>Tasas municipales:</strong> según ordenanza fiscal del Ayuntamiento de Almería. Dependen de superficie y actividad.</li>
             <li><strong>Impuesto de construcciones (ICIO):</strong> solo si la licencia lleva obra asociada.</li>
             <li><strong>Estudios adicionales:</strong> acústico, de humos, plan de autoprotección (según el caso).</li>
           </ul>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-6 pt-20 lg:px-8">
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Qué sube y qué baja el precio en Almería</h2>
+        <div className="mt-6 space-y-4 text-slate-700 leading-relaxed">
+          <p>Una tienda pequeña del centro o de una barriada, sin obra y con la instalación eléctrica al día, se queda en la parte baja de la tabla. Un restaurante del Casco Histórico con cocina, un taller en un polígono o un local con música suben, porque hay que calcular y justificar más cosas.</p>
+          <p>Trabajamos con los mismos honorarios en la capital y en El Ejido, Roquetas de Mar, Vícar, Níjar, Adra, Huércal-Overa o Vera. Lo que cambia de un municipio a otro son las tasas y la ordenanza.</p>
+        </div>
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
+          <article className="rounded-2xl border border-slate-200 bg-white p-6">
+            <h3 className="text-lg font-semibold">Lo encarece</h3>
+            <ul className="mt-3 space-y-2 text-slate-600">
+              <li>· Cocina con salida de humos o maquinaria.</li>
+              <li>· Música, que obliga a estudiar el aislamiento acústico.</li>
+              <li>· Obras en el local, con su dirección y su certificado final.</li>
+              <li>· Calificación ambiental, como en un bar o un taller grande.</li>
+              <li>· Un local sin planos o con la instalación eléctrica antigua.</li>
+            </ul>
+          </article>
+          <article className="rounded-2xl border border-slate-200 bg-white p-6">
+            <h3 className="text-lg font-semibold">Lo abarata</h3>
+            <ul className="mt-3 space-y-2 text-slate-600">
+              <li>· Que el local ya tuviera licencia para la misma actividad.</li>
+              <li>· Tener planos y certificados de las instalaciones.</li>
+              <li>· Un cambio de titular sin modificar nada.</li>
+              <li>· Un comercio pequeño que abre con declaración responsable.</li>
+              <li>· Entrada sin escalones y un aseo accesible ya hecho.</li>
+            </ul>
+          </article>
+        </div>
+        <h3 className="mt-10 text-lg font-semibold">Mira los requisitos de tu negocio</h3>
+        <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
+            <li>·{" "}<Link href="/licencia-bar-restaurante-almeria" className="text-sky-700 underline hover:no-underline">Licencia de bar y restaurante</Link></li>
+            <li>·{" "}<Link href="/licencia-apertura-local-comercial-almeria" className="text-sky-700 underline hover:no-underline">Licencia de tienda o local comercial</Link></li>
+            <li>·{" "}<Link href="/licencia-apertura-taller-almeria" className="text-sky-700 underline hover:no-underline">Licencia de taller mecánico</Link></li>
+            <li>·{" "}<Link href="/licencia-apertura-gimnasio-almeria" className="text-sky-700 underline hover:no-underline">Licencia de gimnasio</Link></li>
+            <li>·{" "}<Link href="/licencia-apertura-peluqueria-almeria" className="text-sky-700 underline hover:no-underline">Licencia de peluquería o estética</Link></li>
+            <li>·{" "}<Link href="/licencia-apertura-clinica-almeria" className="text-sky-700 underline hover:no-underline">Licencia de clínica</Link></li>
+            <li>·{" "}<Link href="/licencia-discoteca-pub-almeria" className="text-sky-700 underline hover:no-underline">Licencia de pub o discoteca</Link></li>
+            <li>·{" "}<Link href="/cambio-titularidad-licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">Cambio de titularidad en un traspaso</Link></li>
+        </ul>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">

@@ -3,12 +3,13 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 import { CITIES } from "../_data/cities";
 
 const siteUrl = "https://www.ingenierial.es";
 
 export const metadata: Metadata = {
-  title: "Tasaciones Técnicas · Inmuebles, Maquinaria e Industria · Toda España",
+  title: "Tasaciones Técnicas · Inmuebles, Maquinaria e Industria",
   description:
     "Tasaciones técnicas de inmuebles, maquinaria, vehículos e industria para herencias, divorcios, Hacienda, ITP, ISD y procedimientos judiciales. Ingeniero técnico colegiado, ámbito nacional, presupuesto cerrado.",
   keywords: [
@@ -164,6 +165,7 @@ export default function TasacionesPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Tasaciones Técnicas y Valoraciones" />
           </div>
           <p className="mt-6 text-sm text-slate-400">Desde 250 € · Entrega habitual en 7-15 días · Presupuesto cerrado sin compromiso</p>
         </div>

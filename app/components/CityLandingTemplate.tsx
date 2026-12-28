@@ -2,6 +2,7 @@ import Link from "next/link";
 import ContactForm from "./ContactForm";
 import SiteFooter from "./SiteFooter";
 import PeritoFicha from "./PeritoFicha";
+import BotonWhatsApp from "./BotonWhatsApp";
 import { TELEFONO, TELEFONO_PERITACIONES } from "../_data/telefonos";
 import Logo from "./Logo";
 import {
@@ -157,6 +158,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
             <a href={`tel:${telefono.tel}`} className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">
               Llamar {telefono.texto}
             </a>
+            <BotonWhatsApp asunto={`${config.nombreCorto} en ${city.nombre}`} />
           </div>
         </div>
       </section>
@@ -182,7 +184,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
                   <th scope="row" className="block font-semibold text-slate-900 md:table-cell md:w-1/3 md:py-3 md:pr-6 md:align-top">{f.asunto}</th>
                   <td className="mt-1 block leading-relaxed md:table-cell md:py-3 md:pr-6 md:align-top">{f.contesta}</td>
                   <td className="mt-1 block md:table-cell md:py-3 md:align-top">
-                    <Link href={f.href} className="text-brand-navy underline hover:no-underline">{f.label}</Link>
+                    {f.href && <Link href={f.href} className="text-brand-navy underline hover:no-underline">{f.label}</Link>}
                   </td>
                 </tr>
               ))}
@@ -400,9 +402,12 @@ export function buildCityLandingMetadata(servicio: Servicio, citySlug: string) {
   const config = SERVICIOS[servicio];
   const path = `${config.pathPrefix}${citySlug}`;
   const seo = CITY_SEO_OVERRIDES[servicio]?.[citySlug];
+  const base = `${config.nombreSeo} ${city.preposicion} ${city.nombre}`;
+  const largo = `${base} · Colegiado 1983`;
 
   return {
-    title: { absolute: seo?.titulo ?? `${config.nombreSeo} ${city.preposicion} ${city.nombre} · Colegiado 1983` },
+    // Google corta los títulos hacia los 60 caracteres
+    title: { absolute: seo?.titulo ?? (largo.length <= 60 ? largo : base) },
     description: seo?.descripcion ?? `${config.descripcionCorta} En ${city.nombre}: ingeniero colegiado desde 1983, respuesta en 24 h.`,
     keywords: buildKeywords(servicio, city),
     alternates: { canonical: path, languages: { "es-ES": path } },

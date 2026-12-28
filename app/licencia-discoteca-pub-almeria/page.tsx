@@ -3,12 +3,13 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/licencia-discoteca-pub-almeria";
 
 export const metadata: Metadata = {
-  title: "Licencia de Discoteca, Pub y Ocio Nocturno en Almería · Requisitos",
+  title: "Licencia de Discoteca, Pub y Ocio Nocturno en Almería",
   description: "Licencia para discotecas, pubs y salas de fiesta en Almería: aforo, insonorización, limitador acústico, protección contra incendios y horarios. Proyecto con ingeniero colegiado y presupuesto cerrado.",
   keywords: ["licencia discoteca Almería","licencia pub Almería","licencia sala de fiestas Almería","proyecto discoteca Almería","insonorización discoteca Almería","limitador acústico discoteca Almería","licencia ocio nocturno Almería","aislamiento acústico pub Almería","ingeniero discotecas Almería","declaración responsable efectos ambientales discoteca","protección contra incendios discoteca Almería","licencia ambiental discoteca Andalucía"],
   alternates: { canonical: path, languages: { "es-ES": path } },
@@ -145,6 +146,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Licencia de Discoteca, Pub y Ocio Nocturno en Almería" />
           </div>
         </div>
       </section>

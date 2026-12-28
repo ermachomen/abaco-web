@@ -2,6 +2,8 @@ import Link from "next/link";
 import ContactForm from "./ContactForm";
 import SiteFooter from "./SiteFooter";
 import Logo from "./Logo";
+import BotonWhatsApp from "./BotonWhatsApp";
+import { serviciosMunicipio, TRAMITE_POR_NEGOCIO } from "../_data/municipio-servicios";
 import {
   MUNICIPIOS_ALMERIA,
   type MunicipioAlmeria,
@@ -104,6 +106,7 @@ export default function AlmeriaMunicipioLanding({
   };
 
   const otros = relacionados(m);
+  const servicios = serviciosMunicipio(m.slug, m.nombre);
 
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -151,6 +154,7 @@ export default function AlmeriaMunicipioLanding({
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto={`Licencia de apertura en ${m.nombre}`} />
           </div>
         </div>
       </section>
@@ -175,6 +179,33 @@ export default function AlmeriaMunicipioLanding({
         </div>
       </section>
 
+      <section className="mx-auto max-w-5xl px-6 pt-20 lg:px-8">
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Qué trámite necesita cada negocio en {m.nombre}</h2>
+        <table className="mt-6 block w-full border-y border-slate-200 text-left text-slate-700 md:table">
+          <thead className="hidden text-sm text-slate-900 md:table-header-group">
+            <tr>
+              <th scope="col" className="py-3 pr-6 font-semibold">Negocio</th>
+              <th scope="col" className="py-3 pr-6 font-semibold">Trámite</th>
+              <th scope="col" className="py-3 font-semibold">Más información</th>
+            </tr>
+          </thead>
+          <tbody className="block md:table-row-group">
+            {TRAMITE_POR_NEGOCIO.map((f) => (
+              <tr key={f.negocio} className="block border-t border-slate-200 py-4 first:border-t-0 md:table-row md:py-0 md:first:border-t">
+                <th scope="row" className="block font-semibold text-slate-900 md:table-cell md:w-1/3 md:py-3 md:pr-6 md:align-top">{f.negocio}</th>
+                <td className="mt-1 block leading-relaxed md:table-cell md:py-3 md:pr-6 md:align-top">{f.tramite}</td>
+                <td className="mt-1 block md:table-cell md:py-3 md:align-top">
+                  <Link href={f.enlace.href} className="text-sky-700 underline hover:no-underline">{f.enlace.label}</Link>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="mt-4 text-sm text-slate-600 leading-relaxed">
+          Fuentes: Ley 7/2007 de Andalucía (GICA), Anexo I, y Ley 12/2012, textos consolidados del BOE. Además se aplica la ordenanza del Ayuntamiento de {m.nombre}, que revisamos en cada caso.
+        </p>
+      </section>
+
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="rounded-2xl border border-sky-100 bg-sky-50 p-6 sm:p-8">
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Ingeniero colegiado, presupuesto cerrado</h2>
@@ -189,7 +220,26 @@ export default function AlmeriaMunicipioLanding({
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-6 pb-20 lg:px-8">
+      <section className="bg-slate-50">
+        <div className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Otros trabajos de ingeniería en {m.nombre}</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {servicios.map((s) => (
+              <article key={s.titulo} className="rounded-2xl border border-slate-200 bg-white p-6">
+                <h3 className="text-lg font-semibold text-slate-900">{s.titulo}</h3>
+                <p className="mt-3 text-slate-600 leading-relaxed">{s.texto}</p>
+                <ul className="mt-4 space-y-2 text-sm">
+                  {s.enlaces.map((e) => (
+                    <li key={e.href}><Link href={e.href} className="text-sky-700 underline hover:no-underline">{e.label}</Link></li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Preguntas frecuentes</h2>
         <div className="mt-8 space-y-6">
           {m.faqs.map((f) => (

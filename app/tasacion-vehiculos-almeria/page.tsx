@@ -3,12 +3,13 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/tasacion-vehiculos-almeria";
 
 export const metadata: Metadata = {
-  title: "Tasación y valoración de vehículos en Almería - Perito ingeniero",
+  title: "Tasación y valoración de vehículos en Almería · Perito",
   description: "Tasación de vehículos en Almería: valor venal, discrepancia con el seguro en siniestro total, herencia, flotas y vehículos clásicos. Ingeniero colegiado, presupuesto cerrado.",
   keywords: ["tasación de vehículos Almería","valoración de coches Almería","perito tasador de vehículos Almería","valor venal vehículo Almería","contraperitaje siniestro total coche","tasación vehículo herencia Almería","valoración flota vehículos Almería","tasación maquinaria agrícola Almería","tasación coche clásico Almería","informe pericial vehículo Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
@@ -145,6 +146,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Tasación y valoración de vehículos en Almería" />
           </div>
         </div>
       </section>

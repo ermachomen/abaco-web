@@ -21,7 +21,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: "Estudio de Ingeniería | Abaco Ingeniería",
-    template: "%s | Abaco Ingeniería",
+    // Sin marca: Google ya muestra el nombre del sitio y cortaba los títulos
+    template: "%s",
   },
   description:
     "Estudio de ingeniería con ingeniero colegiado desde 1983: licencias de apertura, proyectos, peritaciones, tasaciones y homologación de vehículos en toda España.",

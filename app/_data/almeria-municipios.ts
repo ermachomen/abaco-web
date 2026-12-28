@@ -1291,9 +1291,10 @@ export function getMunicipio(slug: string): MunicipioAlmeria | undefined {
 
 export function buildMunicipioMetadata(m: MunicipioAlmeria): Metadata {
   const path = `/licencia-actividad-${m.slug}`;
+  const base = `Licencia de Actividad y Apertura en ${m.nombre}`;
   return {
-    title: `Licencia de Actividad y Apertura en ${m.nombre} | Ingeniero`,
-    description: `Proyecto técnico y tramitación de licencia de apertura y actividad en ${m.nombre}: comercios, hostelería, talleres, naves e industrias. Ingeniero colegiado, visita al local y presupuesto cerrado.`,
+    title: `${base} | Ingeniero`.length <= 60 ? `${base} | Ingeniero` : base,
+    description: `Licencia de apertura y actividad en ${m.nombre}: proyecto técnico y trámite para bares, tiendas, talleres y naves. Ingeniero colegiado desde 1983.`,
     keywords: [
       `licencia de actividad ${m.nombre}`,
       `licencia de apertura ${m.nombre}`,

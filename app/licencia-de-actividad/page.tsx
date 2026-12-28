@@ -3,6 +3,7 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 import { CITIES } from "../_data/cities";
 import { MUNICIPIOS_ALMERIA } from "../_data/almeria-municipios";
 
@@ -12,7 +13,7 @@ const MUNICIPIOS_LICENCIA = MUNICIPIOS_ALMERIA.map((m) => ({ slug: m.slug, nombr
 const siteUrl = "https://www.ingenierial.es";
 
 export const metadata: Metadata = {
-  title: "Licencias de Actividad y Apertura en Toda España · Proyecto Técnico",
+  title: "Licencias de Actividad y Apertura en Toda España · Proyecto",
   description:
     "Proyecto técnico y tramitación completa de licencias de actividad y apertura en toda España: locales, comercios, hostelería, talleres e industrias. Ingeniero técnico colegiado, ámbito nacional, gestión 100% online.",
   keywords: [
@@ -211,6 +212,7 @@ export default function LicenciaActividadPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Licencias de Actividad y Apertura en toda España" />
           </div>
         </div>
       </section>

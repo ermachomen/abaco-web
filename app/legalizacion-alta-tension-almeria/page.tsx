@@ -3,12 +3,13 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/legalizacion-alta-tension-almeria";
 
 export const metadata: Metadata = {
-  title: "Legalización de Alta Tensión y Centros de Transformación Almería",
+  title: "Legalización de Alta Tensión en Almería · Transformadores",
   description: "Legalizamos centros de transformación y líneas de alta tensión en Almería: proyecto de ingeniero y puesta en servicio ante la Junta. Pide presupuesto.",
   keywords: ["legalización alta tensión Almería","centro de transformación Almería","proyecto centro de transformación Almería","legalizar línea de alta tensión Almería","ficha técnica alta tensión un solo usuario Andalucía","puesta en servicio PUES Almería","ingeniero alta tensión Almería","inspección OCA centro de transformación Almería","CT abonado Almería","proyecto RAT RD 337/2014"],
   alternates: { canonical: path, languages: { "es-ES": path } },
@@ -147,6 +148,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Legalización de alta tensión y centros de transformación en Almería" />
           </div>
         </div>
       </section>

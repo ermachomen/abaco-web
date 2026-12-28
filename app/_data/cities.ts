@@ -154,7 +154,7 @@ export const ESPECIALIDADES: Record<
       { titulo: "Declaración responsable", cuerpo: "Para actividades inocuas o de menor incidencia, la vía más ágil: documentación técnica y certificado que permiten iniciar la actividad desde su presentación, asumiendo el titular la responsabilidad del cumplimiento.", href: "/declaracion-responsable-actividad-almeria" },
       { titulo: "Cambio de titularidad", cuerpo: "Si traspasas o adquieres un negocio que ya tiene licencia, el cambio de titularidad es el trámite correcto, siempre que la actividad y el local no se modifiquen. Comprobamos antes que la licencia existente es válida.", href: "/cambio-titularidad-licencia-actividad-almeria" },
       { titulo: "Bares, restaurantes y hostelería", cuerpo: "Cocina y salida de humos, aforo, aseos, accesibilidad, insonorización y veladores. Es el sector con más requerimientos municipales, y donde revisar el local antes de firmar el alquiler ahorra disgustos.", href: "/licencia-bar-restaurante-almeria" },
-      { titulo: "Peluquería, estética, tienda, gimnasio, academia u oficina", cuerpo: "Qué piden en Almería para cada tipo de negocio y qué revisar en el local antes de firmar el alquiler.", href: "/licencia-apertura-negocios-almeria" },
+      { titulo: "Peluquería, estética, tienda, gimnasio, academia u oficina", cuerpo: "Qué se pide para cada tipo de negocio y qué revisar en el local antes de firmar el alquiler.", href: "/licencia-apertura-negocios-almeria" },
       { titulo: "Clínicas, consultas y centros sanitarios", cuerpo: "Licencia municipal del local y coordinación con la autorización sanitaria de la Junta de Andalucía.", href: "/licencia-apertura-clinica-almeria" },
       { titulo: "Talleres mecánicos, chapa y pintura", cuerpo: "Licencia del taller, residuos, ventilación e instalación eléctrica de fuerza.", href: "/licencia-apertura-taller-almeria" },
       { titulo: "Discotecas, pubs y ocio nocturno", cuerpo: "Actividad recreativa con exigencias muy superiores: aislamiento acústico, limitador-registrador, evacuación dimensionada al aforo y horarios. Nada que ver con tramitar un bar sin música.", href: "/licencia-discoteca-pub-almeria" },
@@ -250,6 +250,18 @@ export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: 
       { label: "Tasación pericial contradictoria", href: "/tasacion-pericial-contradictoria-almeria" },
       { label: "Cuánto cuesta una tasación en Almería", href: "/precio-tasacion-almeria" },
     ],
+    granada: [
+      { label: "Perito judicial en Granada: informes periciales", href: "/peritaciones-granada" },
+      { label: "Licencia de apertura en Granada", href: "/licencia-actividad-granada" },
+      { label: "Homologación de vehículos en Granada", href: "/homologacion-vehiculos-granada" },
+      { label: "Tasaciones en Almería", href: "/tasaciones-almeria" },
+    ],
+    malaga: [
+      { label: "Perito judicial en Málaga: informes periciales", href: "/peritaciones-malaga" },
+      { label: "Licencia de apertura en Málaga y Costa del Sol", href: "/licencia-actividad-malaga" },
+      { label: "Homologación de vehículos en Málaga", href: "/homologacion-vehiculos-malaga" },
+      { label: "Ficha técnica reducida en Málaga", href: "/ficha-tecnica-reducida-malaga" },
+    ],
   },
   "licencia-actividad": {
     almeria: [
@@ -279,12 +291,17 @@ export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: 
       { label: "Licencia de apertura de bar o restaurante en Málaga", href: "/licencia-bar-restaurante-malaga" },
       { label: "Licencia de apertura en Vélez-Málaga y la Axarquía", href: "/licencia-actividad-velez-malaga" },
       { label: "Cuánto cuesta una licencia de actividad en Málaga", href: "/precio-licencia-actividad-malaga" },
+      { label: "Peritaciones en Málaga", href: "/peritaciones-malaga" },
+      { label: "Tasaciones en Málaga", href: "/tasaciones-malaga" },
       { label: "Homologación de vehículos en Málaga", href: "/homologacion-vehiculos-malaga" },
     ],
     granada: [
       { label: "Licencia de apertura de bar o restaurante en Granada", href: "/licencia-bar-restaurante-granada" },
       { label: "Cuánto cuesta una licencia de actividad en Granada", href: "/precio-licencia-actividad-granada" },
+      { label: "Peritaciones en Granada", href: "/peritaciones-granada" },
+      { label: "Tasaciones en Granada", href: "/tasaciones-granada" },
       { label: "Homologación de vehículos en Granada", href: "/homologacion-vehiculos-granada" },
+      { label: "Homologar camper en Granada", href: "/homologacion-camper-granada" },
     ],
   },
 };
@@ -296,6 +313,16 @@ export const CITY_SEO_OVERRIDES: Partial<Record<Servicio, Record<string, { titul
       titulo: "Licencia de Apertura y Actividad en Almería · Proyecto Técnico",
       h1: "Licencia de Actividad y Apertura en Almería",
       descripcion: "Licencia de apertura en Almería: declaración responsable, calificación ambiental y proyecto de actividad según la ordenanza municipal. Ingeniero colegiado.",
+    },
+    granada: {
+      titulo: "Licencia de Apertura en Granada · Proyecto de Actividad",
+      h1: "Licencia de Apertura y Actividad en Granada",
+      descripcion: "Licencia de apertura en Granada y provincia: proyecto de actividad, declaración responsable y calificación ambiental para bares, tiendas y talleres.",
+    },
+    malaga: {
+      titulo: "Licencia de Apertura en Málaga y Costa del Sol · Proyecto",
+      h1: "Licencia de Apertura y Actividad en Málaga y la Costa del Sol",
+      descripcion: "Licencia de apertura en Málaga, Marbella, Fuengirola y Costa del Sol: proyecto de actividad y tramitación para bares, tiendas, clínicas y talleres.",
     },
   },
   peritaciones: {
@@ -321,6 +348,16 @@ export const CITY_SEO_OVERRIDES: Partial<Record<Servicio, Record<string, { titul
       h1: "Tasador y tasaciones periciales en Almería",
       descripcion: "Tasador en Almería: viviendas, locales, naves, fincas y vehículos para herencias, divorcios, Hacienda y juzgado. Presupuesto cerrado y respuesta en 24 h.",
     },
+    granada: {
+      titulo: "Tasador en Granada · Tasación de Viviendas, Fincas y Naves",
+      h1: "Tasador y tasaciones periciales en Granada",
+      descripcion: "Tasador en Granada: viviendas, locales, fincas, naves y maquinaria para herencias, divorcios, Hacienda y juzgado. Informe firmado y presupuesto cerrado.",
+    },
+    malaga: {
+      titulo: "Tasador en Málaga · Tasación de Viviendas y Terrenos",
+      h1: "Tasador y tasaciones periciales en Málaga y la Costa del Sol",
+      descripcion: "Tasador en Málaga, Marbella, Mijas, Benalmádena y Torremolinos: viviendas, terrenos y locales para herencias, divorcios, Hacienda y valoraciones judiciales.",
+    },
   },
 };
 
@@ -341,6 +378,36 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
         "El contrato de alquiler o las escrituras, o los datos del propietario si aún no has firmado.",
         "La licencia o la declaración responsable anterior del local, si la hubo.",
         "Los boletines o certificados de las instalaciones que ya existan: electricidad, climatización o gas.",
+      ],
+    },
+    granada: {
+      titulo: "Ingeniero para tu licencia de apertura en Granada",
+      parrafos: [
+        "Si vas a abrir un bar en Pedro Antonio, una tienda en Recogidas o un taller en un polígono del área metropolitana, el primer paso es el mismo: saber si el local sirve para esa actividad. Lo visitamos, revisamos planos e instalaciones y te decimos qué habría que cambiar antes de que firmes el alquiler.",
+        "Después redactamos el proyecto de actividad, seguimos la obra si la hay, firmamos el certificado final y presentamos el expediente por la sede electrónica. Trabajamos en Granada capital y en Armilla, Maracena, Albolote, Las Gabias, La Zubia, Motril, Almuñécar, Loja, Baza y Guadix. El proyecto lo firma un ingeniero técnico industrial colegiado desde 1983.",
+      ],
+      casosTitulo: "Negocios para los que nos llaman en la provincia",
+      casos: [
+        "Bares, cafeterías y restaurantes, con salida de humos y aislamiento acústico.",
+        "Tiendas, peluquerías, academias y clínicas en locales de barrio.",
+        "Talleres mecánicos, carpinterías y almacenes en polígonos.",
+        "Traspasos de negocios: comprobar si la licencia que hay sirve y cambiar el titular.",
+        "Locales que llevan tiempo cerrados o que nunca tuvieron los papeles completos.",
+      ],
+    },
+    malaga: {
+      titulo: "Ingeniero para tu licencia de apertura en Málaga y la Costa del Sol",
+      parrafos: [
+        "En la costa el tiempo cuesta dinero: cada mes con el local cerrado es un mes de alquiler sin ingresos. Por eso empezamos por lo que más retrasa una apertura, que suele ser la salida de humos, el ruido, los aseos accesibles y la calificación ambiental, y lo resolvemos antes de dibujar el resto.",
+        "Redactamos el proyecto de actividad, seguimos la adecuación del local y presentamos el expediente por la sede electrónica de cada ayuntamiento. Vamos a ver locales en Málaga capital, Torremolinos, Benalmádena, Fuengirola, Mijas, Marbella, Estepona, Vélez-Málaga, Rincón de la Victoria, Alhaurín de la Torre y Antequera.",
+      ],
+      casosTitulo: "Negocios para los que nos llaman en la provincia",
+      casos: [
+        "Bares, restaurantes y cafeterías, con cocina o sin ella.",
+        "Clínicas, centros de estética, gimnasios y estudios.",
+        "Tiendas y supermercados de barrio.",
+        "Talleres, lavaderos y naves en los polígonos de Málaga y el Guadalhorce.",
+        "Traspasos en los que el nuevo titular quiere saber si la licencia anterior sirve.",
       ],
     },
   },
@@ -414,6 +481,36 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
         "Vehículos, flotas y clásicos.",
       ],
     },
+    granada: {
+      titulo: "Perito tasador en Granada: cuándo te sirve nuestro informe",
+      parrafos: [
+        "Una tasación hace falta cuando hay que ponerse de acuerdo en un valor o demostrarlo: repartir una herencia, liquidar un divorcio, comprar la parte de un hermano, contestar a Hacienda o aportar una prueba en un juicio. Visitamos el inmueble o la finca, buscamos comparables de la zona y explicamos en el informe cómo se llega a la cifra.",
+        "Son tasaciones periciales, no hipotecarias: no sirven para pedir un préstamo, porque Abaco no es una sociedad de tasación homologada por el Banco de España. Si el asunto acaba en el juzgado, el mismo técnico que firma el informe va a explicarlo.",
+      ],
+      casosTitulo: "Bienes que tasamos en la provincia",
+      casos: [
+        "Pisos y casas en Granada capital, el cinturón, la Costa Tropical y el Altiplano.",
+        "Casas en el Albaicín o el Realejo, donde la protección del edificio influye en el valor.",
+        "Fincas de olivar, almendro y regadío, cortijos y construcciones agrícolas.",
+        "Naves, locales y maquinaria de empresas.",
+        "Vehículos, flotas y clásicos.",
+      ],
+    },
+    malaga: {
+      titulo: "Valoraciones judiciales y tasaciones en Málaga, Marbella, Mijas y Torremolinos",
+      parrafos: [
+        "Si un juzgado, un notario o Hacienda te pide el valor de un inmueble, necesitas un informe que aguante preguntas. Visitamos el bien, documentamos su estado, comparamos con ventas y ofertas de la misma zona y lo dejamos por escrito, con el cálculo a la vista. Si hay juicio, vamos a explicarlo.",
+        "Hacemos valoraciones judiciales en Torremolinos, Benalmádena, Mijas, Fuengirola, Marbella, Estepona, Vélez-Málaga y el resto de la provincia. También tasamos terrenos, con su situación urbanística y sus accesos, sin que tengas que firmar una exclusiva con nadie. No hacemos tasaciones hipotecarias: Abaco no es una sociedad de tasación homologada por el Banco de España.",
+      ],
+      casosTitulo: "Encargos habituales en la provincia",
+      casos: [
+        "Herencias con viviendas en la costa, también con herederos que viven fuera de España.",
+        "Divorcios y extinción de condominio: cuánto vale la parte de cada uno.",
+        "Terrenos y parcelas, urbanos y rústicos.",
+        "Locales, naves, instalaciones y maquinaria de negocios.",
+        "Desacuerdos con el valor que ha fijado Hacienda.",
+      ],
+    },
   },
 };
 
@@ -422,7 +519,7 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
 export const CITY_MATERIAS: Partial<Record<string, {
   titulo: string;
   intro: string;
-  filas: { asunto: string; contesta: string; href: string; label: string }[];
+  filas: { asunto: string; contesta: string; href?: string; label?: string }[];
   fuera: string;
 }>> = {
   almeria: {
@@ -439,6 +536,36 @@ export const CITY_MATERIAS: Partial<Record<string, {
       { asunto: "Valor de un inmueble, una nave o maquinaria", contesta: "Cuánto vale para una herencia, un divorcio, un reparto entre socios o un juicio.", href: "/tasaciones-almeria", label: "Perito tasador" },
     ],
     fuera: "No peritamos lesiones (perito médico), firmas y documentos (calígrafo), móviles y correos electrónicos (informático) ni cuentas de empresa (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
+  },
+  granada: {
+    titulo: "¿Qué perito necesitas en Granada?",
+    intro: "Busca tu asunto en la tabla. Son los que peritamos nosotros en Granada capital y en toda la provincia, para juicio, para el seguro o para negociar.",
+    filas: [
+      { asunto: "Obra mal hecha, sin terminar o cobrada de más", contesta: "Qué se ejecutó, qué falta y cuánto cuesta corregirlo. Es lo que se suele llamar peritación de obras." },
+      { asunto: "Comunidad de propietarios", contesta: "Humedades, filtraciones, garajes e instalaciones comunes: causa, reparación y presupuesto." },
+      { asunto: "Incendio en una vivienda, un local o una nave", contesta: "Dónde empezó, por qué, y cuánto valen los daños." },
+      { asunto: "El seguro rechaza el siniestro o paga de menos", contesta: "Causa y valoración propias para discutir las de la compañía." },
+      { asunto: "Accidente de trabajo o con una máquina", contesta: "Qué falló, qué medidas de seguridad faltaban y si el equipo cumplía lo exigible." },
+      { asunto: "Instalación, maquinaria o equipo industrial", contesta: "Si está bien montado, si cumple su reglamento y de quién es el fallo." },
+      { asunto: "Coche, moto, furgoneta o camión", contesta: "Valor real, siniestro total, averías y reparaciones mal hechas.", href: "/homologacion-vehiculos-granada", label: "Vehículos en Granada" },
+      { asunto: "Valor de una vivienda, una finca o una nave", contesta: "Cuánto vale para una herencia, un divorcio o un juicio.", href: "/tasaciones-granada", label: "Tasador en Granada" },
+    ],
+    fuera: "No peritamos firmas ni documentos (perito calígrafo), lesiones (médico), ordenadores y móviles (informático) ni contabilidad (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
+  },
+  malaga: {
+    titulo: "¿Qué perito necesitas en Málaga?",
+    intro: "Depende de lo que haya que demostrar. Estos son los asuntos que peritamos en Málaga capital, la Costa del Sol, la Axarquía y el interior.",
+    filas: [
+      { asunto: "Daños o defectos en una vivienda", contesta: "Humedades, grietas y reformas mal ejecutadas: de dónde viene el daño y cuánto cuesta repararlo." },
+      { asunto: "Obra o reforma que no se ajusta a lo contratado", contesta: "Qué se ha hecho, qué falta y qué valor tiene, partida por partida." },
+      { asunto: "Accidente laboral", contesta: "Cómo ocurrió, qué falló en la máquina, el andamio o la instalación y qué protección faltaba." },
+      { asunto: "Accidente de tráfico o avería de un vehículo", contesta: "Compatibilidad de los daños, valor del vehículo y origen de la avería.", href: "/homologacion-vehiculos-malaga", label: "Vehículos en Málaga" },
+      { asunto: "Comunidad de propietarios", contesta: "Filtraciones, garajes, piscinas y climatización común: causa y coste de la reparación." },
+      { asunto: "Incendio o daños por agua", contesta: "Origen, causa y valoración para reclamar al seguro o al responsable." },
+      { asunto: "Instalaciones de hoteles y restaurantes", contesta: "Si la climatización, la cocina o la electricidad están bien ejecutadas y cumplen su reglamento." },
+      { asunto: "Valor de un inmueble o un terreno", contesta: "Cuánto vale para una herencia, un divorcio, un reparto o un juicio.", href: "/tasaciones-malaga", label: "Tasador en Málaga" },
+    ],
+    fuera: "No peritamos lesiones (perito médico), firmas y documentos (calígrafo), móviles y correos electrónicos (informático), sueldos ni cuentas (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
   },
 };
 
@@ -552,6 +679,91 @@ export const CITY_GUIA: Partial<Record<Servicio, Record<string, {
     }
   },
   "licencia-actividad": {
+    granada: {
+      titulo: "Licencia de apertura en Granada: qué trámite toca según el negocio",
+      intro: "Hay dos normas que se aplican en toda la provincia: la ley andaluza de calidad ambiental y la ley estatal del comercio. Sobre ellas, cada ayuntamiento tiene su propia ordenanza, que revisamos en cada caso.",
+      bloques: [
+        {
+          titulo: "Tiendas y servicios de barrio",
+          parrafos: [
+            "Un comercio minorista, una peluquería, una academia de idiomas o una tintorería no necesitan licencia previa si su superficie útil de exposición y venta al público no pasa de 750 m². Se abre con una declaración responsable o una comunicación previa, y hay que tener la documentación que acredita que el local cumple, incluido el proyecto firmado por un técnico cuando corresponda.",
+            "Un taller, una carnicería o una frutería pueden necesitar además un trámite ambiental, que depende de la superficie construida.",
+          ],
+        },
+        {
+          titulo: "Bares, restaurantes y locales con música",
+          parrafos: [
+            "Los restaurantes, cafeterías, pubs y bares están sometidos a calificación ambiental. Hay que presentar un análisis ambiental junto con el proyecto técnico, y el Ayuntamiento tiene un plazo máximo de tres meses desde que la documentación está completa. Si no contesta, no se puede dar por concedida.",
+            "La actividad se pone en marcha cuando el técnico director certifica que el local se ha ejecutado conforme al proyecto y a las condiciones de la calificación. Conviene contar con ese plazo antes de fijar la fecha de apertura.",
+          ],
+        },
+        {
+          titulo: "Locales en el Albaicín, el Realejo y el Centro histórico",
+          parrafos: [
+            "La regla de abrir sin licencia previa no se aplica a las actividades que tengan impacto en el patrimonio histórico-artístico, ni a las que ocupen dominio público, como una terraza. En un edificio protegido hay que comprobarlo antes de firmar, porque cambia el trámite y también lo que se puede hacer con la fachada, los rótulos o la salida de humos.",
+          ],
+        },
+        {
+          titulo: "Qué mirar antes de alquilar",
+          parrafos: ["Con estas cinco respuestas sabemos si el local es viable y cuánto costará ponerlo al día."],
+          lista: [
+            "Qué actividad tuvo antes y si queda documentación de la licencia.",
+            "Si hay salida de humos hasta la cubierta o sitio para hacerla.",
+            "Qué viviendas tiene encima y al lado, por el ruido.",
+            "Si se entra sin escalones y cabe un aseo accesible.",
+            "Qué potencia eléctrica tiene y de cuándo es la instalación.",
+          ],
+        },
+      ],
+      fuentes: [
+        "Ley 7/2007, de 9 de julio, de Gestión Integrada de la Calidad Ambiental (GICA), artículos 41 a 45 y Anexo I, texto consolidado del BOE (última modificación: 20 de marzo de 2026).",
+        "Ley 12/2012, de 26 de diciembre, de medidas urgentes de liberalización del comercio y de determinados servicios, artículos 2 a 5 y anexo, texto consolidado del BOE (última modificación: 29 de septiembre de 2022).",
+      ],
+    },
+    malaga: {
+      titulo: "Abrir un negocio en Málaga y la Costa del Sol: qué trámite necesitas",
+      intro: "Marbella, Mijas, Fuengirola, Benalmádena, Torremolinos o Málaga capital tienen cada una su ordenanza y su sede electrónica. Lo que sigue es común a todas, porque sale de la ley andaluza y de la ley estatal.",
+      bloques: [
+        {
+          titulo: "Restaurante, cafetería o pub: empieza por la calificación ambiental",
+          parrafos: [
+            "La ley andaluza somete a calificación ambiental los restaurantes, cafeterías, pubs y bares, y también las hamburgueserías, los asadores y la comida para llevar. Se pide con el proyecto técnico y un análisis ambiental. Se resuelve antes de que la actividad pueda empezar, en un plazo máximo de tres meses, y el silencio del Ayuntamiento no equivale a un sí.",
+          ],
+        },
+        {
+          titulo: "Gimnasio, taller o lavadero: depende del tamaño",
+          parrafos: ["La superficie construida decide si hace falta calificación ambiental completa o basta una declaración responsable de los efectos ambientales."],
+          lista: [
+            "Gimnasio: calificación ambiental con 150 personas o más, o por encima de 500 m².",
+            "Taller de reparación de vehículos: calificación ambiental por encima de 250 m².",
+            "Lavado de vehículos: calificación ambiental por encima de 300 m².",
+            "Por debajo de esas medidas, declaración responsable de los efectos ambientales.",
+          ],
+        },
+        {
+          titulo: "Tienda, centro de estética o academia: sin licencia previa hasta 750 m²",
+          parrafos: [
+            "El comercio minorista y servicios como las peluquerías, los institutos de belleza, las tintorerías o la enseñanza de idiomas pueden abrir con declaración responsable o comunicación previa cuando la superficie útil de exposición y venta no supera 750 m². El Ayuntamiento lo comprueba después, y ahí es donde un proyecto mal hecho da problemas.",
+          ],
+        },
+        {
+          titulo: "Traspasos y cambios de titular",
+          parrafos: [
+            "En los comercios y servicios a los que se aplica esa ley, cambiar el titular no necesita licencia: basta una comunicación previa. En un bar o en otra actividad, el trámite depende de la ordenanza del municipio. En los dos casos conviene comprobar que la licencia existe y que el local sigue como estaba en ella, porque el comprador se queda con lo que haya.",
+          ],
+        },
+        {
+          titulo: "Terrazas",
+          parrafos: [
+            "Una terraza en la acera ocupa dominio público y se autoriza aparte. Que el local tenga sus papeles en regla no incluye las mesas de fuera.",
+          ],
+        },
+      ],
+      fuentes: [
+        "Ley 7/2007, de 9 de julio, de Gestión Integrada de la Calidad Ambiental (GICA), artículos 41 a 45 y Anexo I, texto consolidado del BOE (última modificación: 20 de marzo de 2026).",
+        "Ley 12/2012, de 26 de diciembre, de medidas urgentes de liberalización del comercio y de determinados servicios, artículos 2 a 5 y anexo, texto consolidado del BOE (última modificación: 29 de septiembre de 2022).",
+      ],
+    },
     almeria: {
       titulo: "Licencia de apertura en Almería: qué dicen la ordenanza municipal y la ley andaluza",
       intro: "Resumimos aquí lo que exigen la ordenanza de apertura del Ayuntamiento de Almería, la ley andaluza de calidad ambiental y la ley estatal de liberalización del comercio. Lo hemos redactado sobre el texto oficial de cada norma; al final están las fuentes. Lo que sigue vale para Almería capital: cada municipio de la provincia tiene su propia ordenanza.",
@@ -735,6 +947,7 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
       { q: "¿Qué exigencias tiene la hostelería costera en Málaga?", a: "Para zonas costeras como Pedregalejo, El Palo o Muelle Uno hay particularidades sobre veladores, terrazas y aislamiento acústico por proximidad a zonas residenciales. Para bares con cocina, salida de humos por cubierta. Para música, limitador-registrador." },
       { q: "¿Trabajáis en Marbella, Fuengirola y resto de la Costa del Sol?", a: "Sí. Marbella, Estepona, Fuengirola, Torremolinos, Benalmádena, Mijas, Vélez-Málaga y Ronda. Cada ayuntamiento tiene su sede electrónica y sus particularidades, que revisamos en el estudio previo de cada caso." },
       { q: "¿Cuánto cuesta el proyecto en Málaga?", a: "Depende del tipo de actividad, superficie e instalaciones. Para un comercio pequeño parte de 600-900 €. Para hostelería con cocina 1.400-2.200 €. Tras visita damos presupuesto cerrado." },
+      { q: "¿Cuánto tarda en abrir un bar en Málaga?", a: "Un bar necesita calificación ambiental, y el Ayuntamiento tiene hasta tres meses para resolverla desde que la documentación está completa. A eso se suman el proyecto y la obra del local. Una tienda que abre con declaración responsable no tiene esa espera." },
       { q: "¿Tramitáis también licencias para apartamentos turísticos?", a: "Sí. Revisamos qué exige cada caso ante el Ayuntamiento y la Junta de Andalucía y preparamos la documentación técnica que corresponda." },
     ],
     granada: [
@@ -742,7 +955,8 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
       { q: "¿Qué exigencias tienen los locales en el Albayzín?", a: "El Albayzín es Patrimonio de la Humanidad, lo que añade requisitos de compatibilidad estética, conservación de fachadas y elementos protegidos. Para hostelería, particularidades en salida de humos y aislamiento acústico por proximidad residencial." },
       { q: "¿Trabajáis con licencias de tapeo y restauración granadina?", a: "Sí. Bares de tapeo, restaurantes y cafeterías: el proyecto justifica aforo, evacuación, ventilación, salida de humos y ruido, y lo tramitamos ante el Ayuntamiento de Granada." },
       { q: "¿Trabajáis en municipios de la provincia de Granada?", a: "Sí. Motril, Almuñécar, Salobreña, Loja, Baza, Guadix y todos los municipios de la Costa Tropical y la Vega." },
-      { q: "¿Cuánto tarda la licencia en Granada?", a: "Por declaración responsable, apertura inmediata. Para licencias previas, 3-6 meses según complejidad, especialmente si hay condicionantes patrimoniales." },
+      { q: "¿Cuánto tarda la licencia en Granada?", a: "Con declaración responsable se abre al presentarla, si la actividad no necesita calificación ambiental. Un bar o un restaurante sí la necesita, y el Ayuntamiento tiene hasta tres meses para resolverla desde que la documentación está completa. Un edificio protegido puede alargarlo." },
+      { q: "¿Cuánto cuesta el proyecto de una licencia de apertura en Granada?", a: "Para un comercio pequeño, entre 600 y 900 €. Para hostelería con cocina, entre 1.400 y 2.200 €. Las tasas municipales van aparte. Damos presupuesto cerrado después de ver el local." },
     ],
     cordoba: [
       { q: "¿Cómo se tramita la licencia en Córdoba?", a: "Ayuntamiento de Córdoba por sede electrónica. Aplicamos normativa autonómica andaluza y las ordenanzas municipales propias." },

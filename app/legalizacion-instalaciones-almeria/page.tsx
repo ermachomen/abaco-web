@@ -3,12 +3,13 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/legalizacion-instalaciones-almeria";
 
 export const metadata: Metadata = {
-  title: "Legalización de Instalaciones y Registro Industrial en Almería",
+  title: "Legalización de Instalaciones en Almería · Registro Industrial",
   description: "Legalizamos instalaciones eléctricas, climatización, incendios y fotovoltaica en Almería: boletín, proyecto y registro industrial. Pide presupuesto.",
   keywords: ["legalización de instalaciones Almería","legalización instalaciones eléctricas Almería","boletín eléctrico Almería","legalizar aire acondicionado Almería","certificado RITE Almería","legalización contra incendios Almería","legalizar placas solares Almería","legalización centro de transformación Almería","registro industrial Almería","puesta en servicio Industria Almería","ingeniero legalización instalaciones Almería","legalizar nave industrial Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
@@ -145,6 +146,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Legalización de instalaciones y registro industrial en Almería" />
           </div>
         </div>
       </section>

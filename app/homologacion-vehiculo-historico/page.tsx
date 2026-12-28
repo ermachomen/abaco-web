@@ -3,12 +3,13 @@ import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/homologacion-vehiculo-historico";
 
 export const metadata: Metadata = {
-  title: "Clasificación y Matriculación de Vehículo Histórico · Toda España",
+  title: "Clasificación y Matriculación de Vehículo Histórico",
   description:
     "Tramitación completa para clasificar tu coche o moto como vehículo histórico: informe técnico, inspección, matriculación con placa histórica. Ámbito nacional, ingeniero colegiado, presupuesto cerrado.",
   keywords: [
@@ -136,6 +137,7 @@ export default function HomologacionVehiculoHistoricoPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#formulario" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Clasificación de Vehículo Histórico" />
           </div>
         </div>
       </section>

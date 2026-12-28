@@ -4,12 +4,13 @@ import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import { TELEFONO_PERITACIONES } from "../_data/telefonos";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/perito-humedades-vicios-ocultos-almeria";
 
 export const metadata: Metadata = {
-  title: "Perito de Humedades y Vicios Ocultos en Almería | Abaco Ingeniería",
+  title: "Perito de Humedades y Vicios Ocultos en Almería",
   description: "Perito de humedades, filtraciones y vicios ocultos en Almería. Ingeniero industrial colegiado: diagnóstico de origen, valoración del daño y reclamación. Presupuesto cerrado.",
   keywords: ["perito humedades Almería","perito vicios ocultos Almería","perito filtraciones Almería","informe pericial humedades","reclamar vicios ocultos vivienda Almería","perito judicial humedades Almería","peritaje daños por agua Almería","perito obra mal ejecutada Almería","dictamen causa origen humedades","perito ingeniero industrial instalaciones"],
   alternates: { canonical: path, languages: { "es-ES": path } },
@@ -146,6 +147,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34687465486" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 687 465 486</a>
+            <BotonWhatsApp asunto="Perito de humedades, filtraciones y vicios ocultos en Almería" />
           </div>
         </div>
       </section>

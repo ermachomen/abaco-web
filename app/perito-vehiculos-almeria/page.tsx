@@ -4,6 +4,7 @@ import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import { TELEFONO_PERITACIONES } from "../_data/telefonos";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/perito-vehiculos-almeria";
@@ -153,6 +154,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34687465486" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 687 465 486</a>
+            <BotonWhatsApp asunto="Perito de vehículos en Almería" />
           </div>
         </div>
       </section>

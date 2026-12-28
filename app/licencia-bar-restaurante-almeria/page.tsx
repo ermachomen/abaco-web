@@ -3,14 +3,15 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/licencia-bar-restaurante-almeria";
 
 export const metadata: Metadata = {
-  title: "Licencia de Apertura para Bar y Restaurante en Almería · Requisitos",
+  title: "Licencia de Apertura de Bar y Restaurante en Almería",
   description:
-    "Licencia de apertura de bar, restaurante o cafetería en Almería: requisitos, salida de humos, ruido, proyecto técnico y tramitación. Vemos el local antes de que alquiles.",
+    "Licencia de apertura de bar, cafetería o restaurante en Almería: requisitos del local, calificación ambiental, plazos, precio del proyecto y trámite completo.",
   keywords: [
     "licencia apertura bar Almería",
     "licencia apertura restaurante Almería",
@@ -77,7 +78,7 @@ const serviceLd = {
 const faqs = [
   {
     q: "¿Qué licencia necesita un bar o restaurante en Almería?",
-    a: "Los locales de hostelería son actividades calificadas: requieren proyecto técnico de actividad firmado por ingeniero colegiado y, según el régimen aplicable, declaración responsable o licencia previa del Ayuntamiento de Almería. Si hay cocina, se exige también justificación de salida de humos y ventilación.",
+    a: "Necesita calificación ambiental, porque la ley andaluza incluye los restaurantes, cafeterías, pubs y bares en su Anexo I, y después la declaración responsable de inicio en el Ayuntamiento de Almería. Se tramita con un proyecto técnico de actividad firmado por ingeniero y un análisis ambiental. Si hay cocina, se justifica también la salida de humos y la ventilación.",
   },
   {
     q: "¿Es obligatoria la salida de humos en un bar con cocina?",
@@ -89,7 +90,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto tarda la licencia de un restaurante en Almería?",
-    a: "Con declaración responsable, el local puede abrir en pocos días desde la presentación del proyecto. La revisión municipal puede prolongarse 2-4 meses. Para licencias previas (locales de mayor aforo, espectáculos) el plazo puede llegar a 6 meses.",
+    a: "El plazo lo marca la calificación ambiental: el Ayuntamiento tiene hasta tres meses para resolverla desde que la documentación está completa, y si no contesta no se entiende concedida. A eso se suman la redacción del proyecto y la obra del local. Con la calificación resuelta y el certificado final del técnico, se presenta la declaración responsable y se puede abrir.",
   },
   {
     q: "¿Qué normativa aplica a un local de hostelería?",
@@ -175,6 +176,7 @@ export default function LicenciaBarRestauranteAlmeria() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Licencia de Apertura para Bar y Restaurante en Almería" />
           </div>
         </div>
       </section>
@@ -203,9 +205,9 @@ export default function LicenciaBarRestauranteAlmeria() {
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Tipos de establecimiento</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {[
-              ["Bares y cafeterías", "Sin cocina o con elaboración limitada. Tramitación generalmente por declaración responsable."],
+              ["Bares y cafeterías", "Sin cocina o con elaboración limitada. También pasan por calificación ambiental antes de la declaración responsable."],
               ["Restaurantes", "Con cocina completa. Salida de humos obligatoria, mayor exigencia de ventilación e instalaciones."],
-              ["Pubs y locales con música", "Categoría calificada. Aislamiento acústico reforzado y limitador-registrador de sonido."],
+              ["Pubs y locales con música", "Calificación ambiental, aislamiento acústico reforzado y limitador-registrador de sonido."],
               ["Food trucks y kioscos", "Permisos específicos de ocupación de vía pública y cumplimiento sanitario."],
             ].map(([t, d]) => (
               <div key={t} className="rounded-2xl border border-slate-200 bg-white p-6">
@@ -221,12 +223,63 @@ export default function LicenciaBarRestauranteAlmeria() {
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Proceso de tramitación</h2>
         <ol className="mt-8 space-y-4 text-slate-700">
           <li><strong>1. Visita previa al local</strong> — comprobamos viabilidad, salida de humos y compatibilidad urbanística.</li>
-          <li><strong>2. Presupuesto cerrado</strong> — sin sorpresas. Si el local no es viable, te lo decimos antes de cobrar nada.</li>
+          <li><strong>2. Presupuesto cerrado</strong> — sin sorpresas. Si el local no es viable, te lo decimos antes de redactar el proyecto.</li>
           <li><strong>3. Redacción del proyecto técnico</strong> — memoria, planos, cálculos y anexos.</li>
           <li><strong>4. Visado colegial</strong> cuando lo exija la actividad.</li>
           <li><strong>5. Presentación telemática</strong> en el Ayuntamiento de Almería (o municipio correspondiente).</li>
           <li><strong>6. Seguimiento</strong> hasta la apertura efectiva y respuesta a cualquier requerimiento municipal.</li>
         </ol>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-6 pb-20 lg:px-8">
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">La calificación ambiental marca el calendario de tu bar</h2>
+        <div className="mt-6 space-y-4 text-slate-700 leading-relaxed">
+          <p>
+            La Ley 7/2007 de Andalucía (GICA) somete a{" "}
+            <Link href="/calificacion-ambiental-almeria" className="text-sky-700 underline hover:no-underline">calificación ambiental</Link>{" "}
+            los restaurantes, cafeterías, pubs y bares, y también las freidurías, asadores, hamburgueserías y comidas para llevar.
+            Se presenta un análisis ambiental con el proyecto técnico: ruido, humos, olores, vertidos y residuos.
+          </p>
+          <p>
+            Se resuelve antes de que puedas abrir. En Almería capital, la ordenanza la integra en la licencia de obras, así que
+            se pide al principio y no al final. Conviene negociar en el alquiler unos meses de carencia. El local se pone en marcha cuando el técnico certifica que se ha ejecutado
+            según el proyecto y las condiciones que haya fijado el Ayuntamiento.
+          </p>
+        </div>
+        <h3 className="mt-10 text-xl font-semibold">Si te traspasan un bar que ya funciona</h3>
+        <div className="mt-4 space-y-4 text-slate-700 leading-relaxed">
+          <p>
+            Pide la licencia o la declaración responsable anterior y compárala con lo que hay: superficie, cocina, música y aforo.
+            Si todo coincide, suele bastar el{" "}
+            <Link href="/cambio-titularidad-licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">cambio de titularidad</Link>.
+            Si el dueño anterior añadió cocina o música sin tramitarlo, el problema lo heredas tú. Lo revisamos antes de que firmes el traspaso.
+          </p>
+        </div>
+        <h3 className="mt-10 text-xl font-semibold">Cuánto cuesta el proyecto</h3>
+        <ul className="mt-4 space-y-2 text-slate-700">
+          <li>· Bar o cafetería sin cocina: entre 900 y 1.400 €.</li>
+          <li>· Restaurante con cocina: entre 1.400 y 2.200 €.</li>
+          <li>· Pub o local con música: entre 2.000 y 3.200 €.</li>
+        </ul>
+        <p className="mt-4 text-slate-700 leading-relaxed">
+          Son honorarios orientativos del proyecto, sin tasas municipales ni obra. Aquí tienes la{" "}
+          <Link href="/precio-licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">tabla de precios completa</Link>.
+        </p>
+        <h3 className="mt-10 text-xl font-semibold">Dónde tramitamos licencias de bar en la provincia</h3>
+        <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
+          {[
+            ["roquetas-de-mar", "Roquetas de Mar y Aguadulce"],
+            ["el-ejido", "El Ejido y Almerimar"],
+            ["mojacar", "Mojácar"],
+            ["vera", "Vera y Vera Playa"],
+            ["nijar", "Níjar y Cabo de Gata"],
+            ["huercal-overa", "Huércal-Overa"],
+            ["adra", "Adra"],
+            ["vicar", "Vícar"],
+          ].map(([s, n]) => (
+            <li key={s}>·{" "}<Link href={`/licencia-actividad-${s}`} className="text-sky-700 underline hover:no-underline">Licencia de apertura en {n}</Link></li>
+          ))}
+        </ul>
       </section>
 
       <section className="bg-slate-50">

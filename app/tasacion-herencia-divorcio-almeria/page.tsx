@@ -3,12 +3,13 @@ import Link from "next/link";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/tasacion-herencia-divorcio-almeria";
 
 export const metadata: Metadata = {
-  title: "Tasación para herencia y divorcio en Almería | Ábaco",
+  title: "Tasación para herencia y divorcio en Almería · Perito",
   description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado. No hipotecaria.",
   keywords: ["tasación herencia Almería","tasación divorcio Almería","extinción de condominio Almería","valoración de vivienda para herencia","liquidación de gananciales tasación","tasación proindiviso Almería","valor de referencia herencia","valoración de bienes partición","perito ingeniero colegiado Almería","tasación bienes divorcio"],
   alternates: { canonical: path, languages: { "es-ES": path } },
@@ -145,6 +146,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Tasación para herencia, divorcio y extinción de condominio en Almería" />
           </div>
         </div>
       </section>

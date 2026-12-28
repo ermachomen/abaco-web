@@ -3,12 +3,13 @@ import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
 import Logo from "../components/Logo";
+import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/homologacion-coche-importado";
 
 export const metadata: Metadata = {
-  title: "Homologación de Coche Importado · Toda España · Ingeniero Colegiado",
+  title: "Homologación de Coche Importado en España · Ingeniero",
   description:
     "Homologación e individualización de coches importados de UE, USA, Japón, UK y Alemania. Ficha técnica reducida, certificado COC, ITV previa. 100% online, ámbito nacional, presupuesto cerrado.",
   keywords: [
@@ -143,6 +144,7 @@ export default function HomologacionCocheImportadoPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#formulario" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
+            <BotonWhatsApp asunto="Homologación de Coche Importado" />
           </div>
         </div>
       </section>
