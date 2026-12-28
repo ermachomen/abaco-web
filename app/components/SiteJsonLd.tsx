@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { TELEFONO, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
+import { TELEFONO, TELEFONO_FICHAS, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
 
 const siteUrl = "https://www.ingenierial.es";
 
@@ -16,6 +16,7 @@ const contacto = (telefono: Telefono, contactType: string) => ({
 
 const general = contacto(TELEFONO, "customer service");
 const peritaciones = contacto(TELEFONO_PERITACIONES, "Peritaciones judiciales e informes periciales");
+const fichas = { ...contacto(TELEFONO_FICHAS, "Fichas técnicas de vehículos"), email: undefined };
 
 const datos = (telefono: Telefono, contactos: object[]) => ({
   "@context": "https://schema.org",
@@ -110,10 +111,13 @@ const datos = (telefono: Telefono, contactos: object[]) => ({
   ],
 });
 
-/** Datos de la empresa para buscadores. En las páginas de peritaciones solo consta su teléfono propio. */
+/** Datos de la empresa para buscadores. En las páginas de peritaciones y de fichas técnicas solo consta su teléfono propio. */
 export default function SiteJsonLd() {
   const telefono = telefonoDeRuta(usePathname());
-  const contactos = telefono === TELEFONO_PERITACIONES ? [peritaciones] : [general, peritaciones];
+  const contactos =
+    telefono === TELEFONO_PERITACIONES ? [peritaciones]
+    : telefono === TELEFONO_FICHAS ? [fichas]
+    : [general, peritaciones, fichas];
 
   return (
     <script

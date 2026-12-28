@@ -1,16 +1,41 @@
 "use client";
 
 import { useState, useRef, useCallback } from "react";
+import Link from "next/link";
 import { sendFichaEmail } from "../actions/sendFichaEmail";
+import { TELEFONO_FICHAS } from "../_data/telefonos";
 
+const FICHA_REDUCIDA = "Ficha técnica reducida";
 const tiposTramite = [
-  "Ficha técnica reducida",
   "Homologación de coche importado",
   "Catalogación como vehículo histórico",
   "Reforma de vehículo",
   "Rehabilitación de vehículo",
   "Otro",
 ];
+
+const CAMPOS_MENSAJE: [campo: string, etiqueta: string][] = [
+  ["nombre", "Nombre"],
+  ["tramite", "Trámite"],
+  ["marca", "Marca"],
+  ["modelo", "Modelo"],
+  ["anio", "Año"],
+  ["matricula", "Matrícula"],
+  ["vin", "Bastidor"],
+  ["cilindrada", "Cilindrada (cc)"],
+  ["potencia", "Potencia (CV)"],
+  ["origen", "País de origen"],
+  ["observaciones", "Observaciones"],
+];
+
+function enlaceWhatsApp(datos: FormData): string {
+  const lineas = CAMPOS_MENSAJE.flatMap(([campo, etiqueta]) => {
+    const valor = String(datos.get(campo) ?? "").trim();
+    return valor ? [`${etiqueta}: ${valor}`] : [];
+  });
+  const texto = ["Hola, os escribo desde la web para pedir una ficha técnica o un trámite de mi vehículo.", ...lineas].join("\n");
+  return `https://wa.me/${TELEFONO_FICHAS.wa}?text=${encodeURIComponent(texto)}`;
+}
 
 const MAX_FILES = 10;
 // El servidor admite 4,5 MB por envío; se deja margen para el resto de campos.
@@ -49,7 +74,9 @@ function FileIcon({ type }: { type: string }) {
   return <span className="text-slate-500">📎</span>;
 }
 
-export default function FichaForm() {
+/** Con `porWhatsApp`, los datos se mandan por WhatsApp al teléfono de fichas técnicas en vez de por correo. */
+export default function FichaForm({ porWhatsApp = false }: { porWhatsApp?: boolean }) {
+  const [enlace, setEnlace] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
   const [files, setFiles] = useState<File[]>([]);
@@ -83,6 +110,16 @@ export default function FichaForm() {
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (porWhatsApp) {
+      const href = enlaceWhatsApp(new FormData(e.currentTarget));
+      // Se pulsa un enlace real para que ContactTracker cuente el contacto.
+      const a = Object.assign(document.createElement("a"), { href, target: "_blank", rel: "noopener noreferrer" });
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setEnlace(href);
+      return;
+    }
     if (demasiado || preparando) return;
     setStatus("sending");
 
@@ -125,6 +162,7 @@ export default function FichaForm() {
             <input type="text" name="nombre" required placeholder="Tu nombre completo"
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
           </div>
+          {!porWhatsApp && (<>
           <div>
             <label className="block text-xs font-medium text-slate-500 mb-1">
               Teléfono <span className="text-sky-600">*</span>
@@ -139,6 +177,7 @@ export default function FichaForm() {
             <input type="email" name="email" placeholder="tu@email.com"
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
           </div>
+          </>)}
         </div>
       </div>
 
@@ -148,13 +187,19 @@ export default function FichaForm() {
           Tipo de trámite
         </h3>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {tiposTramite.map((tipo) => (
+          {(porWhatsApp ? [FICHA_REDUCIDA, ...tiposTramite] : tiposTramite).map((tipo) => (
             <label key={tipo} className="flex items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 cursor-pointer hover:border-sky-400 transition has-[:checked]:border-sky-500 has-[:checked]:bg-sky-50">
               <input type="radio" name="tramite" value={tipo} required className="accent-sky-600" />
               <span className="text-sm text-slate-700">{tipo}</span>
             </label>
           ))}
         </div>
+        {!porWhatsApp && (
+          <p className="mt-3 text-sm text-slate-600">
+            ¿Necesitas una ficha técnica reducida?{" "}
+            <Link href="/ficha-tecnica-reducida#formulario" className="text-brand-navy underline hover:no-underline">Pídela por WhatsApp</Link>.
+          </p>
+        )}
       </div>
 
       {/* Datos del vehículo */}
@@ -226,7 +271,7 @@ export default function FichaForm() {
       </div>
 
       {/* Subida de archivos */}
-      <div>
+      {!porWhatsApp && <div>
         <h3 className="text-base font-semibold text-slate-900 mb-1 pb-2 border-b border-slate-200">
           Fotografías y documentación
         </h3>
@@ -302,7 +347,7 @@ export default function FichaForm() {
             Has alcanzado el límite de {MAX_FILES} archivos.
           </p>
         )}
-      </div>
+      </div>}
 
       {/* Mensajes de estado */}
       {status === "success" && (
@@ -316,9 +361,23 @@ export default function FichaForm() {
         </div>
       )}
 
+      {porWhatsApp && (
+        <p className="text-sm text-slate-600">
+          Se abrirá WhatsApp con tus datos ya escritos. Pulsa enviar y adjunta en el mismo chat las fotos de la
+          documentación del vehículo.
+        </p>
+      )}
+      {enlace && (
+        <p role="status" className="rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-800">
+          Falta un paso: pulsa enviar en WhatsApp. Si no se ha abierto,{" "}
+          <a href={enlace} target="_blank" rel="noopener noreferrer" className="font-semibold underline hover:no-underline">ábrelo aquí</a>{" "}
+          o llama al <a href={`tel:${TELEFONO_FICHAS.tel}`} className="font-semibold underline hover:no-underline">{TELEFONO_FICHAS.texto}</a>.
+        </p>
+      )}
+
       <button type="submit" disabled={status === "sending" || preparando || demasiado}
-        className="w-full rounded-xl bg-sky-600 px-6 py-4 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition hover:bg-sky-500 disabled:opacity-60 disabled:cursor-not-allowed">
-        {status === "sending" ? "Enviando solicitud..." : "Enviar solicitud"}
+        className={`w-full rounded-xl px-6 py-4 text-sm font-semibold text-white transition disabled:opacity-60 disabled:cursor-not-allowed ${porWhatsApp ? "bg-emerald-700 hover:bg-emerald-600" : "bg-sky-600 shadow-lg shadow-sky-500/25 hover:bg-sky-500"}`}>
+        {porWhatsApp ? "Enviar por WhatsApp" : status === "sending" ? "Enviando solicitud..." : "Enviar solicitud"}
       </button>
 
       <p className="text-xs text-center text-slate-400">

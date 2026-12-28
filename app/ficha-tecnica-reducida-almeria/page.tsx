@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ContactForm from "../components/ContactForm";
+import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_FICHAS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
@@ -34,8 +35,7 @@ const serviceLd = {
     "@id": "https://www.ingenierial.es/#organization",
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
-    email: "info@abacoingenieria.es",
+    telephone: "+34620070349",
     priceRange: "€€",
     image: "https://www.ingenierial.es/images/og-abaco.jpg",
     logo: "https://www.ingenierial.es/images/logo-abaco1.jpeg",
@@ -102,7 +102,7 @@ const bloques = [
   },
   {
     "titulo": "Tramitación online e ITV en la provincia (El Ejido, Roquetas)",
-    "cuerpo": "Trabajamos el 100% del trámite online: nos envías la documentación y las fotografías por correo, redactamos la ficha y la firmamos digitalmente con certificado FNMT. Recibes el documento listo para presentarlo en la estación de ITV que te corresponda. En la provincia, VEIASA gestiona las estaciones de Almería capital, Huércal de Almería, El Ejido, Roquetas de Mar, Adra, Níjar, Vera, Albox, Carboneras, Cuevas del Almanzora y Huércal-Overa. Si prefieres el trato presencial, nos desplazamos por Almería capital y provincia, y también atendemos Granada, Málaga y Murcia."
+    "cuerpo": "Trabajamos el 100% del trámite online: nos envías la documentación y las fotografías por WhatsApp, redactamos la ficha y la firmamos digitalmente con certificado FNMT. Recibes el documento listo para presentarlo en la estación de ITV que te corresponda. En la provincia, VEIASA gestiona las estaciones de Almería capital, Huércal de Almería, El Ejido, Roquetas de Mar, Adra, Níjar, Vera, Albox, Carboneras, Cuevas del Almanzora y Huércal-Overa. Si prefieres el trato presencial, nos desplazamos por Almería capital y provincia, y también atendemos Granada, Málaga y Murcia."
   }
 ];
 
@@ -141,8 +141,8 @@ export default function Page() {
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Matriculación de coches importados, rehabilitados y catalogados. Ingeniero técnico industrial colegiado desde 1983, tramitación online con firma FNMT y desplazamiento a toda la provincia."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
-            <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
-            <BotonWhatsApp asunto="Ficha técnica reducida en Almería" />
+            <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
+            <BotonWhatsApp telefono={TELEFONO_FICHAS} asunto="Ficha técnica reducida en Almería" />
           </div>
         </div>
       </section>
@@ -195,12 +195,12 @@ export default function Page() {
       <section id="contacto" className="bg-slate-900 text-white">
         <div className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pide presupuesto sin compromiso</h2>
-          <p className="mt-4 text-slate-300">Cuéntanos tu caso. Respondemos en menos de 24 h.</p>
-          <div className="mt-8"><ContactForm /></div>
+          <p className="mt-4 text-slate-300">Envíanos los datos del vehículo por WhatsApp. Respondemos en menos de 24 h.</p>
+          <div className="mt-8 rounded-2xl bg-white p-6 sm:p-8"><FichaForm porWhatsApp /></div>
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_FICHAS} />
     </main>
   );
 }

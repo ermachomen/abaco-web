@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
-import { TELEFONO, type Telefono } from "../_data/telefonos";
+import { TELEFONO, TELEFONO_FICHAS, type Telefono } from "../_data/telefonos";
 
 export default function SiteHeader({ telefono = TELEFONO }: { telefono?: Telefono }) {
   return (
@@ -16,7 +16,7 @@ export default function SiteHeader({ telefono = TELEFONO }: { telefono?: Telefon
           <Link href="/tasaciones" className="text-sm font-medium text-slate-600 hover:text-slate-900">Tasaciones</Link>
           <Link href="/fichas-tecnicas" className="text-sm font-medium text-slate-600 hover:text-slate-900">Vehículos</Link>
           <a href={`tel:${telefono.tel}`} className="text-sm font-medium text-slate-600 hover:text-brand-navy">{telefono.texto}</a>
-          <Link href="/#contacto" className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contactar</Link>
+          <Link href={telefono === TELEFONO_FICHAS ? "#formulario" : "/#contacto"} className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contactar</Link>
         </nav>
       </div>
     </header>

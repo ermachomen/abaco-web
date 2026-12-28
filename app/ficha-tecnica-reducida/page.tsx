@@ -3,6 +3,7 @@ import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_FICHAS } from "../_data/telefonos";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/ficha-tecnica-reducida";
@@ -10,7 +11,7 @@ const titulo = "Ficha Técnica Reducida Online · 40 € + IVA en 1 Día";
 const descripcion =
   "Ficha técnica reducida online para matricular un coche importado sin COC: 40 € + IVA, en 1 día laborable, firmada por ingeniero colegiado. Pídela por WhatsApp.";
 
-const waHref = `https://wa.me/34687465486?text=${encodeURIComponent(
+const waHref = `https://wa.me/${TELEFONO_FICHAS.wa}?text=${encodeURIComponent(
   "Hola, necesito una ficha técnica reducida. Os envío fotos de la documentación del vehículo.",
 )}`;
 
@@ -52,7 +53,7 @@ const serviceLd = {
     "@id": `${siteUrl}/#organization`,
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
+    telephone: "+34620070349",
     image: `${siteUrl}/images/og-abaco.jpg`,
   },
   areaServed: { "@type": "Country", name: "España" },
@@ -72,7 +73,7 @@ const serviceLd = {
 };
 
 const pasos = [
-  ["Envíanos las fotos", "Por WhatsApp o con el formulario: documentación del país de origen, placa del fabricante, número de bastidor y el vehículo por fuera."],
+  ["Envíanos las fotos", "Por WhatsApp: documentación del país de origen, placa del fabricante, número de bastidor y el vehículo por fuera."],
   ["Lo revisa el ingeniero", "Comprobamos que tu vehículo se puede matricular con ficha reducida. Si necesita otro trámite, te lo decimos antes de empezar."],
   ["Recibes la ficha", "Te la enviamos en PDF con firma digital en 1 día laborable desde que tenemos la documentación completa."],
   ["Pides cita en la ITV", "La presentas en la inspección previa a la matriculación junto con los papeles originales del vehículo."],
@@ -114,7 +115,7 @@ const faqs = [
   },
   {
     q: "¿Tengo que desplazarme?",
-    a: "Trabajamos por WhatsApp y correo en toda España. El ingeniero revisa la documentación y las fotos y, si en tu caso hace falta ver el vehículo, te lo decimos antes de empezar.",
+    a: "Trabajamos por WhatsApp en toda España. El ingeniero revisa la documentación y las fotos y, si en tu caso hace falta ver el vehículo, te lo decimos antes de empezar.",
   },
   {
     q: "¿Trabajáis con compraventas y gestorías?",
@@ -154,7 +155,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      <SiteHeader />
+      <SiteHeader telefono={TELEFONO_FICHAS} />
       <main className="bg-white text-slate-900">
         <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 py-4 text-sm text-slate-500 lg:px-8">
           <ol className="flex flex-wrap items-center gap-2">
@@ -180,7 +181,7 @@ export default function Page() {
                   Enviar fotos por WhatsApp
                 </a>
                 <a href="#formulario" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
-                  Usar el formulario
+                  Rellenar los datos
                 </a>
               </div>
             </div>
@@ -247,11 +248,11 @@ export default function Page() {
         <section id="formulario" className="mx-auto max-w-4xl scroll-mt-20 px-6 py-16 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight">Pide tu ficha técnica reducida</h2>
           <p className="mt-3 text-slate-600">
-            Con tu nombre, un teléfono y el modelo nos vale para empezar. Si prefieres hablarlo, llama
-            al <a href="tel:+34670607830" className="font-semibold text-brand-navy underline hover:no-underline">670 607 830</a>.
+            Con tu nombre y el modelo nos vale para empezar. Si prefieres hablarlo, llama
+            al <a href="tel:+34620070349" className="font-semibold text-brand-navy underline hover:no-underline">620 070 349</a>.
           </p>
           <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-            <FichaForm />
+            <FichaForm porWhatsApp />
           </div>
         </section>
 
@@ -280,7 +281,7 @@ export default function Page() {
           </ul>
         </section>
       </main>
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_FICHAS} />
     </>
   );
 }

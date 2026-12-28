@@ -2,14 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { TELEFONO_PERITACIONES, telefonoDeRuta } from "../_data/telefonos";
+import { TELEFONO, TELEFONO_FICHAS, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
 
 const DEFAULT_MSG =
   "Hola, me gustaría información sobre sus servicios de ingeniería.";
 
 const MSG_PERITACION = "Hola, necesito un perito para un informe pericial.";
 
-const TOPICS: { label: string; msg: string }[] = [
+const MSG_FICHA = "Hola, necesito una ficha técnica. Os envío fotos de la documentación del vehículo.";
+
+const TOPICS: { label: string; msg: string; telefono?: Telefono }[] = [
   {
     label: "Licencia de actividad",
     msg: "Hola, necesito información sobre una licencia de actividad.",
@@ -17,6 +19,7 @@ const TOPICS: { label: string; msg: string }[] = [
   {
     label: "Peritaje / informe",
     msg: MSG_PERITACION,
+    telefono: TELEFONO_PERITACIONES,
   },
   {
     label: "Tasación",
@@ -24,7 +27,12 @@ const TOPICS: { label: string; msg: string }[] = [
   },
   {
     label: "Homologar vehículo",
-    msg: "Hola, necesito homologar un vehículo o una ficha técnica.",
+    msg: "Hola, necesito homologar un vehículo.",
+  },
+  {
+    label: "Ficha técnica",
+    msg: MSG_FICHA,
+    telefono: TELEFONO_FICHAS,
   },
 ];
 
@@ -46,10 +54,13 @@ function WhatsAppGlyph({ className }: { className?: string }) {
 export default function WhatsAppWidget() {
   const telefonoRuta = telefonoDeRuta(usePathname());
   const [open, setOpen] = useState(false);
-  const [esPeritacion, setEsPeritacion] = useState(false);
+  const [telefonoTema, setTelefonoTema] = useState<Telefono | null>(null);
   const [borrador, setMsg] = useState<string | null>(null);
-  const telefono = esPeritacion ? TELEFONO_PERITACIONES : telefonoRuta;
-  const porDefecto = telefonoRuta === TELEFONO_PERITACIONES ? MSG_PERITACION : DEFAULT_MSG;
+  const telefono = telefonoTema ?? telefonoRuta;
+  const porDefecto =
+    telefonoRuta === TELEFONO_PERITACIONES ? MSG_PERITACION
+    : telefonoRuta === TELEFONO_FICHAS ? MSG_FICHA
+    : DEFAULT_MSG;
   const msg = borrador ?? porDefecto;
   const panelRef = useRef<HTMLDivElement>(null);
   const fabRef = useRef<HTMLButtonElement>(null);
@@ -151,7 +162,7 @@ export default function WhatsAppWidget() {
                   type="button"
                   onClick={() => {
                     setMsg(t.msg);
-                    setEsPeritacion(t.msg === MSG_PERITACION);
+                    setTelefonoTema(t.telefono ?? (telefonoRuta === TELEFONO_FICHAS ? TELEFONO : telefonoRuta));
                     textareaRef.current?.focus();
                   }}
                   className="rounded-full border border-slate-300 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-brand-navy hover:text-brand-navy"

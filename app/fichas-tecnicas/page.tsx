@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_FICHAS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 
 const siteUrl = "https://www.ingenierial.es";
@@ -70,8 +71,7 @@ const serviceLd = {
     "@id": `${siteUrl}/#organization`,
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
-    email: "info@abacoingenieria.es",
+    telephone: "+34620070349",
     priceRange: "€€",
     image: `${siteUrl}/images/og-abaco.jpg`,
     logo: `${siteUrl}/images/logo-abaco1.jpeg`,
@@ -107,7 +107,7 @@ const pasos = [
   {
     num: "03",
     title: "Tramitación online",
-    desc: "Redactamos el proyecto técnico y lo firmamos digitalmente con FNMT. No necesitas desplazamientos: todo se gestiona por correo.",
+    desc: "Redactamos el proyecto técnico y lo firmamos digitalmente con FNMT. No necesitas desplazamientos: todo se gestiona por WhatsApp.",
   },
   {
     num: "04",
@@ -196,7 +196,7 @@ const faqs = [
   },
   {
     q: "¿Trabajáis en toda España? ¿Tengo que desplazarme?",
-    a: "Trabajamos en toda España de forma 100% online. La documentación se intercambia por email y se firma digitalmente con FNMT, válida ante cualquier ITV y Jefatura Provincial de Tráfico. No necesitas desplazarte: el trámite no lo requiere.",
+    a: "Trabajamos en toda España de forma 100% online. La documentación se intercambia por WhatsApp y se firma digitalmente con FNMT, válida ante cualquier ITV y Jefatura Provincial de Tráfico. No necesitas desplazarte: el trámite no lo requiere.",
   },
   {
     q: "¿Qué documentación necesito enviar?",
@@ -250,11 +250,11 @@ export default function FichasTecnicasPage() {
             <Logo className="h-11 w-auto" />
           </Link>
           <div className="flex items-center gap-4">
-            <a href="tel:+34670607830" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">
-              670 607 830
+            <a href="tel:+34620070349" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">
+              620 070 349
             </a>
             <Link
-              href="/#contacto"
+              href="#formulario"
               className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark"
             >
               Contacto
@@ -310,10 +310,10 @@ export default function FichasTecnicasPage() {
               Solicitar presupuesto
             </a>
             <a
-              href="tel:+34670607830"
+              href="tel:+34620070349"
               className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
             >
-              Llamar 670 607 830
+              Llamar 620 070 349
             </a>
           </div>
           <p className="mt-6 text-sm text-slate-400">
@@ -465,12 +465,12 @@ export default function FichasTecnicasPage() {
               Solicita tu ficha técnica u homologación
             </h2>
             <p className="mt-3 text-base text-slate-600">
-              Rellena el formulario con los datos del vehículo y te respondemos
+              Rellena los datos del vehículo, envíalos por WhatsApp y te respondemos
               con presupuesto cerrado en menos de 24 h.
             </p>
           </div>
           <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
-            <FichaForm />
+            <FichaForm porWhatsApp />
           </div>
         </div>
       </section>
@@ -491,7 +491,7 @@ export default function FichasTecnicasPage() {
       </section>
 
       {/* ── FOOTER ── */}
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_FICHAS} />
     </main>
   );
 }
