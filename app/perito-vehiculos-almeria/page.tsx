@@ -102,7 +102,7 @@ const bloques = [
   },
   {
     "titulo": "Tasación de coches, motos, furgonetas, camiones y flotas",
-    "cuerpo": "Tasamos turismos, motos, furgonetas y camiones, uno a uno o en flota, para herencias, repartos entre herederos o socios, compraventas, inventarios de empresa y procedimientos judiciales. Cada unidad se identifica por su matrícula, modelo, kilometraje y estado de conservación, y el informe indica el valor de mercado y la base de cálculo, para que cualquier destinatario pueda entenderla: un notario, un juzgado, Hacienda o la otra parte. En flotas entregamos un listado valorado unidad por unidad, útil para contabilidad o para una operación entre empresas. Hacemos la inspección en persona, en Almería y su provincia, porque el estado real de un vehículo no se aprecia bien en fotografías enviadas por correo."
+    "cuerpo": "Tasamos turismos, motos, furgonetas y camiones, uno a uno o en flota, para herencias, repartos entre herederos o socios, compraventas, inventarios de empresa y procedimientos judiciales. Cada unidad se identifica por su matrícula, modelo, kilometraje y estado de conservación, y el informe indica el valor de mercado y la base de cálculo, para que cualquier destinatario pueda entenderla: un notario, un juzgado, Hacienda o la otra parte. En flotas entregamos un listado valorado unidad por unidad, útil para contabilidad o para una operación entre empresas. Hacemos la inspección en persona, en Almería y su provincia, porque el estado real de un vehículo no se aprecia bien en fotografías."
   },
   {
     "titulo": "Vehículos clásicos y vehículos reformados",
