@@ -55,8 +55,8 @@ const faqs = [
     "a": "El valor venal es el que usa la aseguradora, calculado a partir del precio de un vehículo equivalente nuevo con una depreciación estándar por antigüedad y kilometraje; es una referencia genérica de tabla. El valor de mercado es el precio real al que se vendería tu vehículo concreto hoy, con su estado, sus extras, su historial de mantenimiento y la demanda real en el mercado de ocasión. Cuando discrepas de una aseguradora, de Hacienda o de otro heredero, lo que necesitas defender es el valor de mercado, documentado por un ingeniero con comparables reales."
   },
   {
-    "q": "¿Es una tasación hipotecaria?",
-    "a": "No. La tasación hipotecaria es una figura homologada por el Banco de España, reservada a inmuebles que se ponen en garantía de un préstamo, y solo pueden emitirla sociedades de tasación inscritas. Los vehículos no se tasan así: lo que entregamos es un informe pericial firmado por un ingeniero técnico industrial colegiado, con plena validez ante aseguradoras, notarías, Hacienda y juzgados, que es la figura correcta para valorar un vehículo, una flota o maquinaria móvil."
+    "q": "¿Qué documento entregáis?",
+    "a": "Un informe pericial firmado por un ingeniero técnico industrial colegiado, con plena validez ante aseguradoras, notarías, Hacienda y juzgados, que es la figura correcta para valorar un vehículo, una flota o maquinaria móvil."
   },
   {
     "q": "Mi seguro dice que mi coche es siniestro total y creo que me paga de menos, ¿qué hago?",
@@ -89,8 +89,8 @@ const breadcrumbLd = {
 
 const bloques = [
   {
-    "titulo": "Valor venal, valor de mercado y por qué no es una tasación hipotecaria",
-    "cuerpo": "El valor venal es la referencia genérica que usa la aseguradora, calculada a partir del precio de un vehículo equivalente nuevo con una depreciación estándar por antigüedad y kilometraje. El valor de mercado es distinto: es el precio real al que se vendería tu vehículo concreto hoy, con su estado de chapa y mecánica, sus extras, su historial de mantenimiento y la demanda real en el mercado de ocasión en Almería. Partimos de ambos valores, los contrastamos con anuncios y operaciones comparables, y documentamos la diferencia. Esto no es una tasación hipotecaria, esa figura homologada por el Banco de España y reservada a inmuebles que se ponen en garantía de un préstamo. Es un informe pericial firmado por ingeniero técnico industrial colegiado, con la misma solidez técnica y plena validez ante aseguradora, notaría, Hacienda o juzgado, que es la figura correcta para un vehículo, una flota o maquinaria móvil."
+    "titulo": "Valor venal y valor de mercado: en qué se diferencian",
+    "cuerpo": "El valor venal es la referencia genérica que usa la aseguradora, calculada a partir del precio de un vehículo equivalente nuevo con una depreciación estándar por antigüedad y kilometraje. El valor de mercado es distinto: es el precio real al que se vendería tu vehículo concreto hoy, con su estado de chapa y mecánica, sus extras, su historial de mantenimiento y la demanda real en el mercado de ocasión en Almería. Partimos de ambos valores, los contrastamos con anuncios y operaciones comparables, y documentamos la diferencia. Lo recibes en un informe pericial firmado por ingeniero técnico industrial colegiado, con plena validez ante aseguradora, notaría, Hacienda o juzgado, que es la figura correcta para un vehículo, una flota o maquinaria móvil."
   },
   {
     "titulo": "Discrepancia con el seguro en un siniestro total: contraperitaje",
@@ -142,7 +142,7 @@ export default function Page() {
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Tasación y valoración de vehículos en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Valoramos turismos, furgonetas, flotas, maquinaria agrícola autopropulsada y vehículos clásicos para fijar su valor venal y su valor de mercado real. No es una tasación hipotecaria: es un informe pericial firmado por ingeniero técnico industrial colegiado, con validez ante aseguradoras, juzgados y Hacienda. Presupuesto cerrado."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Valoramos turismos, furgonetas, flotas, maquinaria agrícola autopropulsada y vehículos clásicos para fijar su valor venal y su valor de mercado real. Es un informe pericial firmado por ingeniero técnico industrial colegiado, con validez ante aseguradoras, juzgados y Hacienda. Presupuesto cerrado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -153,7 +153,7 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"La tasación de un vehículo determina cuánto vale hoy, en su estado real, y no es un trámite genérico: hay que distinguir entre el valor venal, el que usa la aseguradora antes del siniestro para fijar el capital asegurado, y el valor de mercado real, el precio al que se vendería hoy ese turismo, furgoneta o maquinaria concreta según kilometraje, estado, mantenimiento y demanda en la provincia. No es una tasación hipotecaria, esa figura homologada por el Banco de España que se usa para dar en garantía un inmueble: es un informe pericial de ingeniero, con la misma solidez técnica, pensado para vehículos, flotas y maquinaria móvil."}</p>
+          <p>{"La tasación de un vehículo determina cuánto vale hoy, en su estado real, y no es un trámite genérico: hay que distinguir entre el valor venal, el que usa la aseguradora antes del siniestro para fijar el capital asegurado, y el valor de mercado real, el precio al que se vendería hoy ese turismo, furgoneta o maquinaria concreta según kilometraje, estado, mantenimiento y demanda en la provincia. Lo dejamos por escrito en un informe pericial de ingeniero, pensado para vehículos, flotas y maquinaria móvil."}</p>
           <p>{"Trabajamos cuatro situaciones habituales en Almería: la discrepancia con la aseguradora cuando declara el siniestro total y el propietario cree que el valor venal ofrecido es bajo; el reparto de vehículos en una herencia, donde Hacienda exige un valor de mercado justificado; la valoración de flotas y maquinaria agrícola o industrial autopropulsada, como tractores o carretillas; y los vehículos clásicos o históricos, con un mercado de coleccionismo propio. Firmamos con firma digital FNMT, trabajamos online en toda España y nos desplazamos a inspeccionar en Almería capital y provincia."}</p>
         </div>
       </section>

@@ -190,7 +190,6 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
               ))}
             </tbody>
           </table>
-          <p className="mt-4 text-slate-700 leading-relaxed">{materias.fuera}</p>
         </section>
       )}
 

@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     "q": "Tengo cámaras funcionando desde hace años sin papeles, se pueden legalizar?",
-    "a": "En la mayoría de casos sí, documentando lo realmente instalado y completando lo que falte para que cumpla los requisitos exigibles. Lo que no hacemos es presentar un expediente que sabemos que va a ser rechazado: si la instalación necesita una intervención previa para poder legalizarse, te lo decimos en el estudio previo."
+    "a": "En la mayoría de casos sí, documentando lo realmente instalado y completando lo que falte para que cumpla los requisitos exigibles. Si la instalación necesita una intervención previa para poder legalizarse, te lo decimos en el estudio previo."
   },
   {
     "q": "Hace falta inspección de un organismo de control?",

@@ -470,7 +470,7 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
       titulo: "Tasador en Almería para herencias, divorcios, Hacienda y juzgado",
       parrafos: [
         "Si buscas un tasador en Almería porque hay que repartir una herencia, liquidar un divorcio, responder a una comprobación de valores o aportar una prueba en un juicio, necesitas un informe que explique cómo se ha llegado al valor. Inspeccionamos el bien, documentamos los comparables y firma un ingeniero técnico colegiado desde 1983, que también puede defender el informe en sala como perito tasador.",
-        "Nuestras tasaciones son periciales, no hipotecarias: Abaco no es una sociedad de tasación homologada por el Banco de España, así que no emitimos tasaciones para solicitar un préstamo. Te damos presupuesto cerrado antes de empezar.",
+        "Son tasaciones periciales, pensadas para repartos, compraventas entre particulares, Hacienda y juicios. Te damos presupuesto cerrado antes de empezar.",
       ],
       casosTitulo: "Bienes que tasamos con más frecuencia en la provincia",
       casos: [
@@ -485,7 +485,7 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
       titulo: "Perito tasador en Granada: cuándo te sirve nuestro informe",
       parrafos: [
         "Una tasación hace falta cuando hay que ponerse de acuerdo en un valor o demostrarlo: repartir una herencia, liquidar un divorcio, comprar la parte de un hermano, contestar a Hacienda o aportar una prueba en un juicio. Visitamos el inmueble o la finca, buscamos comparables de la zona y explicamos en el informe cómo se llega a la cifra.",
-        "Son tasaciones periciales, no hipotecarias: no sirven para pedir un préstamo, porque Abaco no es una sociedad de tasación homologada por el Banco de España. Si el asunto acaba en el juzgado, el mismo técnico que firma el informe va a explicarlo.",
+        "Son tasaciones periciales, para repartos, compraventas entre particulares, Hacienda y juicios. Si el asunto acaba en el juzgado, el mismo técnico que firma el informe va a explicarlo.",
       ],
       casosTitulo: "Bienes que tasamos en la provincia",
       casos: [
@@ -500,7 +500,7 @@ export const CITY_EXTRA_SECTION: Partial<Record<Servicio, Record<string, { titul
       titulo: "Valoraciones judiciales y tasaciones en Málaga, Marbella, Mijas y Torremolinos",
       parrafos: [
         "Si un juzgado, un notario o Hacienda te pide el valor de un inmueble, necesitas un informe que aguante preguntas. Visitamos el bien, documentamos su estado, comparamos con ventas y ofertas de la misma zona y lo dejamos por escrito, con el cálculo a la vista. Si hay juicio, vamos a explicarlo.",
-        "Hacemos valoraciones judiciales en Torremolinos, Benalmádena, Mijas, Fuengirola, Marbella, Estepona, Vélez-Málaga y el resto de la provincia. También tasamos terrenos, con su situación urbanística y sus accesos, sin que tengas que firmar una exclusiva con nadie. No hacemos tasaciones hipotecarias: Abaco no es una sociedad de tasación homologada por el Banco de España.",
+        "Hacemos valoraciones judiciales en Torremolinos, Benalmádena, Mijas, Fuengirola, Marbella, Estepona, Vélez-Málaga y el resto de la provincia. También tasamos terrenos, con su situación urbanística y sus accesos, sin que tengas que firmar una exclusiva con nadie. Son tasaciones periciales, válidas para repartos, Hacienda y juzgado.",
       ],
       casosTitulo: "Encargos habituales en la provincia",
       casos: [
@@ -520,7 +520,6 @@ export const CITY_MATERIAS: Partial<Record<string, {
   titulo: string;
   intro: string;
   filas: { asunto: string; contesta: string; href?: string; label?: string }[];
-  fuera: string;
 }>> = {
   almeria: {
     titulo: "¿Qué perito necesitas en Almería?",
@@ -535,7 +534,6 @@ export const CITY_MATERIAS: Partial<Record<string, {
       { asunto: "Invernadero o almacén dañado por un temporal", contesta: "Qué ha causado el viento, el granizo o el agua, y cuánto cuesta reponerlo.", href: "/perito-danos-invernadero-almeria", label: "Perito de invernaderos" },
       { asunto: "Valor de un inmueble, una nave o maquinaria", contesta: "Cuánto vale para una herencia, un divorcio, un reparto entre socios o un juicio.", href: "/tasaciones-almeria", label: "Perito tasador" },
     ],
-    fuera: "No peritamos lesiones (perito médico), firmas y documentos (calígrafo), móviles y correos electrónicos (informático) ni cuentas de empresa (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
   },
   granada: {
     titulo: "¿Qué perito necesitas en Granada?",
@@ -550,7 +548,6 @@ export const CITY_MATERIAS: Partial<Record<string, {
       { asunto: "Coche, moto, furgoneta o camión", contesta: "Valor real, siniestro total, averías y reparaciones mal hechas.", href: "/homologacion-vehiculos-granada", label: "Vehículos en Granada" },
       { asunto: "Valor de una vivienda, una finca o una nave", contesta: "Cuánto vale para una herencia, un divorcio o un juicio.", href: "/tasaciones-granada", label: "Tasador en Granada" },
     ],
-    fuera: "No peritamos firmas ni documentos (perito calígrafo), lesiones (médico), ordenadores y móviles (informático) ni contabilidad (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
   },
   malaga: {
     titulo: "¿Qué perito necesitas en Málaga?",
@@ -565,7 +562,6 @@ export const CITY_MATERIAS: Partial<Record<string, {
       { asunto: "Instalaciones de hoteles y restaurantes", contesta: "Si la climatización, la cocina o la electricidad están bien ejecutadas y cumplen su reglamento." },
       { asunto: "Valor de un inmueble o un terreno", contesta: "Cuánto vale para una herencia, un divorcio, un reparto o un juicio.", href: "/tasaciones-malaga", label: "Tasador en Málaga" },
     ],
-    fuera: "No peritamos lesiones (perito médico), firmas y documentos (calígrafo), móviles y correos electrónicos (informático), sueldos ni cuentas (economista). Si tu asunto es de otra materia, te lo decimos en la primera llamada.",
   },
 };
 
@@ -1118,7 +1114,7 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
       },
       {
         "q": "¿Qué tipo de informes periciales hacéis en Almería?",
-        "a": "Los de ingeniería: accidentes con maquinaria, incendios, instalaciones, daños en naves e invernaderos, averías, vehículos y valoraciones. Si tu asunto es de otra materia, te lo decimos en la primera llamada."
+        "a": "Los de ingeniería: accidentes con maquinaria, incendios, instalaciones, daños en naves e invernaderos, averías, vehículos y valoraciones. Cuéntanos el tuyo y te decimos cómo enfocarlo."
       },
       {
         "q": "¿Peritáis daños en invernaderos y almacenes?",
@@ -1136,14 +1132,14 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
   },
   tasaciones: {
     madrid: [
-      { q: "¿Para qué casos hacéis tasaciones en Madrid?", a: "Herencias y donaciones (ISD), divorcios y separaciones, procedimientos judiciales, ventas entre particulares, operaciones financieras, valoraciones para Hacienda (ITP, Patrimonio) y procedimientos administrativos." },
+      { q: "¿Para qué casos hacéis tasaciones en Madrid?", a: "Herencias y donaciones (ISD), divorcios y separaciones, procedimientos judiciales, ventas entre particulares, valoraciones para Hacienda (ITP, Patrimonio) y procedimientos administrativos." },
       { q: "¿Qué tipos de bienes tasamos?", a: "Viviendas, locales, oficinas, naves industriales, plazas de garaje, trasteros, suelo urbano y rural, maquinaria industrial, vehículos clásicos." },
       { q: "¿Son válidas para Hacienda y juzgados?", a: "Sí. Nuestras tasaciones están firmadas por ingeniero técnico colegiado con plena validez ante notarios, juzgados, Hacienda, AEAT, Patrimonio y procedimientos administrativos." },
       { q: "¿Cuánto cuesta una tasación en Madrid?", a: "Tasación de vivienda: desde 250 €. Naves y locales: desde 400 €. Maquinaria: según complejidad. Damos presupuesto cerrado tras consulta previa." },
       { q: "¿Cuánto tarda?", a: "Habitualmente 7-15 días desde la visita de inspección." },
     ],
     sevilla: [
-      { q: "¿Para qué casos hacéis tasaciones en Sevilla?", a: "Herencias, divorcios, procedimientos judiciales, operaciones financieras, Hacienda e ITP. Especial demanda por inmuebles en cascos históricos con condicionantes patrimoniales." },
+      { q: "¿Para qué casos hacéis tasaciones en Sevilla?", a: "Herencias, divorcios, procedimientos judiciales, Hacienda e ITP. Especial demanda por inmuebles en cascos históricos con condicionantes patrimoniales." },
       { q: "¿Qué tipos de bienes tasamos?", a: "Viviendas, locales, oficinas, naves del polígono, suelo, maquinaria, vehículos clásicos. También inmuebles en zonas patrimoniales." },
       { q: "¿Son válidas para Hacienda y juzgados?", a: "Sí, plena validez legal." },
       { q: "¿Cuánto cuesta?", a: "Vivienda desde 250 €. Locales desde 350 €. Naves desde 450 €. Presupuesto cerrado tras consulta previa." },
@@ -1166,7 +1162,7 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
     cordoba: [
       { q: "¿Tasáis inmuebles en la Judería y casco antiguo?", a: "Sí. Aplicamos métodos específicos para inmuebles con protección patrimonial." },
       { q: "¿Trabajáis con fincas olivareras y agrícolas?", a: "Sí. Tasaciones de explotaciones agrícolas, olivar, almazaras, cooperativas y maquinaria del sector." },
-      { q: "¿Para qué casos?", a: "Herencias, divorcios, ventas, Hacienda, operaciones financieras, procedimientos judiciales." },
+      { q: "¿Para qué casos?", a: "Herencias, divorcios, ventas, Hacienda, procedimientos judiciales." },
       { q: "¿Cuánto cuesta?", a: "Desde 250 € vivienda. Fincas y explotaciones: presupuesto a medida según extensión." },
       { q: "¿Cuánto tarda?", a: "7-15 días desde la inspección." },
     ],
@@ -1199,7 +1195,7 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
       { q: "¿Cuánto tarda?", a: "7-15 días desde la inspección." },
     ],
     almeria: [
-      { q: "¿Hacéis tasaciones hipotecarias?", a: "No. Abaco no es sociedad de tasación homologada por el Banco de España, así que no emitimos tasación para solicitar un préstamo. Hacemos tasaciones periciales para herencias, divorcios, Hacienda y juzgado." },
+      { q: "¿Para qué sirve una tasación pericial?", a: "Para herencias, divorcios, extinción de condominio, compraventas entre particulares, comprobaciones de Hacienda y procedimientos judiciales. La firma un ingeniero técnico colegiado, que la defiende en juicio si hace falta." },
       { q: "¿Tasáis invernaderos y explotaciones agrícolas?", a: "Sí. Es uno de nuestros nichos desde 1983. Invernaderos, plantas de manipulado, cámaras frigoríficas, almacenes hortofrutícolas y maquinaria agraria." },
       { q: "¿Trabajáis con inmuebles costeros?", a: "Sí. Viviendas costeras de Cabo de Gata, Aguadulce, Roquetas, Mojácar, Vera." },
       { q: "¿Son válidas para Hacienda?", a: "Sí, plena validez ante AEAT, Junta de Andalucía, notarios y juzgados." },

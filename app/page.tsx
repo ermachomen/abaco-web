@@ -432,7 +432,7 @@ export default function Home() {
               {
                 sector: "Valoraciones",
                 title: "Tasaciones de inmuebles e industrias",
-                desc: "Valoraciones técnicas para compraventa, herencias, procedimientos y operaciones financieras.",
+                desc: "Valoraciones técnicas para compraventa, herencias, divorcios, Hacienda y procedimientos judiciales.",
                 metric: "Informes firmados",
                 href: "/tasaciones",
                 delay: 200,

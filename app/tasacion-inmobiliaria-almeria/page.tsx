@@ -50,8 +50,8 @@ const serviceLd = {
 
 const faqs = [
   {
-    "q": "¿Vuestra tasación me sirve para pedir un préstamo al banco?",
-    "a": "No. Para un préstamo con garantía del inmueble, el banco exige una tasación emitida por una sociedad de tasación homologada por el Banco de España, y Abaco Ingeniería no lo es. Nuestras tasaciones son periciales: sirven para herencias, divorcios, compraventas entre particulares, procedimientos con Hacienda y juicios. Si lo que necesitas es financiar la compra, pregunta en tu banco con qué sociedades de tasación trabaja."
+    "q": "¿Para qué me sirve vuestra tasación?",
+    "a": "Es una tasación pericial: sirve para herencias, divorcios, compraventas entre particulares, procedimientos con Hacienda y juicios. Dinos para qué la necesitas y preparamos el informe para esa finalidad."
   },
   {
     "q": "¿Cuánto cuesta tasar una vivienda en Almería?",
@@ -161,7 +161,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Una tasación inmobiliaria responde a una pregunta sencilla: cuánto vale hoy este inmueble y por qué. La respuesta importa cuando hay que repartir una herencia, liquidar un divorcio, comprar o vender con un precio razonado, contestar a una comprobación de valores o aportar una prueba en un pleito. En Almería tasamos viviendas, pisos, casas, locales comerciales, garajes, oficinas y solares. Visitamos el inmueble, lo medimos, comprobamos su estado y su situación registral y catastral, y lo comparamos con operaciones y ofertas reales de la misma zona. El resultado es un informe que explica paso a paso cómo se ha llegado al valor."}</p>
-          <p>{"Conviene saber desde el principio qué tipo de tasación necesitas. Las nuestras son tasaciones periciales: sirven para repartos, compraventas entre particulares, reclamaciones, procedimientos con Hacienda y juicios. No sirven para pedir un préstamo al banco con garantía del inmueble, porque esa tasación la tiene que emitir una sociedad de tasación homologada por el Banco de España, y Abaco Ingeniería no lo es. Si tu caso es un préstamo, te lo decimos en la primera llamada para que no pierdas tiempo ni dinero. Si es cualquiera de los demás, te damos presupuesto cerrado antes de empezar y firma un ingeniero técnico colegiado desde 1983."}</p>
+          <p>{"Conviene saber desde el principio qué tipo de tasación necesitas. Las nuestras son tasaciones periciales: sirven para repartos, compraventas entre particulares, reclamaciones, procedimientos con Hacienda y juicios. Te damos presupuesto cerrado antes de empezar y firma un ingeniero técnico colegiado desde 1983."}</p>
         </div>
       </section>
 

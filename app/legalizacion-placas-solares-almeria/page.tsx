@@ -106,7 +106,7 @@ const bloques = [
   },
   {
     "titulo": "Solo legalización: ni vendemos ni instalamos placas",
-    "cuerpo": "No somos una empresa instaladora ni comercializamos módulos: somos ingeniería independiente. Eso nos hace útiles cuando tienes placas sin legalizar montadas por tu cuenta, cuando tu instalador dejó el papeleo a medias, cuando compraste una nave o vivienda con fotovoltaica sin registrar o cuando una subvención o una inspección te exige la instalación en regla. Nos ocupamos solo del proyecto, la tramitación y la puesta en servicio de tu autoconsumo."
+    "cuerpo": "Somos ingeniería independiente del instalador y del fabricante. Eso nos hace útiles cuando tienes placas sin legalizar montadas por tu cuenta, cuando tu instalador dejó el papeleo a medias, cuando compraste una nave o vivienda con fotovoltaica sin registrar o cuando una subvención o una inspección te exige la instalación en regla. Nos ocupamos solo del proyecto, la tramitación y la puesta en servicio de tu autoconsumo."
   }
 ];
 

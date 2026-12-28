@@ -59,7 +59,7 @@ const serviceLd = {
   areaServed: { "@type": "Country", name: "España" },
   url: `${siteUrl}/tasaciones`,
   description:
-    "Tasaciones técnicas firmadas por ingeniero técnico colegiado para herencias, divorcios, Hacienda (ITP, ISD), procedimientos judiciales y operaciones financieras. Ámbito nacional.",
+    "Tasaciones técnicas firmadas por ingeniero técnico colegiado para herencias, divorcios, Hacienda (ITP, ISD) y procedimientos judiciales. Ámbito nacional.",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Tasaciones por ciudad",
@@ -77,7 +77,7 @@ const serviceLd = {
 const faqs = [
   {
     q: "¿Para qué casos se necesita una tasación técnica?",
-    a: "Las tasaciones se utilizan en herencias y donaciones (Impuesto sobre Sucesiones y Donaciones), divorcios y separaciones (reparto de bienes), procedimientos judiciales, ventas entre particulares, operaciones financieras (préstamos, garantías), Impuesto de Transmisiones Patrimoniales (ITP) y declaraciones de Hacienda. También son habituales en empresas para fiscalidad, fusiones y balances.",
+    a: "Las tasaciones se utilizan en herencias y donaciones (Impuesto sobre Sucesiones y Donaciones), divorcios y separaciones (reparto de bienes), procedimientos judiciales, ventas entre particulares, Impuesto de Transmisiones Patrimoniales (ITP) y declaraciones de Hacienda. También son habituales en empresas para fiscalidad, fusiones y balances.",
   },
   {
     q: "¿Qué diferencia hay con una tasación oficial homologada?",
@@ -230,7 +230,7 @@ export default function TasacionesPage() {
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Divorcios:</strong> valoración del bien para reparto entre cónyuges.</li>
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Hacienda (ITP):</strong> justificación de precio en compraventa entre particulares.</li>
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Procedimientos judiciales:</strong> peritaje pericial para juicios civiles y mercantiles.</li>
-            <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Operaciones financieras:</strong> garantía para préstamos, valoración de activos.</li>
+            <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Reparto entre socios:</strong> valor de inmuebles, maquinaria y activos.</li>
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Empresas:</strong> aportaciones no dinerarias, fusiones, balances, fiscalidad.</li>
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Expedientes administrativos:</strong> expropiaciones, ayudas, subvenciones.</li>
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Compraventas:</strong> referencia de precio entre particulares o con empresas.</li>

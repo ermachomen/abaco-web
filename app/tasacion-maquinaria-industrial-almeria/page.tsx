@@ -52,7 +52,7 @@ const serviceLd = {
 const faqs = [
   {
     "q": "¿Quién puede tasar maquinaria industrial o agrícola?",
-    "a": "La valoración de maquinaria es competencia natural del ingeniero técnico industrial, porque exige entender la máquina, su función, su vida útil y su obsolescencia. En Abaco la firma un ingeniero colegiado desde 1983. El informe tiene plena validez ante Hacienda, aseguradoras, notarías y juzgados de toda España. No es una tasación hipotecaria homologada por el Banco de España, algo que en maquinaria prácticamente no se utiliza, sino una valoración pericial técnica con plena eficacia legal para el resto de finalidades."
+    "a": "La valoración de maquinaria es competencia natural del ingeniero técnico industrial, porque exige entender la máquina, su función, su vida útil y su obsolescencia. En Abaco la firma un ingeniero colegiado desde 1983. El informe tiene plena validez ante Hacienda, aseguradoras, notarías y juzgados de toda España. Es una valoración pericial técnica, con el método y los comparables a la vista."
   },
   {
     "q": "¿Cómo se calcula el valor de una máquina usada?",
@@ -106,7 +106,7 @@ const bloques = [
   },
   {
     "titulo": "Diferencial del ingeniero, precio y honestidad",
-    "cuerpo": "Los tasadores inmobiliarios apenas entran en la maquinaria y los grandes gabinetes suelen quedar caros para un tractor o una cámara de frío, ahí está nuestro hueco en Almería. Con honestidad: Abaco no es sociedad de tasación homologada por el Banco de España, así que esto no es una tasación hipotecaria, que en maquinaria además casi nunca aplica. Es una valoración técnica firmada por ingeniero colegiado, con plena validez para herencia, seguros, contabilidad, compraventa y juzgados. El precio depende del número y tipo de equipos, tras un estudio previo damos un presupuesto cerrado, sin sorpresas."
+    "cuerpo": "Los tasadores inmobiliarios apenas entran en la maquinaria y los grandes gabinetes suelen quedar caros para un tractor o una cámara de frío, ahí está nuestro hueco en Almería. Es una valoración técnica firmada por ingeniero colegiado, con plena validez para herencia, seguros, contabilidad, compraventa y juzgados. El precio depende del número y tipo de equipos, tras un estudio previo damos un presupuesto cerrado, sin sorpresas."
   }
 ];
 

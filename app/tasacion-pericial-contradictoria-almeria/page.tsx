@@ -11,7 +11,7 @@ const path = "/tasacion-pericial-contradictoria-almeria";
 export const metadata: Metadata = {
   title: "Tasación pericial contradictoria en Almería | Hacienda",
   description: "Recurre la comprobación de valores o el valor de referencia en ITP e ISD con una tasación pericial contradictoria de ingeniero colegiado en Almería. Presupuesto cerrado.",
-  keywords: ["tasación pericial contradictoria Almería","comprobación de valores Hacienda Almería","impugnar valor de referencia catastro","valor de referencia ITP Andalucía","recurrir liquidación paralela ITP","perito tercero tasación pericial contradictoria","tasación herencia sucesiones Almería","rectificación autoliquidación ITP devolución","informe pericial valoración Hacienda Almería","perito ingeniero colegiado valoración Almería","TEAR Andalucía valor de referencia","valoración no hipotecaria Almería"],
+  keywords: ["tasación pericial contradictoria Almería","comprobación de valores Hacienda Almería","impugnar valor de referencia catastro","valor de referencia ITP Andalucía","recurrir liquidación paralela ITP","perito tercero tasación pericial contradictoria","tasación herencia sucesiones Almería","rectificación autoliquidación ITP devolución","informe pericial valoración Hacienda Almería","perito ingeniero colegiado valoración Almería","TEAR Andalucía valor de referencia","valoración pericial Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
     type: "article",
@@ -63,8 +63,8 @@ const faqs = [
     "a": "Nuestra tasación de parte tiene precio cerrado, orientativamente desde 250 EUR en vivienda, 350 en locales y 450 en naves, según el bien y su complejidad. El perito tercero solo interviene si la diferencia entre las dos tasaciones supera 120.000 EUR y el 10%. Sus honorarios los pagas tú únicamente si su valoración supera en más de un 20% el valor que declaraste; si no, los asume la Administración. Antes de empezar calculamos si el ahorro fiscal compensa el coste, para que no gastes en balde."
   },
   {
-    "q": "¿Vuestro informe vale ante Hacienda aunque no seáis tasadora del Banco de España?",
-    "a": "Sí. La homologación del Banco de España solo es obligatoria para la tasación hipotecaria, que nosotros no hacemos. Para la comprobación de valores, el valor de referencia, una herencia, un divorcio o un pleito, la ley admite el informe de un perito competente y colegiado. El nuestro lo firma un ingeniero técnico industrial colegiado desde 1983 y se presenta con plena validez ante la Agencia Tributaria de Andalucía, el TEAR y los juzgados. Es una valoración no hipotecaria, que es justo la que necesitas en estos casos."
+    "q": "¿Vuestro informe vale ante Hacienda?",
+    "a": "Sí. Para la comprobación de valores, el valor de referencia, una herencia, un divorcio o un pleito, la ley admite el informe de un perito competente y colegiado. El nuestro lo firma un ingeniero técnico industrial colegiado desde 1983 y se presenta con plena validez ante la Agencia Tributaria de Andalucía, el TEAR y los juzgados."
   },
   {
     "q": "¿Qué plazo tengo para reclamar o promover la TPC?",
@@ -106,7 +106,7 @@ const bloques = [
   },
   {
     "titulo": "Dónde vale, honestidad y precios orientativos",
-    "cuerpo": "Nuestros informes se presentan ante la Agencia Tributaria de Andalucía (Junta de Andalucía), que gestiona el ITP y el Impuesto de Sucesiones y Donaciones, y sirven en vía económico-administrativa ante el TEAR y, si hace falta, ante los tribunales. Con honestidad: no somos tasadora del Banco de España y no hacemos tasación hipotecaria, pero para comprobación de valores, herencia, divorcio o litigio el informe de un perito colegiado es prueba admisible y suficiente. Precios orientativos de valoración desde unos 250 EUR en vivienda, 350 en locales y 450 en naves; presupuesto cerrado tras el estudio previo."
+    "cuerpo": "Nuestros informes se presentan ante la Agencia Tributaria de Andalucía (Junta de Andalucía), que gestiona el ITP y el Impuesto de Sucesiones y Donaciones, y sirven en vía económico-administrativa ante el TEAR y, si hace falta, ante los tribunales. Para comprobación de valores, herencia, divorcio o litigio el informe de un perito colegiado es prueba admisible y suficiente. Precios orientativos de valoración desde unos 250 EUR en vivienda, 350 en locales y 450 en naves; presupuesto cerrado tras el estudio previo."
   }
 ];
 
@@ -154,7 +154,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Has recibido una liquidación paralela o una propuesta de comprobación de valores de Hacienda en el ITP o en el Impuesto de Sucesiones y Donaciones, o bien pagaste aplicando el valor de referencia del Catastro y crees que supera el valor real del inmueble. En ambos casos puedes defenderte, pero necesitas prueba técnica. En Abaco Ingeniería emitimos el informe pericial de valoración que sirve como tasación de parte en la tasación pericial contradictoria (TPC) y como prueba en la impugnación ante la Agencia Tributaria de Andalucía y el TEAR. Lo firma un ingeniero técnico industrial colegiado desde 1983, con trabajo 100% online."}</p>
-          <p>{"Seamos claros: Abaco no es sociedad de tasación homologada por el Banco de España, así que no emitimos tasación hipotecaria. Y no la necesitas: para fines fiscales, de herencia o judiciales, la ley admite el informe de un perito competente y colegiado, y ese es nuestro terreno. Analizamos tu caso, revisamos la motivación de Hacienda y del Catastro y te decimos con honestidad si merece la pena recurrir antes de gastar. Estudio previo, presupuesto cerrado y valoración firmada con certificado digital FNMT."}</p>
+          <p>{"Para fines fiscales, de herencia o judiciales, la ley admite el informe de un perito competente y colegiado, y ese es nuestro terreno. Analizamos tu caso, revisamos la motivación de Hacienda y del Catastro y te decimos con honestidad si merece la pena recurrir antes de gastar. Estudio previo, presupuesto cerrado y valoración firmada con certificado digital FNMT."}</p>
         </div>
       </section>
 

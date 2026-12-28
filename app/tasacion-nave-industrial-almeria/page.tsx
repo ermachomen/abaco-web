@@ -10,8 +10,8 @@ const path = "/tasacion-nave-industrial-almeria";
 
 export const metadata: Metadata = {
   title: "Tasación de nave industrial, local y terreno en Almería",
-  description: "Tasación de naves, locales, invernaderos, suelo y fincas de regadío en Almería. Informe de ingeniero colegiado para herencia, reparto o Hacienda. No hipotecaria.",
-  keywords: ["tasación nave industrial Almería","valoración local comercial Almería","tasación terreno Almería","tasación finca rústica regadío Almería","tasación invernadero Almería","tasación no hipotecaria Almería","valoración almacén manipulado Almería","tasación nave herencia Almería","ingeniero tasador Almería","valor de referencia nave industrial","tasación suelo urbano Almería","comprobación de valores Hacienda Almería"],
+  description: "Tasación de naves, locales, invernaderos, suelo y fincas de regadío en Almería. Informe de ingeniero colegiado para herencia, reparto o Hacienda.",
+  keywords: ["tasación nave industrial Almería","valoración local comercial Almería","tasación terreno Almería","tasación finca rústica regadío Almería","tasación invernadero Almería","tasación pericial nave Almería","valoración almacén manipulado Almería","tasación nave herencia Almería","ingeniero tasador Almería","valor de referencia nave industrial","tasación suelo urbano Almería","comprobación de valores Hacienda Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
     type: "article",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/tasacion-nave-industrial-almeria",
     siteName: "Abaco Ingeniería",
     title: "Tasación de nave industrial, local y terreno en Almería",
-    description: "Tasación de naves, locales, invernaderos, suelo y fincas de regadío en Almería. Informe de ingeniero colegiado para herencia, reparto o Hacienda. No hipotecaria.",
+    description: "Tasación de naves, locales, invernaderos, suelo y fincas de regadío en Almería. Informe de ingeniero colegiado para herencia, reparto o Hacienda.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Tasación de nave industrial, local y terreno en Almería – Abaco Ingeniería" }],
   },
   twitter: { card: "summary_large_image", title: "Tasación de nave industrial, local y terreno en Almería", description: "Ingeniero técnico industrial colegiado en Almería.", images: ["/images/og-abaco.jpg"] },
@@ -46,13 +46,13 @@ const serviceLd = {
     { "@type": "Country", name: "España" },
   ],
   url: "https://www.ingenierial.es/tasacion-nave-industrial-almeria",
-  description: "Tasación de naves, locales, invernaderos, suelo y fincas de regadío en Almería. Informe de ingeniero colegiado para herencia, reparto o Hacienda. No hipotecaria.",
+  description: "Tasación de naves, locales, invernaderos, suelo y fincas de regadío en Almería. Informe de ingeniero colegiado para herencia, reparto o Hacienda.",
 };
 
 const faqs = [
   {
-    "q": "¿Esta tasación sirve para pedir una hipoteca?",
-    "a": "No. Para hipoteca la ley exige una sociedad de tasación homologada por el Banco de España, y Abaco no lo es. Lo que entregamos es una tasación no hipotecaria firmada por ingeniero colegiado, con plena validez para herencia, reparto, Hacienda, seguros o juicio, pero no para financiación bancaria."
+    "q": "¿Para qué sirve esta tasación?",
+    "a": "Para herencias, repartos, compraventas entre empresas o particulares, Hacienda, seguros y juicios. Es una tasación pericial firmada por ingeniero colegiado."
   },
   {
     "q": "¿Cómo se valora una nave industrial o un almacén?",
@@ -102,7 +102,7 @@ const bloques = [
   },
   {
     "titulo": "Para qué sirve el informe",
-    "cuerpo": "Herencia y adjudicación de bienes, divorcio y liquidación de gananciales, extinción de condominio de una nave o un local, reparto de una empresa familiar, aportación de inmuebles a una sociedad, compraventa entre particulares o empresas, comprobación de valores y recurso ante Hacienda, y procedimientos judiciales. En todos estos supuestos vale una tasación no hipotecaria firmada por ingeniero colegiado. Lo que no cubrimos es la tasación para pedir hipoteca: eso exige una sociedad homologada por el Banco de España y no es nuestro caso, y preferimos decirlo antes que hacerle perder el tiempo."
+    "cuerpo": "Herencia y adjudicación de bienes, divorcio y liquidación de gananciales, extinción de condominio de una nave o un local, reparto de una empresa familiar, aportación de inmuebles a una sociedad, compraventa entre particulares o empresas, comprobación de valores y recurso ante Hacienda, y procedimientos judiciales. En todos estos supuestos vale una tasación pericial firmada por ingeniero colegiado, y ajustamos el informe a la finalidad de cada caso."
   },
   {
     "titulo": "Cómo trabajamos en Almería",
@@ -142,7 +142,7 @@ export default function Page() {
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Tasación de nave industrial, local y terreno en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Valoración no hipotecaria de activos no residenciales firmada por ingeniero técnico industrial colegiado desde 1983. Naves de polígono, almacenes de manipulado, invernaderos, locales, suelo urbano y fincas de regadío. Presupuesto cerrado."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Valoración pericial de activos no residenciales firmada por ingeniero técnico industrial colegiado desde 1983. Naves de polígono, almacenes de manipulado, invernaderos, locales, suelo urbano y fincas de regadío. Presupuesto cerrado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -153,7 +153,7 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"En Almería el activo que más cambia de manos no siempre es la vivienda: naves de polígono, almacenes de manipulado hortofrutícola, invernaderos del Campo de Dalías y de Níjar, locales, solares urbanos y fincas de regadío se heredan, se reparten y se compran entre empresas y agricultores cada semana. Esta página se centra en la tasación de esos activos no residenciales, firmada por ingeniero técnico industrial colegiado desde 1983. Es una valoración con plena validez legal y fiscal, pero conviene decirlo claro desde el principio: no es una tasación hipotecaria homologada por el Banco de España, sino un informe técnico independiente para herencia, reparto, Hacienda o procedimiento judicial."}</p>
+          <p>{"En Almería el activo que más cambia de manos no siempre es la vivienda: naves de polígono, almacenes de manipulado hortofrutícola, invernaderos del Campo de Dalías y de Níjar, locales, solares urbanos y fincas de regadío se heredan, se reparten y se compran entre empresas y agricultores cada semana. Esta página se centra en la tasación de esos activos no residenciales, firmada por ingeniero técnico industrial colegiado desde 1983. Es un informe técnico independiente para herencia, reparto, Hacienda o procedimiento judicial."}</p>
           <p>{"El origen del encargo suele repetirse: una herencia con una o varias naves, la extinción de condominio de un local entre socios, el reparto de una empresa familiar con activos industriales, una compraventa entre agricultores o una comprobación de valores de Hacienda que no cuadra. En todos esos casos entregamos un informe motivado, con el método de valoración explicado y defendible ante la Administración o un juez. Trabajamos toda la provincia con firma digital FNMT y visita presencial al polígono o al campo cuando el activo lo exige."}</p>
         </div>
       </section>

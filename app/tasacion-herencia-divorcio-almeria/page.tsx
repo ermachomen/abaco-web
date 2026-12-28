@@ -10,7 +10,7 @@ const path = "/tasacion-herencia-divorcio-almeria";
 
 export const metadata: Metadata = {
   title: "Tasación para herencia y divorcio en Almería · Perito",
-  description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado. No hipotecaria.",
+  description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado.",
   keywords: ["tasación herencia Almería","tasación divorcio Almería","extinción de condominio Almería","valoración de vivienda para herencia","liquidación de gananciales tasación","tasación proindiviso Almería","valor de referencia herencia","valoración de bienes partición","perito ingeniero colegiado Almería","tasación bienes divorcio"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/tasacion-herencia-divorcio-almeria",
     siteName: "Abaco Ingeniería",
     title: "Tasación para herencia, divorcio y extinción de condominio en Almería",
-    description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado. No hipotecaria.",
+    description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Tasación para herencia, divorcio y extinción de condominio en Almería – Abaco Ingeniería" }],
   },
   twitter: { card: "summary_large_image", title: "Tasación para herencia, divorcio y extinción de condominio en Almería", description: "Ingeniero técnico industrial colegiado en Almería.", images: ["/images/og-abaco.jpg"] },
@@ -46,13 +46,13 @@ const serviceLd = {
     { "@type": "Country", name: "España" },
   ],
   url: "https://www.ingenierial.es/tasacion-herencia-divorcio-almeria",
-  description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado. No hipotecaria.",
+  description: "Tasación para herencia, divorcio y extinción de condominio en Almería. Informe de ingeniero colegiado válido ante notaría, Hacienda y juzgado.",
 };
 
 const faqs = [
   {
-    "q": "¿Sirve esta tasación para pedir una hipoteca?",
-    "a": "No. Para hipoteca se exige una sociedad de tasación homologada por el Banco de España, y Ábaco no lo es. Nuestros informes están pensados para herencia, divorcio, extinción de condominio, Hacienda o juzgado, donde esa homologación no es necesaria y basta la firma de un ingeniero colegiado."
+    "q": "¿Quién acepta esta tasación?",
+    "a": "Nuestros informes están pensados para presentarlos ante notaría, Hacienda o juzgado en una herencia, un divorcio o una extinción de condominio. Los firma un ingeniero técnico industrial colegiado."
   },
   {
     "q": "¿Puedo declarar la herencia por debajo del valor de referencia de Catastro?",
@@ -102,7 +102,7 @@ const bloques = [
   },
   {
     "titulo": "Qué valoramos y por qué el informe tiene validez",
-    "cuerpo": "Valoramos viviendas, pisos y chalets, locales y naves, solares, fincas rústicas e invernaderos, maquinaria y el fondo de comercio de un negocio: el patrimonio típico de una herencia o un divorcio en Almería. Cada informe aplica metodología reconocida (comparación de mercado, coste o capitalización según el bien), se motiva con testigos y visita cuando hace falta, y lo firma un ingeniero técnico industrial colegiado con más de cuarenta años de ejercicio. Trabajamos con firma digital FNMT para toda España y nos desplazamos a Almería capital y provincia. Recuerda: no es tasación hipotecaria homologada por el Banco de España, pero sí un documento pericial válido ante notaría, Hacienda y tribunales."
+    "cuerpo": "Valoramos viviendas, pisos y chalets, locales y naves, solares, fincas rústicas e invernaderos, maquinaria y el fondo de comercio de un negocio: el patrimonio típico de una herencia o un divorcio en Almería. Cada informe aplica metodología reconocida (comparación de mercado, coste o capitalización según el bien), se motiva con testigos y visita cuando hace falta, y lo firma un ingeniero técnico industrial colegiado con más de cuarenta años de ejercicio. Trabajamos con firma digital FNMT para toda España y nos desplazamos a Almería capital y provincia. El resultado es un documento pericial válido ante notaría, Hacienda y tribunales."
   },
   {
     "titulo": "Cómo trabajamos y precios en Almería",
@@ -154,7 +154,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Cuando una herencia, un divorcio o la disolución de un proindiviso está en marcha, casi todo depende de una cifra: cuánto vale realmente el inmueble o el patrimonio que hay que repartir. Sin una valoración independiente, el reparto se bloquea, la escritura no avanza y el impuesto se calcula a ciegas. Ábaco Ingeniería emite en Almería informes de valoración firmados por ingeniero técnico industrial colegiado desde 1983, pensados para procesos legales y familiares: aceptación y partición de herencia, liquidación de la sociedad de gananciales y extinción de condominio entre copropietarios. Un documento claro, motivado y con plena validez ante notaría, Hacienda y juzgado, listo para el punto exacto en el que se encuentra tu asunto."}</p>
-          <p>{"Conviene ser honesto desde el principio: Ábaco no es sociedad de tasación homologada por el Banco de España, por lo que no realiza tasación hipotecaria para pedir un préstamo. Para herencia, divorcio o proindiviso esa homologación no es necesaria: lo que piden notario, abogado o juzgado es una valoración técnica, imparcial y bien argumentada, y eso es exactamente lo que firma un ingeniero colegiado. Además, ajustamos el informe a cada finalidad, distinguiendo el valor de mercado del valor de referencia de Catastro que Hacienda usa para liquidar el impuesto."}</p>
+          <p>{"En una herencia, un divorcio o un proindiviso, lo que piden notario, abogado o juzgado es una valoración técnica, imparcial y bien argumentada, y eso es exactamente lo que firma un ingeniero colegiado. Además, ajustamos el informe a cada finalidad, distinguiendo el valor de mercado del valor de referencia de Catastro que Hacienda usa para liquidar el impuesto."}</p>
         </div>
       </section>
 

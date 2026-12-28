@@ -52,7 +52,7 @@ const serviceLd = {
 const faqs = [
   {
     "q": "¿Qué es una oficina técnica de ingeniería y en qué se diferencia de otras opciones?",
-    "a": "Una oficina técnica de ingeniería es un estudio privado formado por ingenieros que redactan, calculan y firman proyectos y documentación técnica. No somos un organismo público ni un centro de formación: somos la empresa que resuelve tu trámite. En Ábaco lo hace un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años ejerciendo en Almería y en toda España."
+    "a": "Una oficina técnica de ingeniería es un estudio privado formado por ingenieros que redactan, calculan y firman proyectos y documentación técnica. Somos la empresa que resuelve tu trámite. En Ábaco lo hace un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años ejerciendo en Almería y en toda España."
   },
   {
     "q": "¿Trabajáis de forma online o presencial en Almería?",
