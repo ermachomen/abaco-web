@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ContactForm from "../components/ContactForm";
+import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
@@ -34,8 +35,7 @@ const serviceLd = {
     "@id": "https://www.ingenierial.es/#organization",
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
-    email: "info@abacoingenieria.es",
+    telephone: "+34620070349",
     priceRange: "€€",
     image: "https://www.ingenierial.es/images/og-abaco.jpg",
     logo: "https://www.ingenierial.es/images/logo-abaco1.jpeg",
@@ -106,7 +106,7 @@ const bloques = [
   },
   {
     "titulo": "Errores habituales al camperizar y cómo evitarlos",
-    "cuerpo": "El más caro es montar antes de estudiar: con el techo cortado y el mobiliario atornillado solo queda justificar lo hecho, y a veces hay que rehacerlo. El segundo son las masas: muebles, agua, baterías y equipaje suman peso, y comprobamos la masa real con todo instalado. El tercero, las plazas: una plaza nueva (8.2) necesita anclajes y documentación que ampare la nueva distribución de asientos, y quitar plazas de forma permanente (8.1) también es reforma. El cuarto, dejar pasar los quince días para presentar el vehículo. Con un estudio previo los evitas. Cuéntanos tu caso por el formulario o en el 670 607 830; respondemos en menos de 24 horas."
+    "cuerpo": "El más caro es montar antes de estudiar: con el techo cortado y el mobiliario atornillado solo queda justificar lo hecho, y a veces hay que rehacerlo. El segundo son las masas: muebles, agua, baterías y equipaje suman peso, y comprobamos la masa real con todo instalado. El tercero, las plazas: una plaza nueva (8.2) necesita anclajes y documentación que ampare la nueva distribución de asientos, y quitar plazas de forma permanente (8.1) también es reforma. El cuarto, dejar pasar los quince días para presentar el vehículo. Con un estudio previo los evitas. Cuéntanos tu caso por el formulario o en el 620 070 349; respondemos en menos de 24 horas."
   }
 ];
 
@@ -125,7 +125,7 @@ export default function Page() {
           <nav className="hidden items-center gap-6 md:flex">
             <Link href="/" className="text-sm font-medium text-slate-600 hover:text-slate-900">Inicio</Link>
             <Link href="/fichas-tecnicas" className="text-sm font-medium text-slate-600 hover:text-slate-900">Vehículos</Link>
-            <a href="tel:+34670607830" className="text-sm font-medium text-slate-600 hover:text-brand-navy">670 607 830</a>
+            <a href="tel:+34620070349" className="text-sm font-medium text-slate-600 hover:text-brand-navy">620 070 349</a>
             <a href="#contacto" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">Contactar</a>
           </nav>
         </div>
@@ -148,8 +148,8 @@ export default function Page() {
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Vemos tu furgoneta camper en la provincia de Málaga, preparamos el proyecto técnico y los certificados que pide el Manual de Reformas de Vehículos y tramitamos el resto online con firma digital. Estudio previo y presupuesto cerrado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
-            <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
-            <BotonWhatsApp asunto="Homologar camper en Málaga" />
+            <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
+            <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Homologar camper en Málaga" />
           </div>
         </div>
       </section>
@@ -201,12 +201,12 @@ export default function Page() {
       <section id="contacto" className="bg-slate-900 text-white">
         <div className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pide presupuesto sin compromiso</h2>
-          <p className="mt-4 text-slate-300">Cuéntanos tu caso. Respondemos en menos de 24 h.</p>
-          <div className="mt-8"><ContactForm /></div>
+          <p className="mt-4 text-slate-300">Envíanos los datos del vehículo por WhatsApp. Respondemos en menos de 24 h.</p>
+          <div className="mt-8 rounded-2xl bg-white p-6 sm:p-8"><FichaForm tramite="Transformación a camper" /></div>
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

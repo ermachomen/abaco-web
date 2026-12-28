@@ -603,7 +603,11 @@ export default function Home() {
                   <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">Peritaciones</p>
                   <p className="mt-2 text-sm leading-6 text-slate-300">687 465 486</p>
                 </a>
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <a href="tel:+34620070349" className="rounded-2xl border border-white/10 bg-white/5 p-5 transition hover:border-sky-400/50 hover:bg-sky-500/10">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">Vehículos</p>
+                  <p className="mt-2 text-sm leading-6 text-slate-300">620 070 349</p>
+                </a>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5 sm:col-span-2">
                   <p className="text-xs font-semibold uppercase tracking-widest text-sky-300">Horario</p>
                   <p className="mt-2 text-sm leading-6 text-slate-300">
                     Lun–Vie 9:00–14:00 · Lun–Jue 16:00–19:00
@@ -617,6 +621,17 @@ export default function Home() {
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
               <h3 className="text-xl font-semibold text-white">Envíanos tu consulta</h3>
               <p className="mt-2 text-sm text-slate-400">Te responderemos lo antes posible.</p>
+              <p className="mt-2 text-sm text-slate-300">
+                ¿Es sobre un vehículo?{" "}
+                <a
+                  href="https://wa.me/34620070349?text=Hola%2C%20os%20escribo%20por%20un%20tr%C3%A1mite%20de%20mi%20veh%C3%ADculo."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-white underline hover:no-underline"
+                >
+                  Escríbenos por WhatsApp al 620 070 349
+                </a>
+              </p>
               <ContactForm />
             </div>
             </ScrollReveal>

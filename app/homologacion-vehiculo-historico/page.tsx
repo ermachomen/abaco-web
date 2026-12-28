@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
@@ -46,8 +47,7 @@ const serviceLd = {
     "@id": `${siteUrl}/#organization`,
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
-    email: "info@abacoingenieria.es",
+    telephone: "+34620070349",
     priceRange: "€€",
     image: `${siteUrl}/images/og-abaco.jpg`,
     logo: `${siteUrl}/images/logo-abaco1.jpeg`,
@@ -108,8 +108,8 @@ export default function HomologacionVehiculoHistoricoPage() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
           <Link href="/"><Logo className="h-11 w-auto" /></Link>
           <div className="flex items-center gap-4">
-            <a href="tel:+34670607830" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">670 607 830</a>
-            <Link href="/#contacto" className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contacto</Link>
+            <a href="tel:+34620070349" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">620 070 349</a>
+            <Link href="#formulario" className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contacto</Link>
           </div>
         </div>
       </header>
@@ -136,8 +136,8 @@ export default function HomologacionVehiculoHistoricoPage() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#formulario" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
-            <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
-            <BotonWhatsApp asunto="Clasificación de Vehículo Histórico" />
+            <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
+            <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Clasificación de Vehículo Histórico" />
           </div>
         </div>
       </section>
@@ -200,7 +200,7 @@ export default function HomologacionVehiculoHistoricoPage() {
             <h2 className="text-3xl font-bold tracking-tight text-slate-900">Solicita la clasificación de tu clásico</h2>
             <p className="mt-3 text-base text-slate-600">Indícanos marca, modelo y año del vehículo y te respondemos con presupuesto cerrado.</p>
           </div>
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm"><FichaForm /></div>
+          <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm"><FichaForm tramite="Catalogación como vehículo histórico" /></div>
         </div>
       </section>
 
@@ -218,7 +218,7 @@ export default function HomologacionVehiculoHistoricoPage() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

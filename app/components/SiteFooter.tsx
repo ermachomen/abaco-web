@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import { CITIES } from "../_data/cities";
-import { TELEFONO, TELEFONO_FICHAS, TELEFONO_PERITACIONES, type Telefono } from "../_data/telefonos";
+import { TELEFONO, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, type Telefono } from "../_data/telefonos";
 
 export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefono }) {
   const year = new Date().getFullYear();
@@ -77,13 +77,20 @@ export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefon
                 </a>
               </li>
               {telefono === TELEFONO && (
-                <li>
-                  <a href={`tel:${TELEFONO_PERITACIONES.tel}`} className="hover:text-sky-700">
-                    Peritaciones: {TELEFONO_PERITACIONES.texto}
-                  </a>
-                </li>
+                <>
+                  <li>
+                    <a href={`tel:${TELEFONO_PERITACIONES.tel}`} className="hover:text-sky-700">
+                      Peritaciones: {TELEFONO_PERITACIONES.texto}
+                    </a>
+                  </li>
+                  <li>
+                    <a href={`tel:${TELEFONO_VEHICULOS.tel}`} className="hover:text-sky-700">
+                      Vehículos: {TELEFONO_VEHICULOS.texto}
+                    </a>
+                  </li>
+                </>
               )}
-              {telefono !== TELEFONO_FICHAS && (
+              {telefono !== TELEFONO_VEHICULOS && (
                 <li>
                   <a href="mailto:info@abacoingenieria.es" className="break-all hover:text-sky-700">
                     info@abacoingenieria.es

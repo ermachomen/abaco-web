@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ContactForm from "../components/ContactForm";
+import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
@@ -34,8 +35,7 @@ const serviceLd = {
     "@id": "https://www.ingenierial.es/#organization",
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
-    email: "info@abacoingenieria.es",
+    telephone: "+34620070349",
     priceRange: "€€",
     image: "https://www.ingenierial.es/images/og-abaco.jpg",
     logo: "https://www.ingenierial.es/images/logo-abaco1.jpeg",
@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     "q": "¿Cómo trabajáis en Granada y cómo se fija el presupuesto?",
-    "a": "Nos desplazamos a Granada para ver la furgoneta; el resto del trámite es online, con firma digital FNMT. No damos cifras sin conocer el vehículo: tras el estudio previo te entregamos un presupuesto cerrado, que depende de las reformas montadas y de la documentación que haya que preparar. Respondemos en menos de 24 horas en el 670 607 830."
+    "a": "Nos desplazamos a Granada para ver la furgoneta; el resto del trámite es online, con firma digital FNMT. No damos cifras sin conocer el vehículo: tras el estudio previo te entregamos un presupuesto cerrado, que depende de las reformas montadas y de la documentación que haya que preparar. Respondemos en menos de 24 horas en el 620 070 349."
   }
 ];
 
@@ -125,7 +125,7 @@ export default function Page() {
           <nav className="hidden items-center gap-6 md:flex">
             <Link href="/" className="text-sm font-medium text-slate-600 hover:text-slate-900">Inicio</Link>
             <Link href="/fichas-tecnicas" className="text-sm font-medium text-slate-600 hover:text-slate-900">Vehículos</Link>
-            <a href="tel:+34670607830" className="text-sm font-medium text-slate-600 hover:text-brand-navy">670 607 830</a>
+            <a href="tel:+34620070349" className="text-sm font-medium text-slate-600 hover:text-brand-navy">620 070 349</a>
             <a href="#contacto" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">Contactar</a>
           </nav>
         </div>
@@ -148,8 +148,8 @@ export default function Page() {
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Proyecto técnico, certificados y trámite de reforma para legalizar tu furgoneta camper, con techo elevable, calefacción estacionaria y mobiliario fijo. Nos desplazamos a ver el vehículo en Granada y el resto lo hacemos online."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
-            <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
-            <BotonWhatsApp asunto="Homologar camper en Granada" />
+            <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
+            <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Homologar camper en Granada" />
           </div>
         </div>
       </section>
@@ -200,12 +200,12 @@ export default function Page() {
       <section id="contacto" className="bg-slate-900 text-white">
         <div className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pide presupuesto sin compromiso</h2>
-          <p className="mt-4 text-slate-300">Cuéntanos tu caso. Respondemos en menos de 24 h.</p>
-          <div className="mt-8"><ContactForm /></div>
+          <p className="mt-4 text-slate-300">Envíanos los datos del vehículo por WhatsApp. Respondemos en menos de 24 h.</p>
+          <div className="mt-8 rounded-2xl bg-white p-6 sm:p-8"><FichaForm tramite="Transformación a camper" /></div>
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

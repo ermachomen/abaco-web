@@ -2,14 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { TELEFONO, TELEFONO_FICHAS, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
+import { TELEFONO, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
 
 const DEFAULT_MSG =
   "Hola, me gustaría información sobre sus servicios de ingeniería.";
 
 const MSG_PERITACION = "Hola, necesito un perito para un informe pericial.";
 
-const MSG_FICHA = "Hola, necesito una ficha técnica. Os envío fotos de la documentación del vehículo.";
+const MSG_VEHICULO = "Hola, os escribo por un trámite de mi vehículo.";
 
 const TOPICS: { label: string; msg: string; telefono?: Telefono }[] = [
   {
@@ -28,11 +28,12 @@ const TOPICS: { label: string; msg: string; telefono?: Telefono }[] = [
   {
     label: "Homologar vehículo",
     msg: "Hola, necesito homologar un vehículo.",
+    telefono: TELEFONO_VEHICULOS,
   },
   {
     label: "Ficha técnica",
-    msg: MSG_FICHA,
-    telefono: TELEFONO_FICHAS,
+    msg: "Hola, necesito una ficha técnica. Os envío fotos de la documentación del vehículo.",
+    telefono: TELEFONO_VEHICULOS,
   },
 ];
 
@@ -59,7 +60,7 @@ export default function WhatsAppWidget() {
   const telefono = telefonoTema ?? telefonoRuta;
   const porDefecto =
     telefonoRuta === TELEFONO_PERITACIONES ? MSG_PERITACION
-    : telefonoRuta === TELEFONO_FICHAS ? MSG_FICHA
+    : telefonoRuta === TELEFONO_VEHICULOS ? MSG_VEHICULO
     : DEFAULT_MSG;
   const msg = borrador ?? porDefecto;
   const panelRef = useRef<HTMLDivElement>(null);
@@ -162,7 +163,7 @@ export default function WhatsAppWidget() {
                   type="button"
                   onClick={() => {
                     setMsg(t.msg);
-                    setTelefonoTema(t.telefono ?? (telefonoRuta === TELEFONO_FICHAS ? TELEFONO : telefonoRuta));
+                    setTelefonoTema(t.telefono ?? (telefonoRuta === TELEFONO_VEHICULOS ? TELEFONO : telefonoRuta));
                     textareaRef.current?.focus();
                   }}
                   className="rounded-full border border-slate-300 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-brand-navy hover:text-brand-navy"

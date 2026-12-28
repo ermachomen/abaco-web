@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
-import { TELEFONO_FICHAS } from "../_data/telefonos";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
@@ -142,7 +142,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
-            <BotonWhatsApp telefono={TELEFONO_FICHAS} asunto="Ficha técnica reducida en Almería" />
+            <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Ficha técnica reducida en Almería" />
           </div>
         </div>
       </section>
@@ -196,11 +196,11 @@ export default function Page() {
         <div className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pide presupuesto sin compromiso</h2>
           <p className="mt-4 text-slate-300">Envíanos los datos del vehículo por WhatsApp. Respondemos en menos de 24 h.</p>
-          <div className="mt-8 rounded-2xl bg-white p-6 sm:p-8"><FichaForm porWhatsApp /></div>
+          <div className="mt-8 rounded-2xl bg-white p-6 sm:p-8"><FichaForm tramite="Ficha técnica reducida" /></div>
         </div>
       </section>
 
-      <SiteFooter telefono={TELEFONO_FICHAS} />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

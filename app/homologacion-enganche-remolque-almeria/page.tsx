@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ContactForm from "../components/ContactForm";
+import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
@@ -34,8 +35,7 @@ const serviceLd = {
     "@id": "https://www.ingenierial.es/#organization",
     name: "Abaco Ingeniería",
     url: siteUrl,
-    telephone: "+34670607830",
-    email: "info@abacoingenieria.es",
+    telephone: "+34620070349",
     priceRange: "€€",
     image: "https://www.ingenierial.es/images/og-abaco.jpg",
     logo: "https://www.ingenierial.es/images/logo-abaco1.jpeg",
@@ -145,8 +145,8 @@ export default function Page() {
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos la instalación de tu gancho de remolque en la ITV de Almería con certificado, informe de conformidad y, cuando procede, proyecto técnico firmado por ingeniero colegiado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
-            <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
-            <BotonWhatsApp asunto="Homologación de enganche o bola de remolque en Almería" />
+            <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
+            <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Homologación de enganche o bola de remolque en Almería" />
           </div>
         </div>
       </section>
@@ -198,12 +198,12 @@ export default function Page() {
       <section id="contacto" className="bg-slate-900 text-white">
         <div className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pide presupuesto sin compromiso</h2>
-          <p className="mt-4 text-slate-300">Cuéntanos tu caso. Respondemos en menos de 24 h.</p>
-          <div className="mt-8"><ContactForm /></div>
+          <p className="mt-4 text-slate-300">Envíanos los datos del vehículo por WhatsApp. Respondemos en menos de 24 h.</p>
+          <div className="mt-8 rounded-2xl bg-white p-6 sm:p-8"><FichaForm tramite="Enganche de remolque" /></div>
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
-import { TELEFONO_FICHAS } from "../_data/telefonos";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 import Logo from "../components/Logo";
 
 const siteUrl = "https://www.ingenierial.es";
@@ -470,7 +470,7 @@ export default function FichasTecnicasPage() {
             </p>
           </div>
           <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
-            <FichaForm porWhatsApp />
+            <FichaForm />
           </div>
         </div>
       </section>
@@ -491,7 +491,7 @@ export default function FichasTecnicasPage() {
       </section>
 
       {/* ── FOOTER ── */}
-      <SiteFooter telefono={TELEFONO_FICHAS} />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

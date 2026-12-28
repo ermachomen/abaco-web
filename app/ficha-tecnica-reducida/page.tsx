@@ -3,7 +3,7 @@ import Link from "next/link";
 import FichaForm from "../components/FichaForm";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
-import { TELEFONO_FICHAS } from "../_data/telefonos";
+import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/ficha-tecnica-reducida";
@@ -11,7 +11,7 @@ const titulo = "Ficha Técnica Reducida Online · 40 € + IVA en 1 Día";
 const descripcion =
   "Ficha técnica reducida online para matricular un coche importado sin COC: 40 € + IVA, en 1 día laborable, firmada por ingeniero colegiado. Pídela por WhatsApp.";
 
-const waHref = `https://wa.me/${TELEFONO_FICHAS.wa}?text=${encodeURIComponent(
+const waHref = `https://wa.me/${TELEFONO_VEHICULOS.wa}?text=${encodeURIComponent(
   "Hola, necesito una ficha técnica reducida. Os envío fotos de la documentación del vehículo.",
 )}`;
 
@@ -155,7 +155,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      <SiteHeader telefono={TELEFONO_FICHAS} />
+      <SiteHeader telefono={TELEFONO_VEHICULOS} />
       <main className="bg-white text-slate-900">
         <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 py-4 text-sm text-slate-500 lg:px-8">
           <ol className="flex flex-wrap items-center gap-2">
@@ -252,7 +252,7 @@ export default function Page() {
             al <a href="tel:+34620070349" className="font-semibold text-brand-navy underline hover:no-underline">620 070 349</a>.
           </p>
           <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-            <FichaForm porWhatsApp />
+            <FichaForm tramite="Ficha técnica reducida" />
           </div>
         </section>
 
@@ -281,7 +281,7 @@ export default function Page() {
           </ul>
         </section>
       </main>
-      <SiteFooter telefono={TELEFONO_FICHAS} />
+      <SiteFooter telefono={TELEFONO_VEHICULOS} />
     </>
   );
 }
