@@ -1,10 +1,11 @@
+import Hero3D from "./Hero3D";
 import Link from "next/link";
+import PortadaHeader from "./PortadaHeader";
 import ContactForm from "./ContactForm";
 import SiteFooter from "./SiteFooter";
 import PeritoFicha from "./PeritoFicha";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { TELEFONO, TELEFONO_PERITACIONES } from "../_data/telefonos";
-import Logo from "./Logo";
 import {
   CITIES,
   CITY_CONTEXT,
@@ -25,6 +26,8 @@ interface CityLandingProps {
   servicio: Servicio;
   citySlug: string;
 }
+
+const MODELO = { "licencia-actividad": undefined, peritaciones: "siniestro", tasaciones: "casa" } as const;
 
 const siteUrl = "https://www.ingenierial.es";
 
@@ -55,31 +58,15 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
 
   const [serviceLd, faqLd, breadcrumbLd] = datosCiudad(servicio, city);
 
+
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
       {/* ── HEADER ── */}
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" aria-label="Abaco Ingeniería - inicio">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <div className="flex items-center gap-4">
-            <a href={`tel:${telefono.tel}`} className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">
-              {telefono.texto}
-            </a>
-            <Link
-              href="/#contacto"
-              className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark"
-            >
-              Contacto
-            </Link>
-          </div>
-        </div>
-      </header>
+      <PortadaHeader telefono={telefono} />
 
       {/* ── BREADCRUMBS ── */}
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
@@ -94,7 +81,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
 
       {/* ── HERO ── */}
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D modelo={MODELO[servicio]}>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">
             {config.nombre} · {city.nombre}
           </p>
@@ -115,7 +102,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
             </a>
             <BotonWhatsApp asunto={`${config.nombreCorto} en ${city.nombre}`} />
           </div>
-        </div>
+        </Hero3D>
       </section>
 
       {esPericial && <PeritoFicha titulo={`Empresa de peritaciones con servicio en ${city.nombre} y provincia`} zona={`${city.nombre} y provincia de ${city.provincia}`} provincias={[city.provincia]} />}

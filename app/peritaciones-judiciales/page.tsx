@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Hero3D from "../components/Hero3D";
+import PortadaHeader from "../components/PortadaHeader";
 import ContactForm from "../components/ContactForm";
-import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import PeritoFicha from "../components/PeritoFicha";
 import { TELEFONO_PERITACIONES } from "../_data/telefonos";
-import { CITIES } from "../_data/cities";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/peritaciones-judiciales";
@@ -73,19 +73,16 @@ const serviceLd = {
 const provincias = [
   {
     nombre: "Almería",
-    href: "/peritaciones-almeria",
     partidos: ["Almería", "Berja", "El Ejido", "Huércal-Overa", "Purchena", "Roquetas de Mar", "Vélez-Rubio", "Vera"],
     texto: "Naves, almacenes hortofrutícolas, invernaderos, instalaciones y obra en la costa.",
   },
   {
     nombre: "Granada",
-    href: "/peritaciones-granada",
     partidos: ["Almuñécar", "Baza", "Granada", "Guadix", "Huéscar", "Loja", "Motril", "Órgiva", "Santa Fe"],
     texto: "Hostelería, instalaciones de edificios, industria del área metropolitana y cultivos de la costa.",
   },
   {
     nombre: "Málaga",
-    href: "/peritaciones-malaga",
     partidos: ["Antequera", "Archidona", "Coín", "Estepona", "Fuengirola", "Málaga", "Marbella", "Ronda", "Torremolinos", "Torrox", "Vélez-Málaga"],
     texto: "Hoteles, comunidades de propietarios, viviendas de la Costa del Sol, logística y talleres.",
   },
@@ -179,28 +176,14 @@ const breadcrumbLd = {
   ],
 };
 
-const relacionados = [
-  ["/perito-judicial-almeria", "Perito judicial en Almería"],
-  ["/perito-ingeniero-industrial-almeria", "Perito ingeniero industrial"],
-  ["/perito-accidentes-almeria", "Perito de accidentes"],
-  ["/perito-incendios-almeria", "Perito de incendios"],
-  ["/perito-seguros-almeria", "Perito de seguros y contraperitaje"],
-  ["/perito-humedades-vicios-ocultos-almeria", "Perito de humedades y vicios ocultos"],
-  ["/perito-vehiculos-almeria", "Perito de vehículos"],
-  ["/tasaciones", "Tasaciones periciales"],
-];
-
-const enlace = "text-brand-navy underline hover:no-underline";
-
 export default function PeritacionesJudicialesPage() {
-  const otras = CITIES.filter((c) => !["almeria", "granada", "malaga"].includes(c.slug));
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      <SiteHeader telefono={TELEFONO_PERITACIONES} />
-      <main className="bg-white text-slate-900">
+      <main className="osc">
+        <PortadaHeader telefono={TELEFONO_PERITACIONES} />
         <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 py-4 text-sm text-slate-500 lg:px-8">
           <ol className="flex flex-wrap items-center gap-2">
             <li><Link href="/" className="hover:text-slate-900">Inicio</Link></li>
@@ -210,7 +193,7 @@ export default function PeritacionesJudicialesPage() {
         </nav>
 
         <section className="bg-slate-900 text-white">
-          <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-24">
+          <Hero3D modelo="siniestro">
             <h1 className="max-w-4xl text-4xl font-bold leading-tight sm:text-5xl">
               Peritaciones judiciales en Almería, Granada y Málaga
             </h1>
@@ -230,7 +213,7 @@ export default function PeritacionesJudicialesPage() {
               </a>
             </div>
             <p className="mt-6 text-sm text-slate-300">¿Tienes una fecha del juzgado? Dínosla lo primero.</p>
-          </div>
+          </Hero3D>
         </section>
 
         <PeritoFicha titulo="Empresa de peritaciones con servicio en Almería, Granada y Málaga" zona="Provincias de Almería, Granada y Málaga" provincias={["Almería", "Granada", "Málaga"]} />
@@ -270,7 +253,7 @@ export default function PeritacionesJudicialesPage() {
               {provincias.map((p) => (
                 <article key={p.nombre} className="rounded-2xl border border-slate-200 bg-white p-6">
                   <h3 className="text-xl font-semibold">
-                    <Link href={p.href} className={enlace}>Peritaciones judiciales en {p.nombre}</Link>
+                    Peritaciones judiciales en {p.nombre}
                   </h3>
                   <p className="mt-3 text-slate-600 leading-relaxed">{p.texto}</p>
                   <p className="mt-4 text-sm text-slate-700">
@@ -395,21 +378,6 @@ export default function PeritacionesJudicialesPage() {
             </p>
             <div className="mt-8"><ContactForm /></div>
           </div>
-        </section>
-
-        <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
-          <h2 className="text-2xl font-bold">Más sobre peritajes</h2>
-          <ul className="mt-6 grid gap-2 md:grid-cols-2">
-            {relacionados.map(([href, label]) => (
-              <li key={href}><Link href={href} className={enlace}>{label}</Link></li>
-            ))}
-          </ul>
-          <h3 className="mt-10 font-semibold">Otras provincias</h3>
-          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            {otras.map((c) => (
-              <li key={c.slug}><Link href={`/peritaciones-${c.slug}`} className={enlace}>Perito en {c.nombre}</Link></li>
-            ))}
-          </ul>
         </section>
       </main>
       <SiteFooter telefono={TELEFONO_PERITACIONES} />

@@ -179,7 +179,7 @@ export default function LicenciaCiudad({ citySlug, negocios }: { citySlug: strin
           texto="Cuéntanos tu caso y te respondemos en menos de 24 h con presupuesto cerrado."
         />
       </main>
-      <SiteFooter oscuro />
+      <SiteFooter />
     </>
   );
 }

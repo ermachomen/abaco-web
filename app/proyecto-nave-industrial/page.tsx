@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Link from "next/link";
 import "../portada.css";
 import ContactoOscuro from "../components/ContactoOscuro";
 import Escena3D from "../components/Escena3D";
@@ -56,29 +55,6 @@ const PREGUNTAS = [
   ["¿La licencia de obra y la de actividad son lo mismo?", "Son cosas distintas: una se refiere a construir o reformar la nave y la otra a trabajar en ella. El trámite concreto depende de cada ayuntamiento, así que lo consultamos antes de empezar y preparamos los dos expedientes a la vez."],
   ["¿Quién firma el proyecto?", "Manuel Marín Vicente, Ingeniero Técnico Industrial colegiado desde 1983, que también lleva la dirección de obra y los certificados finales."],
   ["¿Trabajáis en toda España?", "Sí. Los proyectos se firman y se presentan con firma digital, y visitamos la nave cuando hay que medir, inspeccionar o dirigir la obra."],
-];
-
-const ZONAS: [string, [string, string][]][] = [
-  ["Proyecto e instalaciones", [
-    ["Proyecto de nave en Almería", "/proyecto-nave-industrial-almeria"],
-    ["Proyecto eléctrico de nave en Almería", "/proyecto-electrico-nave-industrial-almeria"],
-    ["Contra incendios en Almería", "/legalizacion-contra-incendios-almeria"],
-    ["Registro industrial en Almería", "/registro-industrial-almeria"],
-  ]],
-  ["Legalizar una nave", [
-    ["Almería", "/legalizacion-nave-industrial-almeria"],
-    ["El Ejido", "/legalizacion-nave-industrial-el-ejido"],
-    ["Roquetas de Mar", "/legalizacion-nave-industrial-roquetas-de-mar"],
-    ["Níjar", "/legalizacion-nave-industrial-nijar"],
-    ["Vícar", "/legalizacion-nave-industrial-vicar"],
-  ]],
-  ["También", [
-    ["Huércal de Almería", "/legalizacion-nave-industrial-huercal-de-almeria"],
-    ["Huércal-Overa", "/legalizacion-nave-industrial-huercal-overa"],
-    ["Albox", "/legalizacion-nave-industrial-albox"],
-    ["Nave agrícola en Almería", "/legalizacion-nave-agricola-almeria"],
-    ["Tasar una nave en Almería", "/tasacion-nave-industrial-almeria"],
-  ]],
 ];
 
 const datos = {
@@ -169,24 +145,10 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="zona">
-          <div className="w">
-            <h2>Naves por zona</h2>
-            <dl>
-              {ZONAS.map(([nombre, enlaces]) => (
-                <div key={nombre}>
-                  <dt>{nombre}</dt>
-                  <dd>{enlaces.map(([texto, href]) => <Link key={href} href={href}>{texto}</Link>)}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
-
         <ContactoOscuro />
         <Escena3D />
       </main>
-      <SiteFooter oscuro />
+      <SiteFooter />
     </>
   );
 }

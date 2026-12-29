@@ -31,59 +31,42 @@ const DETALLES = [
   "Tasaciones de viviendas, locales, naves y maquinaria para herencias, divorcios, Hacienda y juicios.",
 ];
 
-const SERVICIOS: { titulo: string; href?: string; texto: string; enlaces: [string, string][] }[] = [
+const SERVICIOS: { titulo: string; href: string; texto: string; enlace: string }[] = [
   {
     titulo: "Naves e instalaciones",
     href: "/proyecto-nave-industrial",
     texto: "Proyecto, dirección de obra y legalización de naves industriales, talleres y grandes áreas comerciales: electricidad, contra incendios, climatización, fontanería y gas.",
-    enlaces: [
-      ["Proyecto de nave industrial", "/proyecto-nave-industrial"],
-      ["Legalización de instalaciones", "/legalizacion-instalaciones-almeria"],
-      ["Contra incendios", "/legalizacion-contra-incendios-almeria"],
-    ],
+    enlace: "Ver naves e instalaciones",
   },
   {
     titulo: "Licencias de apertura",
     href: "/licencia-de-actividad",
     texto: "Proyecto técnico, declaración responsable, cambios de uso y de titularidad, y tramitación ante el ayuntamiento hasta que puedes abrir.",
-    enlaces: [
-      ["Proyecto de actividad", "/proyecto-de-actividad"],
-      ["Bares y restaurantes", "/licencia-bar-restaurante-almeria"],
-      ["Guía de la licencia", "/guia-licencia-actividad"],
-    ],
+    enlace: "Ver licencias de apertura",
   },
   {
     titulo: "Peritaciones judiciales",
     href: "/peritaciones-judiciales",
     texto: "Informe pericial, reconstrucción de accidentes, defensa ante el juez y contrainforme frente a la aseguradora o la otra parte.",
-    enlaces: [
-      ["Peritos en Almería", "/peritaciones-almeria"],
-      ["Peritos en Granada", "/peritaciones-granada"],
-      ["Peritos en Málaga", "/peritaciones-malaga"],
-    ],
+    enlace: "Ver peritaciones",
   },
   {
     titulo: "Homologación de vehículos",
     href: "/fichas-tecnicas",
     texto: "Importados, reformas, camper, enganches e históricos. Ficha técnica reducida por 40 € + IVA, en 1 día laborable.",
-    enlaces: [
-      ["Ficha técnica reducida", "/ficha-tecnica-reducida"],
-      ["Coche importado", "/homologacion-coche-importado"],
-    ],
+    enlace: "Ver vehículos",
   },
   {
     titulo: "Tasaciones",
     href: "/tasaciones",
     texto: "Inmuebles, fincas, naves, maquinaria y vehículos, con informe firmado para notaría, Hacienda o juzgado.",
-    enlaces: [
-      ["Tasador en Almería", "/tasaciones-almeria"],
-      ["Herencias y divorcios", "/tasacion-herencia-divorcio-almeria"],
-    ],
+    enlace: "Ver tasaciones",
   },
   {
     titulo: "Consultoría técnica",
+    href: "#contacto",
     texto: "Certificación energética, mediciones, topografía, gestión de suelo industrial y control de contratistas para que la obra respete el proyecto aprobado.",
-    enlaces: [["Consúltanos tu caso", "#contacto"]],
+    enlace: "Consúltanos tu caso",
   },
 ];
 
@@ -92,42 +75,6 @@ const PASOS = [
   ["Propuesta", "Definimos la solución y te damos un presupuesto cerrado."],
   ["Desarrollo", "Redactamos el proyecto y coordinamos las instalaciones."],
   ["Legalización", "Lo firmamos y lo tramitamos hasta que queda en regla."],
-];
-
-const ZONAS: [string, [string, string][]][] = [
-  [
-    "Licencias de apertura",
-    [
-      ["Licencia de apertura en Almería", "/licencia-actividad-almeria"],
-      ["Proyecto de actividad en Almería", "/proyecto-de-actividad-almeria"],
-      ["Licencia de apertura en Roquetas de Mar", "/licencia-actividad-roquetas-de-mar"],
-      ["Licencia de apertura en El Ejido", "/licencia-actividad-el-ejido"],
-      ["Licencia de apertura en Granada", "/licencia-actividad-granada"],
-      ["Licencia de apertura en Málaga", "/licencia-actividad-malaga"],
-      ["Licencia de apertura en Murcia", "/licencia-actividad-murcia"],
-      ["Licencia de apertura en Sevilla", "/licencia-actividad-sevilla"],
-      ["Licencia de apertura en Madrid", "/licencia-actividad-madrid"],
-    ],
-  ],
-  [
-    "Peritos y tasadores",
-    [
-      ["Perito judicial en Almería", "/peritaciones-almeria"],
-      ["Perito judicial en Granada", "/peritaciones-granada"],
-      ["Perito judicial en Málaga", "/peritaciones-malaga"],
-      ["Tasador en Almería", "/tasaciones-almeria"],
-    ],
-  ],
-  [
-    "Vehículos y naves",
-    [
-      ["Homologación de vehículos en Almería", "/homologacion-vehiculos-almeria"],
-      ["Homologación de vehículos en Granada", "/homologacion-vehiculos-granada"],
-      ["Homologación de vehículos en Málaga", "/homologacion-vehiculos-malaga"],
-      ["Proyecto de nave industrial en Almería", "/proyecto-nave-industrial-almeria"],
-      ["Legalizar una nave industrial en Almería", "/legalizacion-nave-industrial-almeria"],
-    ],
-  ],
 ];
 
 const CIFRAS = [
@@ -215,13 +162,9 @@ export default function Home() {
             <h2>Todo lo que firma un ingeniero</h2>
             {SERVICIOS.map((s) => (
               <div className="fila" key={s.titulo}>
-                <h3>{s.href ? <Link href={s.href}>{s.titulo}</Link> : s.titulo}</h3>
+                <h3><Link href={s.href}>{s.titulo}</Link></h3>
                 <p>{s.texto}</p>
-                <ul>
-                  {s.enlaces.map(([texto, href]) => (
-                    <li key={href}><Link href={href}>{texto}</Link></li>
-                  ))}
-                </ul>
+                <ul><li><Link href={s.href}>{s.enlace}</Link></li></ul>
               </div>
             ))}
           </div>
@@ -287,24 +230,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="zona">
-          <div className="w">
-            <h2>Servicios por zona</h2>
-            <dl>
-              {ZONAS.map(([titulo, enlaces]) => (
-                <div key={titulo}>
-                  <dt>{titulo}</dt>
-                  <dd>{enlaces.map(([texto, href]) => <Link key={href} href={href}>{texto}</Link>)}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
-
         <ContactoOscuro />
         <Escena3D portada />
       </main>
-      <SiteFooter oscuro />
+      <SiteFooter />
     </>
   );
 }

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import Hero3D from "../components/Hero3D";
 import Link from "next/link";
+import PortadaHeader from "../components/PortadaHeader";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
-import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
-import { CITIES } from "../_data/cities";
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/proyecto-de-actividad";
@@ -97,7 +97,7 @@ const faqs = [
   },
   {
     q: "¿Trabajáis en cualquier ciudad?",
-    a: "Sí, en toda España. El proyecto se firma digitalmente con FNMT y se presenta telemáticamente en la sede electrónica del ayuntamiento que corresponda. Tenemos páginas específicas para Madrid, Sevilla, Málaga, Granada, Córdoba, Cádiz, Huelva, Jaén, Murcia y Almería.",
+    a: "Sí, en toda España. El proyecto se firma digitalmente con FNMT y se presenta telemáticamente en la sede electrónica del ayuntamiento que corresponda. Trabajamos en Madrid, Sevilla, Málaga, Granada, Córdoba, Cádiz, Huelva, Jaén, Murcia, Almería y el resto de España.",
   },
 ];
 
@@ -123,22 +123,12 @@ const breadcrumbLd = {
 
 export default function ProyectoDeActividadPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" aria-label="Abaco Ingeniería - inicio">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <div className="flex items-center gap-4">
-            <a href="tel:+34670607830" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">670 607 830</a>
-            <Link href="/#contacto" className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contacto</Link>
-          </div>
-        </div>
-      </header>
+      <PortadaHeader />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -151,7 +141,7 @@ export default function ProyectoDeActividadPage() {
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Documento técnico · Toda España</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Proyecto Técnico para Licencia de Apertura y Actividad
@@ -169,7 +159,7 @@ export default function ProyectoDeActividadPage() {
             <BotonWhatsApp asunto="Proyecto Técnico para Licencia de Apertura y Actividad" />
           </div>
           <p className="mt-6 text-sm text-slate-400">Desde 600 € · Entrega en 7-15 días · Presupuesto cerrado sin compromiso</p>
-        </div>
+        </Hero3D>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8 lg:py-20">
@@ -219,25 +209,6 @@ export default function ProyectoDeActividadPage() {
               subsanaciones que retrasan meses la apertura.
             </p>
           </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Proyectos de actividad por ciudad</h2>
-        <p className="mt-4 max-w-3xl text-slate-700">
-          Presentamos telemáticamente en cualquier ayuntamiento de España.
-          Páginas con información local específica:
-        </p>
-        <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {CITIES.map((c) => (
-            <Link
-              key={c.slug}
-              href={`/licencia-actividad-${c.slug}`}
-              className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-navy hover:text-brand-navy"
-            >
-              Proyecto en {c.nombre} →
-            </Link>
-          ))}
         </div>
       </section>
 

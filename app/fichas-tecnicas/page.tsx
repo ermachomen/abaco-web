@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Hero3D from "../components/Hero3D";
+import PortadaHeader from "../components/PortadaHeader";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
 import { TELEFONO_VEHICULOS } from "../_data/telefonos";
-import Logo from "../components/Logo";
 
 const siteUrl = "https://www.ingenierial.es";
 
@@ -152,21 +153,6 @@ const tiposVehiculo = [
     desc: "Recuperación de vehículos dados de baja definitiva en Tráfico para volverlos a matricular y circular legalmente.",
     href: "/fichas-tecnicas",
   },
-  {
-    titulo: "Homologación de vehículos en Almería",
-    desc: "¿Estás en Almería o provincia? Hub local con ficha reducida, camper, enganche e histórico, y desplazamiento a Almería, El Ejido y Huércal.",
-    href: "/homologacion-vehiculos-almeria",
-  },
-  {
-    titulo: "Homologación de vehículos en Málaga",
-    desc: "Costa del Sol, Axarquía, Antequera y Ronda: reformas, camper y ficha reducida para coches importados. Nos desplazamos a ver el vehículo.",
-    href: "/homologacion-vehiculos-malaga",
-  },
-  {
-    titulo: "Homologación de vehículos en Granada",
-    desc: "Capital, área metropolitana, Costa Tropical, Guadix y Baza: reformas de 4x4, enganches y camper. Nos desplazamos a ver el vehículo.",
-    href: "/homologacion-vehiculos-granada",
-  },
 ];
 
 const faqs = [
@@ -238,30 +224,13 @@ const breadcrumbLd = {
 
 export default function FichasTecnicasPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
       {/* ── HEADER ── */}
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <div className="flex items-center gap-4">
-            <a href="tel:+34620070349" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">
-              620 070 349
-            </a>
-            <Link
-              href="#formulario"
-              className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark"
-            >
-              Contacto
-            </Link>
-          </div>
-        </div>
-      </header>
+      <PortadaHeader telefono={TELEFONO_VEHICULOS} contacto="#formulario" />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -272,19 +241,8 @@ export default function FichasTecnicasPage() {
       </nav>
 
       {/* ── HERO ── */}
-      <section className="relative overflow-hidden bg-slate-900 text-white">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-[0.12]"
-          style={{
-            backgroundImage: "radial-gradient(circle, #94a3b8 1px, transparent 1px)",
-            backgroundSize: "32px 32px",
-          }}
-        />
-        <div aria-hidden className="pointer-events-none absolute -left-40 -top-40 h-[500px] w-[500px] rounded-full bg-sky-600/20 blur-3xl" />
-        <div aria-hidden className="pointer-events-none absolute -bottom-32 right-0 h-[400px] w-[400px] rounded-full bg-indigo-600/10 blur-3xl" />
-
-        <div className="relative mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
+      <section className="bg-slate-900 text-white">
+        <Hero3D modelo="coche">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-4 py-1.5">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-sky-400" />
             <span className="text-xs font-semibold uppercase tracking-widest text-sky-400">
@@ -319,7 +277,7 @@ export default function FichasTecnicasPage() {
           <p className="mt-6 text-sm text-slate-400">
             Ficha técnica reducida: 40 € + IVA, en 1 día laborable · Homologaciones y reformas: presupuesto cerrado
           </p>
-        </div>
+        </Hero3D>
       </section>
 
       {/* ── QUÉ ES ── */}

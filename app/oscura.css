@@ -1,0 +1,77 @@
+/* Diseño oscuro: cabecera y pie de toda la web, y páginas con <main className="osc">.
+   Estas reglas van sin capa, así que ganan a las utilidades de Tailwind. Los formularios quedan claros. */
+html:has(.osc){background:#070d28;scroll-padding-top:88px}
+body:has(.osc){background:#070d28}
+@media(prefers-reduced-motion:no-preference){html:has(.osc){scroll-behavior:smooth}}
+
+header.cabn{position:sticky;top:0;z-index:20;background:rgb(7 13 40/.82);backdrop-filter:blur(14px);font-family:var(--font-geist-sans),Arial,sans-serif;line-height:1.6;color:#fff;
+ .w{width:min(1280px,100% - 40px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+ .w>a{flex:none}
+ img{flex:none;height:46px;width:auto;display:block}
+ nav{display:flex;gap:28px;align-items:center;font-size:15.5px;font-weight:500;color:#fff}
+ nav a{white-space:nowrap;color:#fff}
+ nav a:not(.btn){text-decoration:none;padding:8px 0;background:linear-gradient(#93a9ff,#93a9ff) 0 100%/0 2px no-repeat;transition:background-size .25s}
+ nav a:not(.btn):hover{background-size:100% 2px}
+ .btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border:1.5px solid transparent;border-radius:8px;font-weight:600;font-size:15px;white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s}
+ .btn.p{background:#2f55f0}.btn.p:hover{background:#4468ff}
+ .btn.s{background:rgb(7 13 40/.45);border-color:#4a5da8}.btn.s:hover{border-color:#fff}
+ :focus-visible{outline:3px solid #ffc83d;outline-offset:3px;border-radius:4px}
+ .solo-m{display:none}
+ .menu summary{list-style:none}.menu summary::-webkit-details-marker{display:none}
+ .menu summary::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;rotate:45deg}.menu[open] summary::after{rotate:225deg;margin-top:4px}
+ .menu>div{position:absolute;inset:72px 0 auto;padding:8px 20px 20px;background:#0b1335;border-bottom:1px solid #26356f}
+ .menu>div a:not(.btn){display:block;padding:15px 0;font-size:19px;font-weight:600;border-bottom:1px solid #26356f}.menu>div a:last-child{border-bottom:0}
+ @media(max-width:900px){nav{gap:10px}nav>a:not(.btn){display:none}.btn.solo-m{display:inline-flex}.menu.solo-m{display:block}.solo-g{display:none}}
+ @media(min-width:901px) and (max-width:1160px){nav{gap:18px;font-size:15px}}
+}
+
+.osc{
+&{background:radial-gradient(1000px 640px at 76% 380px,#182a74,transparent 74%) no-repeat,#070d28;color:#b6c2e8;font-family:var(--font-geist-sans),Arial,sans-serif;color-scheme:dark;-webkit-font-smoothing:antialiased}
+:is(h1,h2,h3,h4):not(form *){color:#fff;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+:is(h1,h2):not(form *){letter-spacing:-.035em}
+:focus-visible{outline:3px solid #ffc83d;outline-offset:3px;border-radius:4px}
+:is(strong,dt,th):not(form *){color:#fff}
+:is(.text-slate-900,.text-slate-800):not(form *){color:#fff}
+:is(.text-slate-700,.text-slate-600,.text-slate-300):not(form *){color:#b6c2e8}
+:is(.text-slate-500,.text-slate-400):not(form *){color:#9aa7d3}
+:is(.text-sky-700,.text-sky-600,.text-sky-400,.text-brand-navy):not(form *){color:#93a9ff}
+.text-sky-100:not(form *){color:#3d53a8}
+a:is(.text-sky-700,.text-brand-navy,.hover\:text-slate-900,.hover\:text-brand-navy):not(form *):hover{color:#fff}
+
+/* mismo margen izquierdo que la cabecera, con líneas de lectura cortas */
+:is(.max-w-5xl,.max-w-4xl):is(section,section>div,nav,article){max-width:80rem}
+:is(section,article) :is(p,li):not(form *){max-width:46rem}
+section .text-center:not(form *){text-align:left}
+form{max-width:46rem}
+
+/* fondos: las secciones alternan; las tarjetas van un paso más claras */
+section:is(.bg-white,.bg-slate-900):not(form *),section:has(>.bg-white:only-child){background:none}
+section:is(.bg-slate-50,.bg-sky-50,.bg-gradient-to-b):not(form *),section.bg-slate-900:not(:has(h1)){background:#0b1335}
+section:has(h1){background:none!important}
+:is(.bg-white,.bg-slate-50,.bg-sky-50,.bg-slate-800):not(section,form *){background:#101b4a}
+.border:not(form *),.border-t:not(form *),.border-b:not(form *),.border-y:not(form *),.divide-y>*{border-color:#26356f}
+.rounded-2xl:not(form *),.rounded-3xl:not(form *){border-radius:12px}.rounded-xl:not(form *){border-radius:8px}
+.shadow-sm,.shadow-lg,.hover\:shadow-md:hover{box-shadow:none}
+a.border:not(form *):hover{border-color:#93a9ff;color:#fff}
+
+/* botones */
+a:is(.bg-sky-500,.bg-sky-600,.bg-brand-navy){background:#2f55f0}a:is(.bg-sky-500,.bg-sky-600,.bg-brand-navy):hover{background:#4468ff}
+a.border-slate-600{border-color:#4a5da8}a.border-slate-600:hover{background:none;border-color:#fff}
+a:is(.bg-emerald-700,.bg-green-600){background:#0b7a55}a:is(.bg-emerald-700,.bg-green-600):hover{background:#0d8f63}
+
+/* contacto: bloque azul con el formulario en una caja blanca */
+section:is(#contacto,#formulario){background:#1d3fc4;max-width:none}
+section:is(#contacto,#formulario) :is(p,a):not(form *){color:#dfe6ff}
+:has(>form:only-child){padding:0!important;border:0!important;background:none!important}
+form{background:#fff;border-radius:12px;padding:32px;color:#444d70;color-scheme:light}
+form label.text-slate-400{color:#0c1436;font-size:14px}
+form :is(input:not([type=radio],[type=checkbox]),textarea){border-color:#aab6da;border-radius:8px;font-size:16px}
+form button[type=submit]:is(.bg-sky-500,.bg-sky-600){background:#1d3fc4;box-shadow:none;font-size:16px;border-radius:8px}form button[type=submit]:is(.bg-sky-500,.bg-sky-600):hover{background:#152c99}
+form :is(.text-sky-400,.text-sky-600){color:#c4141b}
+span:is(.bg-sky-500,.bg-sky-600){background:#2f55f0}
+@media(max-width:640px){form{padding:24px 20px}}
+}
+
+footer.pie-oscuro{background:#050a20;border-top:1px solid #1b2758;color:#b6c2e8;font-family:var(--font-geist-sans),Arial,sans-serif;
+ h3{color:#fff}a{text-underline-offset:4px}a:hover{color:#fff;text-decoration:underline}
+}

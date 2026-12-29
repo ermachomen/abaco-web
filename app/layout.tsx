@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import WhatsAppWidget from "./components/WhatsAppWidget";
@@ -16,6 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl = "https://www.ingenierial.es";
+
+export const viewport: Viewport = { themeColor: "#070d28" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

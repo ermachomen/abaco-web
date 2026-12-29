@@ -1,7 +1,8 @@
+import Hero3D from "./Hero3D";
 import Link from "next/link";
+import PortadaHeader from "./PortadaHeader";
 import ContactForm from "./ContactForm";
 import SiteFooter from "./SiteFooter";
-import Logo from "./Logo";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { serviciosMunicipio, TRAMITE_POR_NEGOCIO } from "../_data/municipio-servicios";
 import {
@@ -109,7 +110,7 @@ export default function AlmeriaMunicipioLanding({
   const servicios = serviciosMunicipio(m.slug, m.nombre);
 
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }}
@@ -123,18 +124,7 @@ export default function AlmeriaMunicipioLanding({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
       />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" className="flex items-center gap-3">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <nav className="hidden items-center gap-6 md:flex">
-            <Link href="/" className="text-sm font-medium text-slate-600 hover:text-slate-900">Inicio</Link>
-            <Link href="/licencia-de-actividad" className="text-sm font-medium text-slate-600 hover:text-slate-900">Licencias</Link>
-            <a href="#contacto" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">Contactar</a>
-          </nav>
-        </div>
-      </header>
+      <PortadaHeader />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -147,7 +137,7 @@ export default function AlmeriaMunicipioLanding({
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Servicio local · {m.nombre}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Licencia de Apertura y Actividad en {m.nombre}</h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{m.heroSub}</p>
@@ -156,7 +146,7 @@ export default function AlmeriaMunicipioLanding({
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
             <BotonWhatsApp asunto={`Licencia de apertura en ${m.nombre}`} />
           </div>
-        </div>
+        </Hero3D>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">

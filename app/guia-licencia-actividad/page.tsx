@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import SiteHeader from "../components/SiteHeader";
+import PortadaHeader from "../components/PortadaHeader";
 import SiteFooter from "../components/SiteFooter";
 import GuideForm from "../components/GuideForm";
 
@@ -75,13 +75,13 @@ const checklist = [
 
 export default function GuiaLicenciaActividadPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
+      <PortadaHeader contacto="/#contacto" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
       />
 
-      <SiteHeader />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">

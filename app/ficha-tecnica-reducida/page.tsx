@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Hero3D from "../components/Hero3D";
+import PortadaHeader from "../components/PortadaHeader";
 import FichaForm from "../components/FichaForm";
-import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import { TELEFONO_VEHICULOS } from "../_data/telefonos";
 
@@ -145,8 +146,6 @@ const relacionados = [
   ["/pasar-itv-coche-extranjero", "Pasar la ITV con un coche extranjero"],
   ["/homologacion-reforma-vehiculo", "Homologación de reformas de vehículos"],
   ["/homologacion-vehiculo-historico", "Homologación de vehículo histórico"],
-  ["/ficha-tecnica-reducida-almeria", "Ficha técnica reducida en Almería"],
-  ["/ficha-tecnica-reducida-malaga", "Ficha técnica reducida en Málaga"],
 ];
 
 export default function Page() {
@@ -155,8 +154,8 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      <SiteHeader telefono={TELEFONO_VEHICULOS} />
-      <main className="bg-white text-slate-900">
+      <main className="osc">
+        <PortadaHeader telefono={TELEFONO_VEHICULOS} contacto="#formulario" />
         <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 py-4 text-sm text-slate-500 lg:px-8">
           <ol className="flex flex-wrap items-center gap-2">
             <li><Link href="/" className="hover:text-slate-900">Inicio</Link></li>
@@ -168,8 +167,7 @@ export default function Page() {
         </nav>
 
         <section className="bg-slate-900 text-white">
-          <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1.6fr_1fr] lg:items-center lg:px-8 lg:py-20">
-            <div>
+          <Hero3D modelo="coche">
               <h1 className="text-4xl font-bold leading-tight sm:text-5xl">Ficha técnica reducida online</h1>
               <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-300">
                 Para matricular en España un coche importado con homologación europea que no tiene certificado de
@@ -184,8 +182,7 @@ export default function Page() {
                   Rellenar los datos
                 </a>
               </div>
-            </div>
-            <dl className="rounded-2xl border border-slate-700 bg-slate-800 p-6">
+            <dl className="mt-8 grid gap-x-8 gap-y-4 rounded-2xl border border-slate-700 bg-slate-800 p-6">
               <dt className="text-sm text-slate-300">Precio</dt>
               <dd className="text-4xl font-bold">40 € <span className="text-lg font-medium text-slate-300">+ IVA</span></dd>
               <dd className="mt-1 text-sm text-slate-300">48,40 € IVA incluido, coche con homologación europea</dd>
@@ -193,7 +190,7 @@ export default function Page() {
               <dd className="text-2xl font-bold">1 día laborable</dd>
               <dd className="mt-1 text-sm text-slate-300">Desde que tenemos la documentación completa</dd>
             </dl>
-          </div>
+          </Hero3D>
         </section>
 
         <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8">

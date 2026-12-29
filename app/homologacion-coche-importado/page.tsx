@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PortadaHeader from "../components/PortadaHeader";
+import Hero3D from "../components/Hero3D";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
 import { TELEFONO_VEHICULOS } from "../_data/telefonos";
-import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
@@ -106,20 +107,12 @@ const breadcrumbLd = {
 
 export default function HomologacionCocheImportadoPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/"><Logo className="h-11 w-auto" /></Link>
-          <div className="flex items-center gap-4">
-            <a href="tel:+34620070349" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">620 070 349</a>
-            <Link href="#formulario" className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contacto</Link>
-          </div>
-        </div>
-      </header>
+      <PortadaHeader telefono={TELEFONO_VEHICULOS} contacto="#formulario" />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -132,7 +125,7 @@ export default function HomologacionCocheImportadoPage() {
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D modelo="coche">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Vehículos · Toda España</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Homologación de Coche Importado</h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">
@@ -146,7 +139,7 @@ export default function HomologacionCocheImportadoPage() {
             <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
             <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Homologación de Coche Importado" />
           </div>
-        </div>
+        </Hero3D>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8 lg:py-20">

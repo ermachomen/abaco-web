@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PortadaHeader from "../components/PortadaHeader";
+import Hero3D from "../components/Hero3D";
 import FichaForm from "../components/FichaForm";
 import SiteFooter from "../components/SiteFooter";
 import { TELEFONO_VEHICULOS } from "../_data/telefonos";
-import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
 
 const siteUrl = "https://www.ingenierial.es";
@@ -112,24 +113,12 @@ const bloques = [
 
 export default function Page() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" className="flex items-center gap-3">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <nav className="hidden items-center gap-6 md:flex">
-            <Link href="/" className="text-sm font-medium text-slate-600 hover:text-slate-900">Inicio</Link>
-            <Link href="/fichas-tecnicas" className="text-sm font-medium text-slate-600 hover:text-slate-900">Vehículos</Link>
-            <a href="tel:+34620070349" className="text-sm font-medium text-slate-600 hover:text-brand-navy">620 070 349</a>
-            <a href="#contacto" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">Contactar</a>
-          </nav>
-        </div>
-      </header>
+      <PortadaHeader telefono={TELEFONO_VEHICULOS} />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -142,7 +131,7 @@ export default function Page() {
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D modelo="camper">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Málaga · Desplazamiento y online"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Homologar camper en Málaga: legaliza tu furgoneta camperizada"}</h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Vemos tu furgoneta camper en la provincia de Málaga, preparamos el proyecto técnico y los certificados que pide el Manual de Reformas de Vehículos y tramitamos el resto online con firma digital. Estudio previo y presupuesto cerrado."}</p>
@@ -151,7 +140,7 @@ export default function Page() {
             <a href="tel:+34620070349" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 620 070 349</a>
             <BotonWhatsApp telefono={TELEFONO_VEHICULOS} asunto="Homologar camper en Málaga" />
           </div>
-        </div>
+        </Hero3D>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">

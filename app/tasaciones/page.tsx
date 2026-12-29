@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PortadaHeader from "../components/PortadaHeader";
+import Hero3D from "../components/Hero3D";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
-import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
-import { CITIES } from "../_data/cities";
 
 const siteUrl = "https://www.ingenierial.es";
 
@@ -60,18 +60,6 @@ const serviceLd = {
   url: `${siteUrl}/tasaciones`,
   description:
     "Tasaciones técnicas firmadas por ingeniero técnico colegiado para herencias, divorcios, Hacienda (ITP, ISD) y procedimientos judiciales. Ámbito nacional.",
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Tasaciones por ciudad",
-    itemListElement: CITIES.map((c) => ({
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: `Tasaciones en ${c.nombre}`,
-        url: `${siteUrl}/tasaciones-${c.slug}`,
-      },
-    })),
-  },
 };
 
 const faqs = [
@@ -126,22 +114,12 @@ const breadcrumbLd = {
 
 export default function TasacionesPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" aria-label="Abaco Ingeniería - inicio">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <div className="flex items-center gap-4">
-            <a href="tel:+34670607830" className="hidden text-sm font-medium text-slate-600 hover:text-brand-navy md:inline">670 607 830</a>
-            <Link href="/#contacto" className="rounded-xl bg-brand-navy px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-navy-dark">Contacto</Link>
-          </div>
-        </div>
-      </header>
+      <PortadaHeader />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -152,7 +130,7 @@ export default function TasacionesPage() {
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D modelo="casa">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Servicio nacional</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Tasaciones Técnicas y Valoraciones
@@ -168,34 +146,7 @@ export default function TasacionesPage() {
             <BotonWhatsApp asunto="Tasaciones Técnicas y Valoraciones" />
           </div>
           <p className="mt-6 text-sm text-slate-400">Desde 250 € · Entrega habitual en 7-15 días · Presupuesto cerrado sin compromiso</p>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-20">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-navy">Tasaciones por ciudad</p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">¿En qué ciudad necesitas la tasación?</h2>
-            <p className="mt-3 text-slate-600">
-              Tenemos páginas dedicadas para las principales capitales. Si tu
-              caso es de otra provincia, igualmente trabajamos contigo.
-            </p>
-          </div>
-
-          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {CITIES.map((c) => (
-              <Link
-                key={c.slug}
-                href={`/tasaciones-${c.slug}`}
-                className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-brand-navy hover:shadow-md"
-              >
-                <h3 className="text-lg font-semibold text-slate-900">Tasaciones en {c.nombre}</h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600">{c.comunidad}</p>
-                <span className="mt-4 inline-block text-sm font-semibold text-brand-navy group-hover:underline">Ver detalles →</span>
-              </Link>
-            ))}
-          </div>
-        </div>
+        </Hero3D>
       </section>
 
       <section className="bg-slate-50">
@@ -235,34 +186,6 @@ export default function TasacionesPage() {
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Expedientes administrativos:</strong> expropiaciones, ayudas, subvenciones.</li>
             <li className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3"><strong>Compraventas:</strong> referencia de precio entre particulares o con empresas.</li>
           </ul>
-        </div>
-      </section>
-
-      <section className="bg-slate-50">
-        <div className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Tasaciones especializadas en Almería</h2>
-          <p className="mt-4 max-w-3xl text-slate-700">Páginas dedicadas por tipo de bien y finalidad, con el detalle de cada caso:</p>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              ["/tasacion-herencia-divorcio-almeria", "Herencia, divorcio y extinción de condominio"],
-              ["/tasacion-pericial-contradictoria-almeria", "Pericial contradictoria (Hacienda)"],
-              ["/tasacion-nave-industrial-almeria", "Nave industrial, local y terreno"],
-              ["/tasacion-agricola-almeria", "Invernaderos, fincas rústicas y maquinaria agrícola"],
-              ["/tasaciones-el-ejido", "Tasaciones en El Ejido"],
-              ["/tasaciones-nijar", "Tasaciones en Níjar"],
-              ["/tasacion-maquinaria-industrial-almeria", "Maquinaria industrial y agrícola"],
-              ["/tasacion-vehiculos-almeria", "Vehículos, flotas y clásicos"],
-              ["/precio-tasacion-almeria", "Precio de una tasación"],
-            ].map(([href, label]) => (
-              <Link
-                key={href}
-                href={href}
-                className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-navy hover:text-brand-navy"
-              >
-                {label} →
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 

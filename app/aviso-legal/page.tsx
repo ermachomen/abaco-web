@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import SiteHeader from "../components/SiteHeader";
+import PortadaHeader from "../components/PortadaHeader";
 import SiteFooter from "../components/SiteFooter";
 
 const siteUrl = "https://www.ingenierial.es";
@@ -24,8 +24,8 @@ const lastUpdate = "20 de abril de 2026";
 
 export default function AvisoLegalPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
-      <SiteHeader />
+    <main className="osc">
+      <PortadaHeader contacto="/#contacto" />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-4xl px-6 pt-6 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">

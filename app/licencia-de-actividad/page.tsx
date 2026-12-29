@@ -1,14 +1,10 @@
 import type { Metadata } from "next";
+import Hero3D from "../components/Hero3D";
 import Link from "next/link";
+import PortadaHeader from "../components/PortadaHeader";
 import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
-import Logo from "../components/Logo";
 import BotonWhatsApp from "../components/BotonWhatsApp";
-import { CITIES } from "../_data/cities";
-import { MUNICIPIOS_ALMERIA } from "../_data/almeria-municipios";
-
-// Municipios de Almería con página propia
-const MUNICIPIOS_LICENCIA = MUNICIPIOS_ALMERIA.map((m) => ({ slug: m.slug, nombre: m.nombre })).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
 
 const siteUrl = "https://www.ingenierial.es";
 
@@ -161,7 +157,7 @@ const breadcrumbLd = {
 
 export default function LicenciaActividadPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-900">
+    <main className="osc">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }}
@@ -175,18 +171,7 @@ export default function LicenciaActividadPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
       />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" className="flex items-center gap-3">
-            <Logo className="h-11 w-auto" />
-          </Link>
-          <nav className="hidden items-center gap-6 md:flex">
-            <Link href="/" className="text-sm font-medium text-slate-600 hover:text-slate-900">Inicio</Link>
-            <Link href="/peritaciones-judiciales" className="text-sm font-medium text-slate-600 hover:text-slate-900">Peritaciones</Link>
-            <a href="#contacto" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">Contactar</a>
-          </nav>
-        </div>
-      </header>
+      <PortadaHeader />
 
       <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
         <ol className="flex flex-wrap items-center gap-2">
@@ -197,7 +182,7 @@ export default function LicenciaActividadPage() {
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+        <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Servicio nacional · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Licencias de Actividad y Apertura en toda España
@@ -214,7 +199,7 @@ export default function LicenciaActividadPage() {
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
             <BotonWhatsApp asunto="Licencias de Actividad y Apertura en toda España" />
           </div>
-        </div>
+        </Hero3D>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 pt-20 lg:px-8">
@@ -294,63 +279,11 @@ export default function LicenciaActividadPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Licencias por capital de provincia</h2>
-        <p className="mt-4 max-w-3xl text-slate-700 leading-relaxed">
-          Tramitamos licencias de actividad en toda España. Tenemos páginas
-          dedicadas para las principales capitales con información sobre el
-          ayuntamiento, particularidades del PGOU y normativa autonómica
-          aplicable.
-        </p>
-        <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {CITIES.map((c) => (
-            <Link
-              key={c.slug}
-              href={`/licencia-actividad-${c.slug}`}
-              className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-navy hover:text-brand-navy"
-            >
-              Licencia en {c.nombre} →
-            </Link>
-          ))}
-        </div>
-        <h3 className="mt-14 text-2xl font-bold tracking-tight">Licencias por municipio de Almería</h3>
-        <p className="mt-4 max-w-3xl text-slate-700 leading-relaxed">
-          Nos desplazamos a
-          cualquier municipio de la provincia y conocemos las particularidades
-          de cada ayuntamiento, desde los almacenes hortofrutícolas del Poniente
-          hasta las naves de mármol del Almanzora o la hostelería del Levante.
-        </p>
-        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {MUNICIPIOS_LICENCIA.map((mun) => (
-            <Link
-              key={mun.slug}
-              href={`/licencia-actividad-${mun.slug}`}
-              className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-navy hover:text-brand-navy"
-            >
-              Licencia en {mun.nombre} →
-            </Link>
-          ))}
-        </div>
-
-        <h3 className="mt-12 text-xl font-semibold">Guías y servicios relacionados</h3>
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Guías y servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          <li>· <Link href="/proyecto-de-actividad-almeria" className="text-brand-navy underline hover:no-underline">Proyecto de actividad en Almería</Link></li>
-          <li>· <Link href="/declaracion-responsable-actividad-almeria" className="text-brand-navy underline hover:no-underline">Declaración responsable de actividad</Link></li>
-          <li>· <Link href="/cambio-titularidad-licencia-actividad-almeria" className="text-brand-navy underline hover:no-underline">Cambio de titularidad de licencia</Link></li>
-          <li>· <Link href="/licencia-bar-restaurante-almeria" className="text-brand-navy underline hover:no-underline">Licencia de bar y restaurante en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-negocios-almeria" className="text-brand-navy underline hover:no-underline">Licencia de apertura según tu negocio en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-clinica-almeria" className="text-brand-navy underline hover:no-underline">Licencia de clínica o consulta en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-taller-almeria" className="text-brand-navy underline hover:no-underline">Licencia de taller mecánico en Almería</Link></li>
-          <li>· <Link href="/licencia-discoteca-pub-almeria" className="text-brand-navy underline hover:no-underline">Licencia de discoteca, pub y ocio nocturno</Link></li>
-          <li>· <Link href="/licencia-apertura-local-comercial-almeria" className="text-brand-navy underline hover:no-underline">Licencia de apertura de local comercial en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-gimnasio-almeria" className="text-brand-navy underline hover:no-underline">Licencia de apertura de gimnasio en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-peluqueria-almeria" className="text-brand-navy underline hover:no-underline">Licencia de apertura de peluquería en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-academia-almeria" className="text-brand-navy underline hover:no-underline">Licencia de apertura de academia en Almería</Link></li>
-          <li>· <Link href="/licencia-apertura-oficina-almeria" className="text-brand-navy underline hover:no-underline">Licencia de apertura de oficina en Almería</Link></li>
-          <li>· <Link href="/calificacion-ambiental-almeria" className="text-brand-navy underline hover:no-underline">Calificación ambiental en Almería</Link></li>
-          <li>· <Link href="/precio-licencia-actividad-almeria" className="text-brand-navy underline hover:no-underline">Cuánto cuesta una licencia de actividad</Link></li>
-          <li>· <Link href="/licencia-actividad-roquetas-de-mar" className="text-brand-navy underline hover:no-underline">Licencia en Roquetas de Mar</Link></li>
-          <li>· <Link href="/licencia-actividad-el-ejido" className="text-brand-navy underline hover:no-underline">Licencia en El Ejido</Link></li>
-          <li>· <Link href="/licencia-actividad-vicar" className="text-brand-navy underline hover:no-underline">Licencia en Vícar</Link></li>
+          <li>· <Link href="/proyecto-de-actividad" className="text-brand-navy underline hover:no-underline">Proyecto técnico para la licencia de apertura</Link></li>
+          <li>· <Link href="/guia-licencia-actividad" className="text-brand-navy underline hover:no-underline">Guía de la licencia de actividad</Link></li>
+          <li>· <Link href="/proyecto-nave-industrial" className="text-brand-navy underline hover:no-underline">Proyecto de nave industrial</Link></li>
           <li>· <Link href="/peritaciones-judiciales" className="text-brand-navy underline hover:no-underline">Peritaciones judiciales</Link></li>
           <li>· <Link href="/tasaciones" className="text-brand-navy underline hover:no-underline">Tasaciones técnicas</Link></li>
           <li>· <Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Homologación de vehículos</Link></li>
