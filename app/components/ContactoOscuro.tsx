@@ -4,7 +4,7 @@ import { TELEFONO, TELEFONO_PERITACIONES, TELEFONO_VEHICULOS } from "../_data/te
 const LINEAS = [
   ["Licencias, naves y tasaciones", TELEFONO],
   ["Peritaciones", TELEFONO_PERITACIONES],
-  ["Vehículos", TELEFONO_VEHICULOS],
+  ["Vehículos y certificados", TELEFONO_VEHICULOS],
 ] as const;
 
 export default function ContactoOscuro({ titulo = "Llama a quien lleva tu asunto", texto }: { titulo?: string; texto?: string }) {

@@ -34,7 +34,7 @@ export default function SiteFooter({ telefono = TELEFONO, nacional = false }: { 
               {telefono === TELEFONO && (
                 <>
                   <li><a href={`tel:${TELEFONO_PERITACIONES.tel}`}>Peritaciones: {TELEFONO_PERITACIONES.texto}</a></li>
-                  <li><a href={`tel:${TELEFONO_VEHICULOS.tel}`}>Vehículos: {TELEFONO_VEHICULOS.texto}</a></li>
+                  <li><a href={`tel:${TELEFONO_VEHICULOS.tel}`}>Vehículos y certificados: {TELEFONO_VEHICULOS.texto}</a></li>
                 </>
               )}
               {telefono !== TELEFONO_VEHICULOS && (

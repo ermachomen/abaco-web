@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { TELEFONO, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
+import { TELEFONO, TELEFONO_CERTIFICADOS, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, telefonoDeRuta, type Telefono } from "../_data/telefonos";
 
 const DEFAULT_MSG =
   "Hola, me gustaría información sobre sus servicios de ingeniería.";
@@ -10,6 +10,8 @@ const DEFAULT_MSG =
 const MSG_PERITACION = "Hola, necesito un perito para un informe pericial.";
 
 const MSG_VEHICULO = "Hola, os escribo por un trámite de mi vehículo.";
+
+const MSG_CERTIFICADO = "Hola, necesito un certificado de eficiencia energética.";
 
 const TOPICS: { label: string; msg: string; telefono?: Telefono }[] = [
   {
@@ -24,6 +26,11 @@ const TOPICS: { label: string; msg: string; telefono?: Telefono }[] = [
   {
     label: "Tasación",
     msg: "Hola, quería información sobre una tasación.",
+  },
+  {
+    label: "Certificado energético",
+    msg: MSG_CERTIFICADO,
+    telefono: TELEFONO_CERTIFICADOS,
   },
   {
     label: "Homologar vehículo",
@@ -60,6 +67,7 @@ export default function WhatsAppWidget() {
   const telefono = telefonoTema ?? telefonoRuta;
   const porDefecto =
     telefonoRuta === TELEFONO_PERITACIONES ? MSG_PERITACION
+    : telefonoRuta === TELEFONO_CERTIFICADOS ? MSG_CERTIFICADO
     : telefonoRuta === TELEFONO_VEHICULOS ? MSG_VEHICULO
     : DEFAULT_MSG;
   const msg = borrador ?? porDefecto;
@@ -163,7 +171,7 @@ export default function WhatsAppWidget() {
                   type="button"
                   onClick={() => {
                     setMsg(t.msg);
-                    setTelefonoTema(t.telefono ?? (telefonoRuta === TELEFONO_VEHICULOS ? TELEFONO : telefonoRuta));
+                    setTelefonoTema(t.telefono ?? (telefonoRuta === TELEFONO_PERITACIONES ? telefonoRuta : TELEFONO));
                     textareaRef.current?.focus();
                   }}
                   className="rounded-full border border-slate-300 px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-brand-navy hover:text-brand-navy"
