@@ -1,9 +1,9 @@
-import CertificadoEnergetico, { metadatosCertificado, type PaginaCertificado } from "../components/CertificadoEnergetico";
+import CertificadoEnergetico, { PRECIO, metadatosCertificado, type PaginaCertificado } from "../components/CertificadoEnergetico";
 
 const p: PaginaCertificado = {
   path: "/certificado-eficiencia-energetica",
-  titulo: "Certificado Energético para Vender o Alquilar Vivienda",
-  descripcion: "Certificado energético para vender o alquilar vivienda, local u oficina: visita, cálculo, registro y etiqueta. Precio cerrado antes de empezar.",
+  titulo: "Certificado Energético desde 50 € + IVA · Vender o Alquilar",
+  descripcion: "Certificado energético para vender o alquilar vivienda, local u oficina: visita, cálculo, registro y etiqueta. Desde 50 € + IVA, con precio cerrado.",
   h1: "Certificado de eficiencia energética",
   entrada: "Para vender, alquilar o reformar un inmueble. Lo visitamos, calculamos su letra, registramos el certificado y te entregamos la etiqueta.",
   intro: [
@@ -19,7 +19,7 @@ const p: PaginaCertificado = {
     ["Inspección técnica del edificio", "Los edificios obligados a pasar la inspección técnica, o una equivalente, también necesitan el certificado."],
   ],
   faqs: [
-    ["¿Cuánto cuesta un certificado energético?", "Depende de los metros, del uso y del tipo de inmueble. Con la dirección y la superficie te damos un precio cerrado antes de la visita."],
+    ["¿Cuánto cuesta un certificado energético?", `El precio es ${PRECIO}. Depende de los metros, del uso y del tipo de inmueble. Con la dirección y la superficie te damos un precio cerrado antes de la visita.`],
     ["¿Cuánto tiempo vale?", "Diez años como máximo, o cinco si la calificación es G. Puedes actualizarlo antes si haces mejoras que cambien la letra."],
     ["¿Hay que visitar el inmueble?", "Sí. La norma exige al menos una visita del técnico, hecha como mucho tres meses antes de emitir el certificado."],
     ["¿Puedo publicar el anuncio sin el certificado?", "La calificación energética debe aparecer en toda la publicidad de venta o alquiler, así que conviene encargarlo antes de anunciar."],
@@ -40,7 +40,7 @@ const p: PaginaCertificado = {
       "Si vas a hacer la reforma, conviene certificar antes y después: así queda documentada la mejora.",
     ]],
     ["De qué depende el precio", [
-      "De los metros, del uso y de la complejidad del inmueble: no cuesta lo mismo un piso que un hotel o un edificio completo. El precio se cierra antes de la visita e incluye el desplazamiento, el cálculo, el certificado y la etiqueta.",
+      `Los certificados cuestan ${PRECIO}. A partir de ahí cuentan los metros, el uso y la complejidad del inmueble: no cuesta lo mismo un piso que un hotel o un edificio completo. El precio se cierra antes de la visita e incluye el desplazamiento, el cálculo, el certificado y la etiqueta.`,
     ]],
   ],
   relacionados: [

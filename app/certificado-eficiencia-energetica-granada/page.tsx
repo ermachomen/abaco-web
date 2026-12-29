@@ -1,9 +1,9 @@
-import CertificadoEnergetico, { metadatosCertificado, type PaginaCertificado } from "../components/CertificadoEnergetico";
+import CertificadoEnergetico, { PRECIO, metadatosCertificado, type PaginaCertificado } from "../components/CertificadoEnergetico";
 
 const p: PaginaCertificado = {
   path: "/certificado-eficiencia-energetica-granada",
-  titulo: "Certificado Energético en Granada · Vivienda y Local",
-  descripcion: "Certificado energético en Granada y provincia para vender o alquilar piso, casa o local: visita, cálculo y registro en la Junta de Andalucía. Precio cerrado.",
+  titulo: "Certificado Energético en Granada desde 50 € + IVA",
+  descripcion: "Certificado energético en Granada y provincia para vender o alquilar piso, casa o local: visita, cálculo y registro en la Junta de Andalucía. Desde 50 € + IVA.",
   h1: "Certificado energético en Granada",
   entrada: "Certificados de eficiencia energética para pisos, casas, locales y edificios de Granada y su provincia, con la visita y el registro incluidos en un precio cerrado.",
   intro: [
@@ -23,7 +23,7 @@ const p: PaginaCertificado = {
     ["Casas cueva y viviendas singulares", ["Una casa cueva mantiene una temperatura muy estable y no se puede calcular como un piso entre medianeras. Tomamos datos del terreno, la fachada y la ventilación para que el certificado refleje cómo es de verdad."]],
   ],
   faqs: [
-    ["¿Cuánto cuesta un certificado energético en Granada?", "Depende de los metros, del tipo de inmueble y de dónde esté. Mándanos la dirección y la superficie por WhatsApp y te damos un precio cerrado."],
+    ["¿Cuánto cuesta un certificado energético en Granada?", `El precio es ${PRECIO}. Depende de los metros, del tipo de inmueble y de dónde esté. Mándanos la dirección y la superficie por WhatsApp y te damos un precio cerrado.`],
     ["¿Vais a toda la provincia?", "Sí, a la capital, el área metropolitana, la costa, la Alpujarra y el norte de la provincia. La visita al inmueble es obligatoria y va incluida en el precio."],
     ["¿Dónde se registra?", "En el registro de certificados de la Junta de Andalucía. Con tu autorización lo presentamos nosotros y te entregamos la etiqueta registrada."],
     ["¿Tengo que hacer uno cada curso?", "No. El certificado dura hasta diez años, o cinco si la calificación es G, y sirve para los inquilinos que entren mientras esté en vigor."],

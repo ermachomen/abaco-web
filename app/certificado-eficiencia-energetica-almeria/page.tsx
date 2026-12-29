@@ -1,9 +1,9 @@
-import CertificadoEnergetico, { metadatosCertificado, type PaginaCertificado } from "../components/CertificadoEnergetico";
+import CertificadoEnergetico, { PRECIO, metadatosCertificado, type PaginaCertificado } from "../components/CertificadoEnergetico";
 
 const p: PaginaCertificado = {
   path: "/certificado-eficiencia-energetica-almeria",
-  titulo: "Certificado Energético en Almería · Vivienda y Local",
-  descripcion: "Certificado energético en Almería y provincia para vender o alquilar piso, casa o local: visita, cálculo y registro en la Junta de Andalucía. Precio cerrado.",
+  titulo: "Certificado Energético en Almería desde 50 € + IVA",
+  descripcion: "Certificado energético en Almería y provincia para vender o alquilar piso, casa o local: visita, cálculo y registro en la Junta de Andalucía. Desde 50 € + IVA.",
   h1: "Certificado energético en Almería",
   entrada: "Certificados de eficiencia energética para viviendas, locales y edificios de Almería y su provincia, con la visita y el registro incluidos en un precio cerrado.",
   intro: [
@@ -19,7 +19,7 @@ const p: PaginaCertificado = {
     ["Reformas y comunidades", "Reformas de más del 25 % de la envolvente y edificios que pasan la inspección técnica."],
   ],
   faqs: [
-    ["¿Cuánto cuesta un certificado energético en Almería?", "Depende de los metros, del tipo de inmueble y del municipio. Mándanos la dirección y la superficie por WhatsApp y te damos un precio cerrado."],
+    ["¿Cuánto cuesta un certificado energético en Almería?", `El precio es ${PRECIO}. Depende de los metros, del tipo de inmueble y del municipio. Mándanos la dirección y la superficie por WhatsApp y te damos un precio cerrado.`],
     ["¿Os desplazáis a los pueblos de la provincia?", "Sí: Almería, Roquetas de Mar, El Ejido, Níjar, Vícar, Adra, Huércal-Overa, Vera, Mojácar y el resto de la provincia. La visita al inmueble es obligatoria y va incluida en el precio."],
     ["¿Dónde se registra en Andalucía?", "En el registro de certificados de la Junta de Andalucía. Con tu autorización lo presentamos nosotros y te entregamos la etiqueta registrada."],
     ["¿Cuánto dura el certificado?", "Hasta diez años. Si la calificación es G, hasta cinco."],

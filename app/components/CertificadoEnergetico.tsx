@@ -7,6 +7,9 @@ import SiteFooter from "./SiteFooter";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { TELEFONO_CERTIFICADOS } from "../_data/telefonos";
 
+/** Precio de partida, sin IVA y con IVA (21 %). */
+export const PRECIO = "desde 50 € + IVA (60,50 € con IVA)";
+
 const siteUrl = "https://www.ingenierial.es";
 
 export type PaginaCertificado = {
@@ -44,7 +47,7 @@ export function metadatosCertificado(p: PaginaCertificado): Metadata {
 }
 
 const PASOS = [
-  ["Nos das los datos", "Dirección o referencia catastral, metros y uso del inmueble. Con eso te damos un precio cerrado."],
+  ["Nos das los datos", "Dirección o referencia catastral, metros y uso del inmueble. Con eso te damos un precio cerrado, desde 50 € + IVA."],
   ["Visita", "Medimos y tomamos datos de fachadas, cubierta, ventanas, climatización, agua caliente y, si procede, iluminación."],
   ["Cálculo y certificado", "Obtenemos la letra con un programa reconocido y añadimos las mejoras que más convienen a tu inmueble."],
   ["Registro y etiqueta", "Presentamos el certificado en la comunidad autónoma y te entregamos la etiqueta para el anuncio, la notaría o el contrato."],
@@ -61,6 +64,11 @@ export default function CertificadoEnergetico({ p }: { p: PaginaCertificado }) {
         serviceType: "Certificado de eficiencia energética de edificios",
         provider: { "@id": `${siteUrl}/#organization` },
         areaServed: p.zona,
+        offers: {
+          "@type": "Offer",
+          url,
+          priceSpecification: { "@type": "UnitPriceSpecification", minPrice: 50, priceCurrency: "EUR", valueAddedTaxIncluded: false },
+        },
         url,
         description: p.descripcion,
       },
@@ -95,6 +103,7 @@ export default function CertificadoEnergetico({ p }: { p: PaginaCertificado }) {
         <Hero3D modelo="certificado">
           <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{p.h1}</h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{p.entrada}</p>
+          <p className="mt-6 text-2xl font-semibold text-white">Desde 50 € + IVA <span className="text-base font-normal text-slate-300">(60,50 € con IVA)</span></p>
           <div className="mt-8 flex flex-wrap gap-4">
             <BotonWhatsApp asunto={p.h1} telefono={TELEFONO_CERTIFICADOS} />
             <a href={`tel:${TELEFONO_CERTIFICADOS.tel}`} className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">
