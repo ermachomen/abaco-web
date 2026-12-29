@@ -37,3 +37,6 @@ export const sin3d = () => document.querySelector(".portada")?.classList.add("si
 
 /** Si el sistema retira la tarjeta gráfica a la página, se queda la versión sin 3D. */
 export const vigila = (cv) => cv.addEventListener("webglcontextlost", () => { if (cv.isConnected) sin3d(); });
+
+/** Cámara de la ciudad al cruzar la fachada, en medidas del interior: el recorrido sigue desde ahí. */
+export const paso = { p: null, y: 0, e: 0 };

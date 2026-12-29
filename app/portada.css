@@ -117,7 +117,7 @@ h1 .pila{color:var(--azul)}h1 .pila span{max-width:9.2em;text-wrap:balance}
 .ini .acc{display:flex;gap:12px;padding-bottom:10px}
 @media(min-width:901px){#botser{min-width:178px}}.zn{position:absolute;left:0;top:0;z-index:2;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent;user-select:none}.zn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:900px){.hero{padding-top:44px}.hero .esc{min-height:0}.ini .pie{padding-bottom:26px}.ini .pie .w{grid-template-columns:1fr}.ini .acc .btn{flex:1;padding:0 12px}.ini h1{font-size:clamp(2.9rem,14.2vw,5rem);white-space:normal}}
-.rec{position:relative;height:calc(max(100svh,600px) + 440svh);scroll-margin-top:-80px}.rec .fin{position:absolute;bottom:0;left:0;width:1px;height:1px;outline:0}
+.rec{position:relative;height:calc(max(100svh,600px) + 220svh + var(--previo,0px));scroll-margin-top:-80px}.rec .fin{position:absolute;bottom:0;left:0;width:1px;height:1px;outline:0}
 @media(scripting:none){.rec{height:auto}}
 .nv{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(75% 60% at 55% 38%,#182a74,transparent 76%),linear-gradient(#0a1235,#070d28 65%)}
 .nv canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}.nv canvas:active{cursor:grabbing}
@@ -125,14 +125,14 @@ h1 .pila{color:var(--azul)}h1 .pila span{max-width:9.2em;text-wrap:balance}
 .nv .pie{position:absolute;inset:auto 0 0;z-index:2;width:min(1280px,100% - 40px);margin-inline:auto;padding-bottom:30px}
 .nv .tx{min-height:128px;display:flex;flex-direction:column;justify-content:flex-end;max-width:43rem;transition:opacity .3s,translate .45s cubic-bezier(.2,.8,.2,1)}.nv .tx.sal{opacity:0;translate:0 10px}
 .nv h2{font-size:clamp(2.1rem,4.4vw,3.9rem);line-height:1.04;font-weight:600;letter-spacing:-.035em;color:#fff;text-wrap:balance}.nv .tx p{margin-top:12px;font-size:18px;line-height:1.5;max-width:36rem}
-.nv .bar{display:flex;gap:14px;align-items:flex-start;margin-top:28px}.nv ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(8,1fr);gap:10px;flex:1}
+.nv .bar{display:flex;gap:14px;align-items:flex-start;margin-top:28px}.nv ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;flex:1}
 .nv ol button{display:block;width:100%;min-height:44px;padding:12px 0 0;border:0;background:none;color:#a3b0de;font:500 14.5px var(--font-geist-sans),Arial,sans-serif;text-align:left;cursor:pointer;position:relative;transition:color .2s}
 .nv ol button::before,.nv ol i{content:"";position:absolute;left:0;top:0;height:3px;width:100%;border-radius:2px;background:#2c3d80}.nv ol i{background:var(--c);transform-origin:0 0;scale:0 1}
 .nv ol button:hover,.nv ol button[aria-current=step]{color:#fff}
 .nv .salta{flex:none;display:inline-flex;align-items:center;min-height:44px;margin-top:-6px;padding:0 16px;border-radius:8px;border:1px solid #4a5da8;background:rgb(12 22 66/.8);color:#fff;font-size:15px;font-weight:500;text-decoration:none;white-space:pre}.nv .salta:hover{border-color:#fff}
 @media(max-width:900px){.nv .pie{padding-bottom:20px}.nv .tx p{font-size:16.5px}.nv ol{gap:5px}.nv ol button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.nv .bar{margin-top:20px}.nv .salta span{display:none}.nv .tx{min-height:150px}}
 
-.iw{--al:max(100svh,600px);height:calc(var(--al) + 80svh);margin-top:-72px;position:relative;z-index:1;pointer-events:none}.ini{pointer-events:auto}.nv{min-height:600px}.iw+.rec{margin-top:calc(-1*max(100svh,600px))}.ini{position:sticky;top:0;margin-top:0}.ini .pie{will-change:opacity}
+.iw{--al:max(100svh,600px);height:calc(var(--al) + 80svh);margin-top:-72px;position:relative;z-index:1;pointer-events:none}.ini{pointer-events:auto}.nv{min-height:600px}.iw+.rec{--previo:20svh;margin-top:calc(-1*(max(100svh,600px) + var(--previo)));scroll-margin-top:calc(-80px - var(--previo) - 5svh)}.ini{position:sticky;top:0;margin-top:0}.ini .pie{will-change:opacity}
 .nv{background:radial-gradient(75% 60% at 55% 42%,#182a74,transparent 76%),#070d28}.nv .cab2{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}.nv .cab2 .acc{display:flex;gap:12px;flex:none}
 @media(max-width:900px){.nv .cab2{display:block}.nv .cab2 .acc{margin-top:16px}.nv .cab2 .acc .btn{flex:1;padding:0 12px}.nv .tx{min-height:140px}}
 /* teléfono en la cabecera, enlaces de texto y versión sin 3D */

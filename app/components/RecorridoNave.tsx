@@ -1,12 +1,8 @@
 const PARADAS = [
-  ["Vista general", "#93a9ff"],
   ["Estructura", "#93a9ff"],
-  ["Climatización", "#33d9eb"],
   ["Maquinaria", "#ffc83d"],
-  ["Electricidad", "#ffc83d"],
-  ["Aire comprimido", "#b88cff"],
-  ["Contra incendios", "#ff5b61"],
-  ["Evacuación", "#4deb8c"],
+  ["Instalaciones", "#33d9eb"],
+  ["Seguridad", "#ff5b61"],
 ];
 
 /** Recorrido 3D por una nave: queda fijo en pantalla y el deslizamiento lleva la cámara de parada en parada. Lo dibuja app/_3d/interior.js, que arranca <Escena3D />. */
@@ -19,7 +15,7 @@ export default function RecorridoNave({ children }: { children: React.ReactNode 
           <div className="cab2">
             <div className="tx" id="txn">
               <h2>Una nave industrial, por dentro</h2>
-              <p>Todo lo que lleva una nave antes de empezar a trabajar: estructura, instalaciones, maquinaria y seguridad.</p>
+              <p>Estructura, maquinaria, instalaciones y seguridad: todo lo que lleva una nave antes de empezar a trabajar.</p>
             </div>
             <div className="acc">{children}</div>
           </div>
