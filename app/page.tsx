@@ -130,6 +130,18 @@ const ZONAS: [string, [string, string][]][] = [
   ],
 ];
 
+const CIFRAS = [
+  ["+40", "años de experiencia"],
+  ["+1.000", "proyectos tramitados"],
+  ["+200", "licencias de hostelería"],
+];
+
+const TESTIMONIOS = [
+  ["Legalizaron la nave y las instalaciones eléctricas en nuestra ampliación. Trato cercano y todo dentro del plazo acordado.", "María S.", "Industria, Málaga"],
+  ["Resolvieron la licencia de mi restaurante en tiempo récord. Explicaciones claras desde el primer día y presupuesto cerrado sin sorpresas.", "Laura G.", "Hostelería, Almería"],
+  ["Informe pericial impecable y defensa técnica en sala. Profesionalidad absoluta y rigor en cada detalle del análisis.", "Javier M.", "Abogado, Murcia"],
+];
+
 const on = (i: number) => (i ? undefined : "on");
 
 export default function Home() {
@@ -249,6 +261,28 @@ export default function Home() {
                 y administraciones en toda España, con firma digital.
               </p>
               <p className="n">Manuel Marín Vicente<span>Ingeniero Técnico Industrial, colegiado desde 1983</span></p>
+            </div>
+          </div>
+        </section>
+
+        <section className="opin" aria-label="Clientes">
+          <div className="w">
+            <dl>
+              {CIFRAS.map(([cifra, texto]) => (
+                <div key={texto}>
+                  <dt>{texto}</dt>
+                  <dd>{cifra}</dd>
+                </div>
+              ))}
+            </dl>
+            <h2>Lo que dicen de nuestro trabajo</h2>
+            <div className="citas">
+              {TESTIMONIOS.map(([cita, autor, sector]) => (
+                <figure key={autor}>
+                  <blockquote>«{cita}»</blockquote>
+                  <figcaption>{autor}<span>{sector}</span></figcaption>
+                </figure>
+              ))}
             </div>
           </div>
         </section>

@@ -148,6 +148,13 @@ header .tel-c{white-space:nowrap}.solo-m{display:none}
 &.sin3d .iw{height:auto}&.sin3d .iw .ini{position:relative}&.sin3d .iw+.nv{margin-top:0}
 &.sin3d .nv{height:auto;min-height:0}&.sin3d .nv::after,&.sin3d .nv .bar,&.sin3d canvas{display:none}&.sin3d .nv .pie{position:relative;padding:64px 0}&.sin3d .hero canvas{display:block}
 @media(max-width:900px){header .solo-m{display:inline-flex}header .solo-g{display:none}}
+/* cifras y testimonios */
+.opin{padding:0 0 110px}.opin h2{font-size:clamp(1.6rem,2.6vw,2.2rem)}
+.opin dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-bottom:88px}.opin dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.opin dd{color:var(--tinta);font-size:clamp(2.6rem,5vw,4.4rem);font-weight:600;line-height:1.05;letter-spacing:-.04em}.opin dt{margin-top:6px}
+.citas{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:36px}.citas figure{margin:0;display:flex;flex-direction:column;border-top:1px solid var(--linea);padding-top:24px}
+.citas blockquote{margin:0 0 20px;color:var(--tinta);font-size:18px;line-height:1.55}.citas figcaption{margin-top:auto;color:var(--tinta);font-weight:600}.citas figcaption span{display:block;font-weight:400;color:var(--texto)}
+@media(max-width:900px){.opin{padding-bottom:76px}.opin dl{grid-template-columns:1fr;margin-bottom:64px}.citas{grid-template-columns:1fr;gap:32px}}
 /* página de naves */
 .cab{padding:72px 0 64px;background:radial-gradient(70% 90% at 80% 10%,#15235f,transparent 72%)}
 .cab h1{font-size:clamp(2.6rem,6vw,5rem);max-width:12ch}.cab p{margin-top:22px;max-width:38rem;font-size:19px}.cab .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
