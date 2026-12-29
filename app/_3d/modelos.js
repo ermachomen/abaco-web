@@ -97,4 +97,4 @@ function invernadero(){const o=[],n=3,an=.52,l=1.3,h=.42;
  for(const s of [-.78,.78])lin(o,[-l,s,0],[l,s,0],0,1.4,4);for(const x of [-l,l])lin(o,[x,-.78,0],[x,.78,0],0,1.3,2);poli(o,[[l,-.14,0],[l,-.14,.36],[l,.14,.36],[l,.14,0]],0,1.6,false);
  const P=[[-1.78,-1.02],[1.6,-1.06],[1.66,1.04],[-1.72,1.1]];for(let i=0;i<4;i++){const p=P[i],q=P[(i+1)%4],m=13;for(let j=0;j<m;j++){const t=j/m,u=t+.6/m;lin(o,[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t,0],[p[0]+(q[0]-p[0])*u,p[1]+(q[1]-p[1])*u,0],2,2.2)}lin(o,[p[0],p[1],0],[p[0],p[1],.16],2,2.6)}
  return o}
-export { COL, lin, poli, caja, nave, siniestro, furgo, casa, local, coche, invernadero, creaVisor, traza };
+export { L, A, E, C, COL, lin, poli, caja, nave, siniestro, furgo, casa, local, coche, invernadero, creaVisor, traza };

@@ -2,7 +2,7 @@
 // @ts-nocheck
 // Portada: ciudad 3D (WebGL2, sin librerías), servicios en 3D y método de trabajo.
 import { RM, entorno, resolucion, sin3d, vigila } from "./comun";
-import { COL, poli, caja, nave, siniestro, furgo, casa, local, traza, creaVisor } from "./modelos";
+import { L, A, E, C, COL, poli, caja, nave, siniestro, furgo, casa, local, traza, creaVisor } from "./modelos";
 
 export function portada(){
 const {addEventListener,requestAnimationFrame,IntersectionObserver,ResizeObserver,parar}=entorno();
