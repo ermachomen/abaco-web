@@ -20,6 +20,8 @@ const EDIFICIOS = [
   ["#explora", "3", "Tasaciones"],
   ["#explora", "2", "Vehículos"],
   ["#explora", "3", ""],
+  ["/certificado-eficiencia-energetica", "c", "Certificados energéticos"],
+  ["/informes-periciales", "1", ""],
 ];
 
 const TITULARES = ["Para abrir tu negocio", "Para demostrar lo que pasó", "Para poner tu vehículo en regla", "Para saber cuánto vale"];

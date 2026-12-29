@@ -1,14 +1,14 @@
 /* eslint-disable */
 // @ts-nocheck
 // Recorrido por el interior de una nave industrial (WebGL2, sin librerías).
-import { RM, entorno, paso, resolucion, sin3d, vigila } from "./comun";
+import { RM, TACTIL, entorno, paso, resolucion, seguidor, sin3d, vigila } from "./comun";
 
 export function interior(){
 const {addEventListener,requestAnimationFrame,IntersectionObserver,ResizeObserver,parar}=entorno();
 const res=resolucion(),ritmo=res.ritmo;
 const $=i=>document.getElementById(i);
 /* ---------- Interior de la nave: se prepara cuando el navegador está libre ---------- */
-{let hecho=false;const monta=()=>{if(hecho)return;hecho=true;(()=>{const cv=$('nave3d'),gl=cv.getContext('webgl2',{antialias:true,alpha:true,premultipliedAlpha:true});if(!gl){sin3d();return}vigila(cv);
+{let hecho=false;const monta=()=>{if(hecho)return;hecho=true;(()=>{const cv=$('nave3d'),gl=cv.getContext('webgl2',{antialias:!TACTIL,alpha:true,premultipliedAlpha:true});if(!gl){sin3d();return}vigila(cv);
 let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 const caras=[];
 class Malla{constructor(){this.d=[]}
@@ -116,7 +116,7 @@ const bs=[...$('pasosn').children].map(e=>e.firstElementChild),tx=$('txn'),nv=cv
 /* el deslizamiento manda: cada parada ocupa un tramo igual de la sección; en la mitad central la cámara está parada en ella */
 const tramo=()=>Math.max(1,(sx.offsetHeight-nv.offsetHeight-previo())/NP),previo=()=>tapa?tapa.getBoundingClientRect().bottom-sx.getBoundingClientRect().top-nv.offsetHeight:0,avance=()=>Math.min(NP,Math.max(0,(-sx.getBoundingClientRect().top-previo())/tramo()));
 /* en la portada, parte de la sección pasa bajo el final de la ciudad: 0 al empezar a acercarse, 1 al soltarla */
-const cruce=()=>{if(!tapa)return 1;const r=tapa.getBoundingClientRect();return Math.min(1,Math.max(0,1-(r.bottom-innerHeight)/Math.max(1,r.height-innerHeight)))};
+const cruce=()=>{if(!tapa)return 1;const r=tapa.getBoundingClientRect();return Math.min(1,Math.max(0,-r.top/Math.max(1,r.height-nv.offsetHeight)))},sigue=seguidor();let cru=0;
 const sitio=u=>{const v=Math.min(NP-1,Math.max(0,u-.5)),i=Math.floor(v),f=Math.min(1,Math.max(0,(v-i-.25)/.5));return i+f*f*(3-2*f)};
 let tm=0,estado=()=>[false,false];const marca=i=>{if(i===act)return;act=i;gyD=geD=0;tx.classList.add('sal');clearTimeout(tm);tm=setTimeout(()=>{tx.firstElementChild.textContent=TX[act][0];tx.lastElementChild.textContent=TX[act][1];tx.classList.remove('sal')},RM?0:260);bs.forEach((b,k)=>k===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'))};
 /* ir a una parada: la página salta a su tramo (no se nota, la nave está fija) y la cámara vuela directa */
@@ -125,10 +125,11 @@ bs.forEach((b,i)=>b.onclick=()=>ve(i));bs[0].setAttribute('aria-current','step')
 nv.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();ve(act+d);if(bs.includes(document.activeElement))bs[act].focus({preventScroll:true})}});addEventListener('scroll',()=>pide(),{passive:true});
 const giro=(a,b)=>Math.atan2(Math.sin(b-a),Math.cos(b-a)),mez=(a,b,s)=>({p:a.p.map((v,i)=>v+(b.p[i]-v)*s),y:a.y+giro(a.y,b.y)*s,e:a.e+(b.e-a.e)*s,f:a.f+(b.f-a.f)*s});
 const med=()=>{const r=cv.getBoundingClientRect();D=Math.min(devicePixelRatio||1,res.cal);W=r.width;H=r.height;cv.width=W*D;cv.height=H*D;pinta(0)};
-function pinta(dt){if(!W||(tapa&&dt&&tapa.getBoundingClientRect().bottom>innerHeight*1.2))return;const k=dt?Math.min(1,dt*3.5):1,asp=W/H;
+/* la ciudad la tapa del todo hasta 0,78: antes no se dibuja */
+function pinta(dt){if(!W)return;if(tapa){cru=sigue(cruce(),dt);if(dt&&cru<.76)return}const k=dt?Math.min(1,dt*3.5):1,asp=W/H;
  const i0=Math.min(NP-2,Math.floor(pos));cam=mez(C[i0],C[i0+1],pos-i0);let w=1;
  if(ta<1){ta=Math.min(1,ta+dt/2.6);cam=mez(de0,cam,ta<.5?4*ta*ta*ta:1-Math.pow(-2*ta+2,3)/2)}
- if(paso.p&&!RM){const v=Math.min(1,Math.max(0,(cruce()-.8)/.2));w=v*v*(3-2*v);if(w<1)cam=mez({...paso,f:.3},cam,w)}
+ if(paso.p&&!RM){const v=Math.min(1,Math.max(0,(cru-.8)/.2));w=v*v*(3-2*v);if(w<1)cam=mez({...paso,f:.3},cam,w)}
  const anda=ta<1||Math.abs(pos-act)>.02;der+=((RM||anda||!act?0:.7)-der)*Math.min(1,dt*(anda?2.5:.35));gy+=(gyD-gy)*Math.min(1,dt*8||1);ge+=(geD-ge)*Math.min(1,dt*8||1);const yy=cam.y+gy+(RM?0:Math.sin(T*.28)*.05),ee=Math.max(-1.2,Math.min(1.2,cam.e+ge)),P=[...cam.p];P[0]+=Math.cos(cam.y)*der;P[1]+=Math.sin(cam.y)*der;
  const F=[Math.cos(ee)*Math.cos(yy),Math.cos(ee)*Math.sin(yy),Math.sin(ee)],Rr=[Math.sin(yy),-Math.cos(yy),0],U=[Rr[1]*F[2]-0,-Rr[0]*F[2],Rr[0]*F[1]-Rr[1]*F[0]],fo=cam.f*(asp<1?1+.32*w:1),fy=1/Math.tan(fo),fx=fy/asp,oy=(asp<1?.24:.16)*w,n=.12,f=70,A=(f+n)/(f-n),B=-2*f*n/(f-n),dt3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],e=[-dt3(Rr,P),-dt3(U,P),-dt3(F,P)],V=new Float32Array(16);for(let i=0;i<3;i++){V[i*4]=fx*Rr[i];V[i*4+1]=fy*U[i]+oy*F[i];V[i*4+2]=A*F[i];V[i*4+3]=F[i]}V[12]=fx*e[0];V[13]=fy*e[1]+oy*e[2];V[14]=A*e[2]+B;V[15]=e[2];
  for(let i=0;i<8;i++){const t=!act?i===1?1.2:.9:LUZ[act].includes(i)?1.3:i<2?.42:.24;f5[i]+=(t-f5[i])*k*(dt?.8:1)}
@@ -136,9 +137,9 @@ function pinta(dt){if(!W||(tapa&&dt&&tapa.getBoundingClientRect().bottom>innerHe
  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.depthMask(false);gl.useProgram(PL);gl.uniformMatrix4fv(UL.V,false,V);gl.uniform1f(UL.T,T);gl.uniform1f(UL.K,D);gl.uniform2f(UL.R,cv.width,cv.height);gl.uniform1fv(UL.F,f5);gl.uniform3fv(UL.Q,PAL);
  const dib=(v,m)=>{gl.bindVertexArray(v[0]);gl.uniform4f(UL.M,...m);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,v[1])};dib(vN,[0,0,0,0]);RX.forEach((x,i)=>dib(vRo,[x,3.35,0,-1.57+Math.sin(T*.9+i*2.1)*.75]));const px=-.6+Math.sin(T*.13)*3.6,py=-.6+Math.sin(T*.21+1)*1.7;dib(vPu,[px,0,0,0]);dib(vCa,[px,py,0,0]);for(let i=0;i<8;i++)dib(vCj,[-5.2+((T*.42+i*1.32)%10.56),2.15,0,0]);dib(vFk,rf(T*.9));
 }
-function bucle(t){raf=0;let dt=Math.min(.05,(t-ult)/1000||0);ult=t;const [en,ini]=estado();if(en)ritmo(dt,med);if(!RM&&ini)T+=dt;if(!en)dt=0;
+function bucle(t){raf=0;let dt=Math.min(.05,(t-ult)/1000||0);ult=t;const [en,ini]=estado();if(en)ritmo(dt,med,tapa&&cru<1);if(!RM&&ini)T+=dt;if(!en)dt=0;
  quieto=scrollY===yA?quieto+dt:0;yA=scrollY;const u=avance();let m=sitio(u);if(RM||quieto>.3)m=Math.round(m);if(RM)pos=m;else pos+=(m-pos)*(1-Math.exp(-dt*5.5));if(Math.abs(m-pos)<.001)pos=m;marca(Math.round(pos));
- bs.forEach((b,i)=>b.lastElementChild.style.scale=Math.min(1,Math.max(0,u-i)).toFixed(3)+' 1');pinta(dt||.016);if(vis&&!RM)raf=requestAnimationFrame(bucle)}
+ bs.forEach((b,i)=>{const e=Math.min(1,Math.max(0,u-i)).toFixed(3)+' 1';if(b.dataset.e!==e)b.lastElementChild.style.scale=b.dataset.e=e});pinta(dt||.016);if(vis&&!RM)raf=requestAnimationFrame(bucle)}
 function pide(){if(!raf&&vis){ult=performance.now();raf=requestAnimationFrame(bucle)}}
 new ResizeObserver(med).observe(cv);new IntersectionObserver(e=>{vis=e[0].isIntersecting;pide()}).observe(cv);
 cv.onpointerdown=e=>{ar=[e.clientX,e.clientY,gyD,geD];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(ar){gyD=ar[2]+(e.clientX-ar[0])*.0032;geD=Math.max(-.7,Math.min(.7,ar[3]+(e.clientY-ar[1])*.0026));pide()}};cv.onpointerup=cv.onpointercancel=()=>ar=null;
