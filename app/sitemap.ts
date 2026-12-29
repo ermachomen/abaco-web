@@ -238,6 +238,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: alt("/legalizacion-instalaciones-almeria"),
     },
     {
+      url: `${siteUrl}/proyecto-nave-industrial`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: alt("/proyecto-nave-industrial"),
+    },
+    {
       url: `${siteUrl}/proyecto-nave-industrial-almeria`,
       lastModified: now,
       changeFrequency: "monthly",

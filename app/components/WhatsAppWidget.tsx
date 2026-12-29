@@ -227,7 +227,7 @@ export default function WhatsAppWidget() {
       <a
         href={`tel:${telefono.tel}`}
         aria-label={`Llamar al ${telefono.texto}`}
-        className="fixed bottom-6 left-4 z-[60] flex items-center gap-2 rounded-full bg-brand-navy px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-slate-900/30 transition hover:scale-105 md:hidden"
+        className="flotante fixed bottom-6 left-4 z-[60] flex items-center gap-2 rounded-full bg-brand-navy px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-slate-900/30 transition hover:scale-105 md:hidden"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -252,7 +252,7 @@ export default function WhatsAppWidget() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-label={open ? "Cerrar chat de WhatsApp" : "Abrir chat de WhatsApp"}
-        className="fixed bottom-6 right-4 z-[60] flex items-center gap-2 rounded-full bg-green-500 px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-green-500/40 transition hover:scale-105 hover:bg-green-600 sm:right-6"
+        className="flotante fixed bottom-6 right-4 z-[60] flex items-center gap-2 rounded-full bg-green-500 px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-green-500/40 transition hover:scale-105 hover:bg-green-600 sm:right-6"
       >
         {open ? (
           <>

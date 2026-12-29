@@ -1,19 +1,24 @@
+import Image from "next/image";
 import Link from "next/link";
 import Logo from "./Logo";
 import { CITIES } from "../_data/cities";
 import { TELEFONO, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, type Telefono } from "../_data/telefonos";
 
-export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefono }) {
+export default function SiteFooter({ telefono = TELEFONO, oscuro = false }: { telefono?: Telefono; oscuro?: boolean }) {
   const year = new Date().getFullYear();
 
-  return (
+  const pie = (
     <footer className="border-t border-slate-200 bg-slate-50 text-slate-700">
       <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Empresa */}
           <div>
             <Link href="/" aria-label="Abaco Ingeniería - inicio">
-              <Logo className="h-10 w-auto" />
+              {oscuro ? (
+                <Image src="/images/logo-abaco-blanco.png" alt="Abaco Ingeniería" width={53} height={40} className="h-10 w-auto" />
+              ) : (
+                <Logo className="h-10 w-auto" />
+              )}
             </Link>
             <p className="mt-4 text-sm leading-6 text-slate-600">
               Oficina técnica de ingeniería con cobertura nacional.
@@ -31,6 +36,7 @@ export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefon
             </h3>
             <ul className="mt-4 space-y-2 text-sm">
               <li><Link href="/ingenieria-industrial-almeria" className="hover:text-sky-700">Ingeniería industrial</Link></li>
+              <li><Link href="/proyecto-nave-industrial" className="hover:text-sky-700">Proyecto de nave industrial</Link></li>
               <li><Link href="/licencia-de-actividad" className="hover:text-sky-700">Licencias de actividad</Link></li>
               <li><Link href="/proyecto-de-actividad" className="hover:text-sky-700">Proyecto de actividad</Link></li>
               <li><Link href="/legalizacion-instalaciones-almeria" className="hover:text-sky-700">Legalización de instalaciones</Link></li>
@@ -121,4 +127,6 @@ export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefon
       </div>
     </footer>
   );
+
+  return oscuro ? <div className="pie-oscuro">{pie}</div> : pie;
 }
