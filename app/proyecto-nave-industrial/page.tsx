@@ -148,7 +148,7 @@ export default function Page() {
         <ContactoOscuro />
         <Escena3D />
       </main>
-      <SiteFooter />
+      <SiteFooter nacional />
     </>
   );
 }

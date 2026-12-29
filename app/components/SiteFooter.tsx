@@ -4,7 +4,8 @@ import "../oscura.css";
 import { CABECERAS } from "../_data/servicios";
 import { TELEFONO, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, type Telefono } from "../_data/telefonos";
 
-export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefono }) {
+/** `nacional`: páginas a las que se llega desde la portada, que no enlazan al mapa con las páginas de zona. */
+export default function SiteFooter({ telefono = TELEFONO, nacional = false }: { telefono?: Telefono; nacional?: boolean }) {
   return (
     <footer className="pie-oscuro">
       <div className="mx-auto max-w-7xl px-6 pb-28 pt-14 lg:px-8">
@@ -51,7 +52,7 @@ export default function SiteFooter({ telefono = TELEFONO }: { telefono?: Telefon
               <li><Link href="/aviso-legal">Aviso legal</Link></li>
               <li><Link href="/politica-privacidad">Política de privacidad</Link></li>
               <li><Link href="/politica-cookies">Política de cookies</Link></li>
-              <li><Link href="/mapa-web">Mapa web</Link></li>
+              {!nacional && <li><Link href="/mapa-web">Mapa web</Link></li>}
             </ul>
           </nav>
         </div>

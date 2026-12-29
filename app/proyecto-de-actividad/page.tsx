@@ -97,7 +97,7 @@ const faqs = [
   },
   {
     q: "¿Trabajáis en cualquier ciudad?",
-    a: "Sí, en toda España. El proyecto se firma digitalmente con FNMT y se presenta telemáticamente en la sede electrónica del ayuntamiento que corresponda. Trabajamos en Madrid, Sevilla, Málaga, Granada, Córdoba, Cádiz, Huelva, Jaén, Murcia, Almería y el resto de España.",
+    a: "Sí, en toda España. El proyecto se firma digitalmente con FNMT y se presenta telemáticamente en la sede electrónica del ayuntamiento que corresponda.",
   },
 ];
 
@@ -236,7 +236,7 @@ export default function ProyectoDeActividadPage() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }

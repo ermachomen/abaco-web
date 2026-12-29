@@ -21,8 +21,8 @@ header.cabn{position:sticky;top:0;z-index:20;background:rgb(7 13 40/.82);backdro
  .menu summary::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;rotate:45deg}.menu[open] summary::after{rotate:225deg;margin-top:4px}
  .menu>div{position:absolute;inset:72px 0 auto;padding:8px 20px 20px;background:#0b1335;border-bottom:1px solid #26356f}
  .menu>div a:not(.btn){display:block;padding:15px 0;font-size:19px;font-weight:600;border-bottom:1px solid #26356f}.menu>div a:last-child{border-bottom:0}
- @media(max-width:900px){nav{gap:10px}nav>a:not(.btn){display:none}.btn.solo-m{display:inline-flex}.menu.solo-m{display:block}.solo-g{display:none}}
- @media(min-width:901px) and (max-width:1160px){nav{gap:18px;font-size:15px}}
+ @media(max-width:1023px){nav{gap:10px}nav>a:not(.btn){display:none}.btn.solo-m{display:inline-flex}.menu.solo-m{display:block}.solo-g{display:none}}
+ @media(min-width:1024px) and (max-width:1160px){nav{gap:18px;font-size:15px}}
 }
 
 .osc{

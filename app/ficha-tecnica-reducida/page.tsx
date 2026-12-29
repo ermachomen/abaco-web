@@ -278,7 +278,7 @@ export default function Page() {
           </ul>
         </section>
       </main>
-      <SiteFooter telefono={TELEFONO_VEHICULOS} />
+      <SiteFooter nacional telefono={TELEFONO_VEHICULOS} />
     </>
   );
 }

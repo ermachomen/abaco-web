@@ -82,7 +82,7 @@ const faqs = [
     a: "Sí. Coches americanos clásicos (Mustang, Camaro, Bel Air, Cadillac…) suelen catalogarse como vehículos históricos si tienen más de 30 años, lo que reduce las exigencias de adaptación. Vehículos militares (Hummer, Jeep) tienen procedimiento similar al civil con documentación adicional de origen.",
   },
   {
-    q: "¿Puedo gestionar todo desde fuera de Almería?",
+    q: "¿Puedo gestionarlo todo a distancia?",
     a: "Sí. Trabajamos en toda España de forma 100% online. Recibimos la documentación por WhatsApp, firmamos digitalmente con FNMT y te entregamos los archivos listos para presentar en la ITV de tu provincia.",
   },
 ];
@@ -205,7 +205,7 @@ export default function HomologacionCocheUsaPage() {
         </div>
       </section>
 
-      <SiteFooter telefono={TELEFONO_VEHICULOS} />
+      <SiteFooter nacional telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

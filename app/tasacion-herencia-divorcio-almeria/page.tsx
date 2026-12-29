@@ -177,6 +177,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
+          <li>·{" "}<Link href="/certificado-eficiencia-energetica-almeria" className="text-sky-700 underline hover:no-underline">Certificado energético en Almería</Link></li>
           <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">Tasaciones y valoraciones en Almería</Link></li>
           <li>·{" "}<Link href="/tasacion-pericial-contradictoria-almeria" className="text-sky-700 underline hover:no-underline">Impugnar la comprobación de valores de Hacienda</Link></li>
           <li>·{" "}<Link href="/precio-tasacion-almeria" className="text-sky-700 underline hover:no-underline">Precios de tasación en Almería</Link></li>

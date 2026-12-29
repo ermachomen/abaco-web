@@ -13,7 +13,7 @@ const S0={nave:nave(),sin:siniestro(),furgo:furgo(),casa:casa(),local:local()};
 /* ---------- Portada: el modelo se transforma con cada servicio ---------- */
 const S=[
  {m:local(),c:['Local','Evacuación','Salida de humos'],y:-.62,wa:'34687465486',q:'Hola, necesito información sobre una licencia de apertura.',v:['Ver licencias','licencia-de-actividad']},
- {m:siniestro(),c:['Estado original','Mediciones','Daños'],y:-1.02,wa:'34687465486',q:'Hola, necesito un perito para un informe pericial.',v:['Ver peritaciones','peritaciones-judiciales']},
+ {m:siniestro(),c:['Estado original','Mediciones','Daños'],y:-1.02,wa:'34687465486',q:'Hola, necesito un perito para un informe pericial.',v:['Ver peritaciones','informes-periciales']},
  {m:furgo(),c:['Vehículo','Reforma camper','Enganche'],y:-.5,wa:'34620070349',q:'Hola, os escribo por un trámite de mi vehículo.',v:['Ver vehículos','fichas-tecnicas']},
  {m:casa(),c:['Edificio','Superficie','Linderos'],y:-.55,wa:'34687465486',q:'Hola, quería información sobre una tasación.',v:['Ver tasaciones','tasaciones']}];
 const M=Math.max(...S.map(s=>s.m.length));

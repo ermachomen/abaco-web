@@ -127,7 +127,7 @@ export default function PoliticaCookiesPage() {
         </div>
       </article>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }

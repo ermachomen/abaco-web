@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "checklist licencia apertura",
     "requisitos local comercial",
     "licencia actividad PDF",
-    "viabilidad local Almería",
+    "viabilidad local comercial",
   ],
   alternates: { canonical: path },
   openGraph: {
@@ -176,7 +176,7 @@ export default function GuiaLicenciaActividadPage() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }

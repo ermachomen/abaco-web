@@ -449,7 +449,7 @@ export default function FichasTecnicasPage() {
       </section>
 
       {/* ── FOOTER ── */}
-      <SiteFooter telefono={TELEFONO_VEHICULOS} />
+      <SiteFooter nacional telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

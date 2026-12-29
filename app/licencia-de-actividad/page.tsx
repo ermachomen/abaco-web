@@ -284,7 +284,7 @@ export default function LicenciaActividadPage() {
           <li>· <Link href="/proyecto-de-actividad" className="text-brand-navy underline hover:no-underline">Proyecto técnico para la licencia de apertura</Link></li>
           <li>· <Link href="/guia-licencia-actividad" className="text-brand-navy underline hover:no-underline">Guía de la licencia de actividad</Link></li>
           <li>· <Link href="/proyecto-nave-industrial" className="text-brand-navy underline hover:no-underline">Proyecto de nave industrial</Link></li>
-          <li>· <Link href="/peritaciones-judiciales" className="text-brand-navy underline hover:no-underline">Peritaciones judiciales</Link></li>
+          <li>· <Link href="/informes-periciales" className="text-brand-navy underline hover:no-underline">Peritaciones judiciales</Link></li>
           <li>· <Link href="/tasaciones" className="text-brand-navy underline hover:no-underline">Tasaciones técnicas</Link></li>
           <li>· <Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Homologación de vehículos</Link></li>
         </ul>
@@ -312,7 +312,7 @@ export default function LicenciaActividadPage() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }

@@ -118,9 +118,8 @@ export default function AvisoLegalPage() {
             <h2 className="text-2xl font-semibold text-slate-900">7. Legislación aplicable</h2>
             <p className="mt-3">
               Las presentes condiciones se rigen por la legislación española.
-              Para cualquier controversia, las partes se someten a los juzgados
-              y tribunales de Almería, salvo que la normativa aplicable
-              establezca otra cosa para consumidores y usuarios.
+              Para cualquier controversia, serán competentes los juzgados y
+              tribunales que correspondan según la normativa aplicable.
             </p>
           </section>
 
@@ -147,7 +146,7 @@ export default function AvisoLegalPage() {
         </div>
       </article>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }

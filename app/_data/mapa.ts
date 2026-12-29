@@ -52,7 +52,8 @@ export const PAGINAS: [string, [string, string][]][] = [
     ["Proyecto de actividad en Almería", "/proyecto-de-actividad-almeria"],
   ]],
   ["Peritaciones", [
-    ["Peritaciones judiciales", "/peritaciones-judiciales"],
+    ["Informes periciales", "/informes-periciales"],
+    ["Peritaciones judiciales en Almería, Granada y Málaga", "/peritaciones-judiciales"],
     ["Perito de accidentes en Almería", "/perito-accidentes-almeria"],
     ["Perito de causa y origen de incendios en Almería", "/perito-incendios-almeria"],
     ["Perito de daños en invernadero en Almería", "/perito-danos-invernadero-almeria"],
@@ -92,5 +93,9 @@ export const PAGINAS: [string, [string, string][]][] = [
     ["Pasar ITV coche extranjero", "/pasar-itv-coche-extranjero"],
     ["Reformas de vehículos", "/homologacion-reforma-vehiculo"],
     ["Homologar un vehículo histórico", "/homologacion-vehiculo-historico"],
+  ]],
+  ["Certificados energéticos", [
+    ["Certificado de eficiencia energética", "/certificado-eficiencia-energetica"],
+    ["Certificado energético en Almería", "/certificado-eficiencia-energetica-almeria"],
   ]],
 ];

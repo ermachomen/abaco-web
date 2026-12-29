@@ -46,7 +46,7 @@ const SERVICIOS: { titulo: string; href: string; texto: string; enlace: string }
   },
   {
     titulo: "Peritaciones judiciales",
-    href: "/peritaciones-judiciales",
+    href: "/informes-periciales",
     texto: "Informe pericial, reconstrucción de accidentes, defensa ante el juez y contrainforme frente a la aseguradora o la otra parte.",
     enlace: "Ver peritaciones",
   },
@@ -63,9 +63,15 @@ const SERVICIOS: { titulo: string; href: string; texto: string; enlace: string }
     enlace: "Ver tasaciones",
   },
   {
+    titulo: "Certificados energéticos",
+    href: "/certificado-eficiencia-energetica",
+    texto: "Certificado de eficiencia energética para vender, alquilar o reformar viviendas, locales y edificios, con visita, registro y etiqueta.",
+    enlace: "Ver certificados energéticos",
+  },
+  {
     titulo: "Consultoría técnica",
     href: "#contacto",
-    texto: "Certificación energética, mediciones, topografía, gestión de suelo industrial y control de contratistas para que la obra respete el proyecto aprobado.",
+    texto: "Mediciones, topografía, gestión de suelo industrial y control de contratistas para que la obra respete el proyecto aprobado.",
     enlace: "Consúltanos tu caso",
   },
 ];
@@ -84,9 +90,9 @@ const CIFRAS = [
 ];
 
 const TESTIMONIOS = [
-  ["Legalizaron la nave y las instalaciones eléctricas en nuestra ampliación. Trato cercano y todo dentro del plazo acordado.", "María S.", "Industria, Málaga"],
-  ["Resolvieron la licencia de mi restaurante en tiempo récord. Explicaciones claras desde el primer día y presupuesto cerrado sin sorpresas.", "Laura G.", "Hostelería, Almería"],
-  ["Informe pericial impecable y defensa técnica en sala. Profesionalidad absoluta y rigor en cada detalle del análisis.", "Javier M.", "Abogado, Murcia"],
+  ["Legalizaron la nave y las instalaciones eléctricas en nuestra ampliación. Trato cercano y todo dentro del plazo acordado.", "María S.", "Industria"],
+  ["Resolvieron la licencia de mi restaurante en tiempo récord. Explicaciones claras desde el primer día y presupuesto cerrado sin sorpresas.", "Laura G.", "Hostelería"],
+  ["Informe pericial impecable y defensa técnica en sala. Profesionalidad absoluta y rigor en cada detalle del análisis.", "Javier M.", "Abogado"],
 ];
 
 const on = (i: number) => (i ? undefined : "on");
@@ -233,7 +239,7 @@ export default function Home() {
         <ContactoOscuro />
         <Escena3D portada />
       </main>
-      <SiteFooter />
+      <SiteFooter nacional />
     </>
   );
 }

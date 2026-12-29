@@ -77,7 +77,7 @@ const faqs = [
   },
   {
     q: "¿Las tasaciones valen para Hacienda y juzgados?",
-    a: "Sí. Las tasaciones técnicas firmadas por ingeniero técnico colegiado son aceptadas por la AEAT, Hacienda autonómica (Junta de Andalucía, CARM, Comunidad de Madrid), notarios y juzgados de cualquier provincia.",
+    a: "Sí. Las tasaciones técnicas firmadas por ingeniero técnico colegiado son aceptadas por la AEAT, Hacienda autonómica, notarios y juzgados de toda España.",
   },
   {
     q: "¿Cuánto tarda una tasación?",
@@ -213,7 +213,7 @@ export default function TasacionesPage() {
         </div>
       </section>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }

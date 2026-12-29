@@ -231,7 +231,7 @@ export default function HomologacionCocheImportadoPage() {
         </div>
       </section>
 
-      <SiteFooter telefono={TELEFONO_VEHICULOS} />
+      <SiteFooter nacional telefono={TELEFONO_VEHICULOS} />
     </main>
   );
 }

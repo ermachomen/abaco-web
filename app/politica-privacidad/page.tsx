@@ -157,7 +157,7 @@ export default function PoliticaPrivacidadPage() {
         </div>
       </article>
 
-      <SiteFooter />
+      <SiteFooter nacional />
     </main>
   );
 }
