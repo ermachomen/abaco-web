@@ -41,15 +41,18 @@ const datos = (telefono: Telefono, contactos: object[]) => ({
       foundingDate: "1983",
       slogan: "Ingeniería de confianza. Décadas de experiencia a tu servicio.",
       knowsLanguage: ["es"],
-      founder: {
-        "@type": "Person",
-        name: "Manuel Marín Vicente",
-        jobTitle: "Ingeniero Técnico Industrial",
-        hasCredential: {
-          "@type": "EducationalOccupationalCredential",
-          credentialCategory: "Ingeniero Técnico Industrial colegiado",
+      // En los certificados energéticos no se menciona a quien firma.
+      ...(telefono !== TELEFONO_CERTIFICADOS && {
+        founder: {
+          "@type": "Person",
+          name: "Manuel Marín Vicente",
+          jobTitle: "Ingeniero Técnico Industrial",
+          hasCredential: {
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "Ingeniero Técnico Industrial colegiado",
+          },
         },
-      },
+      }),
       description:
         "Oficina técnica nacional con más de 40 años de trayectoria. Licencias de apertura, peritaciones judiciales, tasaciones técnicas, fichas técnicas reducidas y homologación de vehículos en toda España. Servicio 100% online con firma digital FNMT.",
       areaServed: { "@type": "Country", name: "España" },
