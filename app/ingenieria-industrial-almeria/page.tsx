@@ -1,10 +1,13 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import "../portada.css";
+import ContactoOscuro from "../components/ContactoOscuro";
+import Escena3D from "../components/Escena3D";
+import PortadaEscenas, { type EnlacesPortada } from "../components/PortadaEscenas";
 import PortadaHeader from "../components/PortadaHeader";
-import Hero3D from "../components/Hero3D";
-import ContactForm from "../components/ContactForm";
 import SiteFooter from "../components/SiteFooter";
-import BotonWhatsApp from "../components/BotonWhatsApp";
+
+export const viewport: Viewport = { themeColor: "#070d28" };
 
 const siteUrl = "https://www.ingenierial.es";
 const path = "/ingenieria-industrial-almeria";
@@ -53,15 +56,15 @@ const serviceLd = {
 const faqs = [
   {
     "q": "¿Qué es una oficina técnica de ingeniería y en qué se diferencia de otras opciones?",
-    "a": "Una oficina técnica de ingeniería es un estudio privado formado por ingenieros que redactan, calculan y firman proyectos y documentación técnica. Somos la empresa que resuelve tu trámite. En Ábaco lo hace un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años ejerciendo en Almería."
+    "a": "Una oficina técnica de ingeniería es una empresa de ingenieros que redactan, calculan y firman proyectos y documentación técnica. En Ábaco lo hace un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años ejerciendo en Almería."
   },
   {
     "q": "¿Trabajáis de forma online o presencial en Almería?",
-    "a": "Las dos. Trabajamos 100% online con firma digital FNMT, con plena validez legal, y nos desplazamos cuando hay que ver el local o la nave. Cuando hay que visitar el local, la nave o la instalación, nos desplazamos por Almería capital y provincia."
+    "a": "Las dos. Trabajamos 100% online con firma digital FNMT, con plena validez legal, y nos desplazamos cuando hay que ver el local o la nave. Vamos a Almería capital y a toda la provincia."
   },
   {
     "q": "¿Podéis firmar mi proyecto como ingeniero colegiado?",
-    "a": "Sí. Nuestro ingeniero técnico industrial está colegiado desde 1983 y se responsabiliza técnicamente del proyecto que firma, ya sea un proyecto de actividad, una legalización de instalaciones o el proyecto de una nave. Si solo necesitas un técnico competente que firme y tramite un trabajo concreto, cuéntanos qué tienes y te decimos cómo lo enfocamos."
+    "a": "Sí. Nuestro ingeniero técnico industrial está colegiado desde 1983 y se responsabiliza técnicamente del proyecto que firma, ya sea un proyecto de actividad, una legalización de instalaciones o el proyecto de una nave. Si solo necesitas un técnico competente que firme un trabajo concreto, cuéntanos qué tienes y te decimos cómo lo enfocamos."
   },
   {
     "q": "¿Qué servicios de ingeniería industrial ofrecéis en Almería?",
@@ -111,122 +114,113 @@ const bloques = [
   }
 ];
 
+const ENLACES: EnlacesPortada = {
+  nave: "/proyecto-nave-industrial-almeria",
+  licencias: "/licencia-actividad-almeria",
+  peritaciones: "/peritaciones-almeria",
+  vehiculos: "/homologacion-vehiculos-almeria",
+  tasaciones: "/tasaciones-almeria",
+  certificados: "/certificado-eficiencia-energetica-almeria",
+};
+
+const SERVICIOS: { titulo: string; texto: string; enlaces: [string, string][] }[] = [
+  {
+    titulo: "Naves industriales",
+    texto: "Proyecto, dirección de obra y legalización de naves en los polígonos y en el campo de Almería.",
+    enlaces: [["Proyecto de nave industrial", ENLACES.nave], ["Legalizar nave industrial", "/legalizacion-nave-industrial-almeria"], ["Proyecto eléctrico de nave", "/proyecto-electrico-nave-industrial-almeria"]],
+  },
+  {
+    titulo: "Agroindustria",
+    texto: "Almacenes de manipulado, cámaras de frío y riego. Un mismo ingeniero cubre la obra y las instalaciones.",
+    enlaces: [["Proyecto de almacén hortofrutícola", "/proyecto-almacen-hortofruticola-almeria"], ["Legalización de cámaras frigoríficas", "/legalizacion-camara-frigorifica-almeria"], ["Fotovoltaica y bombeo solar para riego", "/fotovoltaica-riego-agricola-almeria"], ["Legalización de nave y almacén agrícola", "/legalizacion-nave-agricola-almeria"]],
+  },
+  {
+    titulo: "Licencias de apertura",
+    texto: "Proyecto de actividad, dirección técnica de la obra y certificado final para locales y negocios.",
+    enlaces: [["Licencia de actividad en Almería", ENLACES.licencias]],
+  },
+  {
+    titulo: "Instalaciones",
+    texto: "Electricidad, climatización, protección contra incendios y registro industrial.",
+    enlaces: [["Legalización de instalaciones y registro industrial", "/legalizacion-instalaciones-almeria"]],
+  },
+  {
+    titulo: "Peritaciones y tasaciones",
+    texto: "Informes para juzgados, aseguradoras, herencias, divorcios y Hacienda, con inspección en persona.",
+    enlaces: [["Peritaciones judiciales en Almería", ENLACES.peritaciones], ["Tasaciones técnicas en Almería", ENLACES.tasaciones]],
+  },
+  {
+    titulo: "Vehículos y certificados",
+    texto: "Homologaciones y fichas técnicas, y certificado energético para vender o alquilar.",
+    enlaces: [["Homologación de vehículos en Almería", ENLACES.vehiculos], ["Certificado energético en Almería", ENLACES.certificados]],
+  },
+];
+
 export default function Page() {
   return (
-    <main className="osc">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+    <>
+      <main className="portada">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <PortadaHeader />
+        <PortadaHeader />
 
-      <nav aria-label="Migas de pan" className="mx-auto max-w-7xl px-6 pt-4 text-sm text-slate-500 lg:px-8">
-        <ol className="flex flex-wrap items-center gap-2">
-          <li><Link href="/" className="hover:text-slate-900">Inicio</Link></li>
-          <li aria-hidden>›</li>
-          <li aria-current="page" className="text-slate-700">Ingeniería industrial en Almería: proyectos, legalizaciones y licencias</li>
-        </ol>
-      </nav>
+        <PortadaEscenas titulo="Ingeniería industrial en Almería" largo enlaces={ENLACES} />
 
-      <section className="bg-slate-900 text-white">
-        <Hero3D modelo="nave">
-          <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Ingeniería industrial · 100% online</p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Ingeniería industrial en Almería: proyectos, legalizaciones y licencias</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Proyectos, legalizaciones, licencias, peritaciones y tasaciones en Almería, con ingeniero colegiado desde 1983. 100% online con firma FNMT y visita al local, la nave o la instalación en la capital y en toda la provincia."}</p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
-            <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
-            <BotonWhatsApp asunto="Ingeniería industrial en Almería" />
-          </div>
-        </Hero3D>
-      </section>
-
-      <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
-        <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"Ábaco Ingeniería (marca abacoingeniería®) es una oficina técnica de ingeniería que ayuda a empresas, autónomos y particulares a poner en marcha y legalizar su actividad. Somos un estudio de ingeniería privado que redacta, calcula y firma proyectos, no un centro académico ni un organismo público: somos la empresa que resuelve tu trámite. Damos servicio a todo el tejido productivo almeriense, desde la agroindustria del Poniente y el Levante hasta el comercio y la hostelería de la capital, los talleres y las naves de los polígonos. Si necesitas en Almería capital o provincia a alguien que lleve tu proyecto de principio a fin, con criterio técnico y trato cercano, este es tu sitio."}</p>
-          <p>{"Detrás de cada trabajo hay un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia firmando proyectos. Trabajamos 100% online con firma digital FNMT, con plena validez legal en cualquier comunidad; y cuando el caso lo exige, nos desplazamos a Almería capital y provincia para visitar tu local, tu nave o tu instalación. Antes de empezar hacemos un estudio previo y te damos un presupuesto cerrado, sin sorpresas ni sobrecostes."}</p>
-        </div>
-      </section>
-
-      <section className="bg-slate-50">
-        <div className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Qué hacemos</h2>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {bloques.map((b) => (
-              <article key={b.titulo} className="rounded-2xl border border-slate-200 bg-white p-6">
-                <h3 className="text-xl font-semibold">{b.titulo}</h3>
-                <p className="mt-3 text-slate-600">{b.cuerpo}</p>
-              </article>
+        <section className="serv" id="servicios">
+          <div className="w">
+            <h2>Proyectos, legalizaciones y licencias en Almería</h2>
+            {SERVICIOS.map((s) => (
+              <div className="fila" key={s.titulo}>
+                <h3>{s.titulo}</h3>
+                <p>{s.texto}</p>
+                <ul>{s.enlaces.map(([nombre, href]) => <li key={href}><Link href={href}>{nombre}</Link></li>)}</ul>
+              </div>
             ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Preguntas frecuentes</h2>
-        <div className="mt-8 space-y-6">
-          {faqs.map((f) => (
-            <div key={f.q}>
-              <h3 className="text-lg font-semibold">{f.q}</h3>
-              <p className="mt-2 text-slate-600">{f.a}</p>
+        <section className="lect">
+          <div className="w">
+            <h2>Una oficina técnica para toda la provincia</h2>
+            <div>
+              <p>{"Ábaco Ingeniería (marca abacoingeniería®) es una oficina técnica de ingeniería que ayuda a empresas, autónomos y particulares a poner en marcha y legalizar su actividad. Redactamos, calculamos y firmamos proyectos. Damos servicio a todo el tejido productivo almeriense, desde la agroindustria del Poniente y el Levante hasta el comercio y la hostelería de la capital, los talleres y las naves de los polígonos. Si necesitas en Almería capital o provincia a alguien que lleve tu proyecto de principio a fin, con criterio técnico y trato cercano, este es tu sitio."}</p>
+              <p>{"Detrás de cada trabajo hay un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia firmando proyectos. Trabajamos 100% online con firma digital FNMT, con plena validez legal en cualquier comunidad; y cuando el caso lo exige, nos desplazamos a Almería capital y provincia para visitar tu local, tu nave o tu instalación. Antes de empezar hacemos un estudio previo y te damos un presupuesto cerrado, sin sorpresas ni sobrecostes."}</p>
             </div>
-          ))}
-        </div>
-      </section>
+          </div>
+        </section>
 
-      <section className="bg-sky-50">
-        <div className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-navy">Especialidad</p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Agroindustria en Almería</h2>
-          <p className="mt-4 text-slate-600">
-            El tejido industrial de la provincia es agrícola: invernaderos, almacenes de
-            manipulado, cámaras de frío y riego. Son los proyectos que más redactamos, con la
-            ventaja de que un mismo ingeniero cubre la obra y las instalaciones.
-          </p>
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-            {[
-              ["/proyecto-almacen-hortofruticola-almeria", "Proyecto de almacén hortofrutícola"],
-              ["/legalizacion-camara-frigorifica-almeria", "Legalización de cámaras frigoríficas"],
-              ["/fotovoltaica-riego-agricola-almeria", "Fotovoltaica y bombeo solar para riego"],
-              ["/legalizacion-nave-agricola-almeria", "Legalización de nave y almacén agrícola"],
-            ].map(([href, label]) => (
-              <li key={href}>
-                <Link
-                  href={href}
-                  className="block rounded-xl border border-sky-100 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-navy hover:text-brand-navy"
-                >
-                  {label} →
-                </Link>
-              </li>
+        <section className="serv" style={{ paddingTop: 0 }}>
+          <div className="w">
+            <h2>Qué hacemos</h2>
+            {bloques.map((b) => (
+              <div className="fila dos" key={b.titulo}>
+                <h3>{b.titulo}</h3>
+                <p>{b.cuerpo}</p>
+              </div>
             ))}
-          </ul>
-        </div>
-      </section>
+          </div>
+        </section>
 
-      <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
-        <h2 className="text-2xl font-bold">Servicios relacionados</h2>
-        <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          <li>·{" "}<Link href="/certificado-eficiencia-energetica-almeria" className="text-sky-700 underline hover:no-underline">Certificado energético en Almería</Link></li>
-          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">Legalizar nave industrial en Almería</Link></li>
-          <li>·{" "}<Link href="/proyecto-electrico-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">Proyecto eléctrico de nave industrial en Almería</Link></li>
-          <li>·{" "}<Link href="/licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">Licencia de actividad en Almería</Link></li>
-          <li>·{" "}<Link href="/legalizacion-instalaciones-almeria" className="text-sky-700 underline hover:no-underline">Legalización de instalaciones y registro industrial</Link></li>
-          <li>·{" "}<Link href="/peritaciones-almeria" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales en Almería</Link></li>
-          <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">Tasaciones técnicas en Almería</Link></li>
-          <li>·{" "}<Link href="/fichas-tecnicas" className="text-sky-700 underline hover:no-underline">Homologación de vehículos</Link></li>
-          <li>·{" "}<Link href="/licencia-de-actividad" className="text-sky-700 underline hover:no-underline">Licencias de actividad (general)</Link></li>
-        </ul>
-      </section>
+        <section className="preg">
+          <div className="w">
+            <h2>Preguntas frecuentes</h2>
+            <dl>
+              {faqs.map((f) => (
+                <div key={f.q}>
+                  <dt>{f.q}</dt>
+                  <dd>{f.a}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
 
-      <section id="contacto" className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pide presupuesto sin compromiso</h2>
-          <p className="mt-4 text-slate-300">Cuéntanos tu caso. Respondemos en menos de 24 h.</p>
-          <div className="mt-8"><ContactForm /></div>
-        </div>
-      </section>
-
+        <ContactoOscuro titulo="Cuéntanos tu proyecto en Almería" />
+        <Escena3D portada />
+      </main>
       <SiteFooter />
-    </main>
+    </>
   );
 }

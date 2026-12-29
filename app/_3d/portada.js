@@ -12,10 +12,10 @@ const Visor=creaVisor({requestAnimationFrame,IntersectionObserver,ResizeObserver
 const S0={nave:nave(),sin:siniestro(),furgo:furgo(),casa:casa(),local:local()};
 /* ---------- Portada: el modelo se transforma con cada servicio ---------- */
 const S=[
- {m:local(),c:['Local','Evacuación','Salida de humos'],y:-.62,wa:'34687465486',q:'Hola, necesito información sobre una licencia de apertura.',v:['Ver licencias','licencia-de-actividad']},
- {m:siniestro(),c:['Estado original','Mediciones','Daños'],y:-1.02,wa:'34687465486',q:'Hola, necesito un perito para un informe pericial.',v:['Ver peritaciones','informes-periciales']},
- {m:furgo(),c:['Vehículo','Reforma camper','Enganche'],y:-.5,wa:'34620070349',q:'Hola, os escribo por un trámite de mi vehículo.',v:['Ver vehículos','fichas-tecnicas']},
- {m:casa(),c:['Edificio','Superficie','Linderos'],y:-.55,wa:'34687465486',q:'Hola, quería información sobre una tasación.',v:['Ver tasaciones','tasaciones']}];
+ {m:local(),c:['Local','Evacuación','Salida de humos'],y:-.62,wa:'34687465486',q:'Hola, necesito información sobre una licencia de apertura.',v:['Ver licencias']},
+ {m:siniestro(),c:['Estado original','Mediciones','Daños'],y:-1.02,wa:'34687465486',q:'Hola, necesito un perito para un informe pericial.',v:['Ver peritaciones']},
+ {m:furgo(),c:['Vehículo','Reforma camper','Enganche'],y:-.5,wa:'34620070349',q:'Hola, os escribo por un trámite de mi vehículo.',v:['Ver vehículos']},
+ {m:casa(),c:['Edificio','Superficie','Linderos'],y:-.55,wa:'34687465486',q:'Hola, quería información sobre una tasación.',v:['Ver tasaciones']}];
 const M=Math.max(...S.map(s=>s.m.length));
 S.forEach(s=>{const n=s.m.length;s.m=Array.from({length:M},(_,i)=>i<n?[...s.m[i],1]:[...s.m[(i*7)%n],0])});
 let act=0,T=0;
@@ -27,12 +27,12 @@ const visor=Visor(document.getElementById('modelo'),{yaw:-.62,pitch:.36,cz:.5,zo
   colA=B.map((b,i)=>{const t=ease((T-(i%60)/60*.55)/.95),a=colDe[i],q=COL[b[6]];return[a[0]+(q[0]-a[0])*t,a[1]+(q[1]-a[1])*t,a[2]+(q[2]-a[2])*t]});
   let mv=false;for(let i=0;i<3;i++){const d=capaOn[i]-capaV[i];if(Math.abs(d)>.005){capaV[i]+=d*(RM?1:Math.min(1,dt*9));mv=true}}return T<1.6||mv},
  dibuja(g,pt){ahora.forEach((s,i)=>traza(g,pt,s,colA[i],s[8]*(.06+.94*capaV[s[6]])))}});
-const $=i=>document.getElementById(i),tabs=[...$('tabs').children];
+const $=i=>document.getElementById(i),tabs=[...$('tabs').children],enl=$('ver').dataset.enlaces.split(' ');
 function capas(){const c=$('capas');c.innerHTML='';S[act].c.forEach((n,i)=>{capaOn[i]=1;const b=document.createElement('button');b.type='button';b.className='capa';b.style.setProperty('--c',`rgb(${COL[i]})`);b.setAttribute('aria-pressed','true');b.append(document.createElement('i'),n);b.onclick=()=>{capaOn[i]=capaOn[i]?0:1;b.setAttribute('aria-pressed',String(!!capaOn[i]));visor.pide()};c.append(b)})}
 function elige(i,foco){if(i!==act){visor.gira(S[i].y);de=ahora.map(s=>[...s]);colDe=colA;act=i;T=0}
  tabs.forEach((t,k)=>{t.setAttribute('aria-selected',String(k===i));t.tabIndex=k===i?0:-1});if(foco)tabs[i].focus();
  for(const id of ['h1v','det'])[...$(id).children].forEach((e,k)=>e.classList.toggle('on',k===i));
- $('wa').href=`https://wa.me/${S[i].wa}?text=${encodeURIComponent(S[i].q)}`;$('ver').textContent=S[i].v[0];$('ver').href='/'+S[i].v[1];capas();visor.pide()}
+ $('wa').href=`https://wa.me/${S[i].wa}?text=${encodeURIComponent(S[i].q)}`;$('ver').textContent=S[i].v[0];$('ver').href=enl[i];capas();visor.pide()}
 tabs.forEach((t,i)=>{t.onclick=()=>elige(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();elige((i+d+4)%4,true)}}});elige(0);
 
 
@@ -169,6 +169,7 @@ const sec=$('inicio');sec.addEventListener('pointerdown',e=>{if(e.target===cv||e
 sec.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX/W*2-1;my=e.clientY/H*2-1;const i=zs.indexOf(e.target);if(i>=0){if(foco!==Zn[i][0]){foco=Zn[i][0];pa0=[e.clientX,e.clientY]}}else if(foco&&Math.hypot(e.clientX-pa0[0],e.clientY-pa0[1])>50)foco=null});sec.addEventListener('pointerleave',()=>foco=null);})();
 
 /* ---------- Método: el plano se levanta con el scroll ---------- */
+if(!$('proceso'))return parar;
 const Nv=nave(),meta=[{h:0,c:[1,0,0],f:0},{h:1,c:[1,0,0],f:0},{h:1,c:[.55,1,1],f:0},{h:1,c:[1,.5,.5],f:1}];let pa=0;const es={h:0,c:[1,0,0],f:0};
 const v2=Visor($('proceso'),{yaw:-.7,pitch:.42,cz:.42,zoom:1.12,dx:0,girar:false,
  paso(dt){const k=RM?1:Math.min(1,dt*3.6),m=meta[pa];let d=Math.abs(m.h-es.h)+Math.abs(m.f-es.f);es.h+=(m.h-es.h)*k;es.f+=(m.f-es.f)*k;for(let i=0;i<3;i++){d+=Math.abs(m.c[i]-es.c[i]);es.c[i]+=(m.c[i]-es.c[i])*k}return d>.01},
