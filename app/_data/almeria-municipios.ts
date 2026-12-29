@@ -23,9 +23,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "el-ejido",
     "nombre": "El Ejido",
     "comarca": "Poniente Almeriense",
-    "heroSub": "Ingeniero para tu licencia de apertura en El Ejido: proyecto de actividad, adecuación del local, certificado final y presentación en la sede electrónica del Ayuntamiento, para comercios, hostelería, almacenes agrícolas y naves de los polígonos.",
+    "heroSub": "Ingeniero para tu licencia de apertura en El Ejido: proyecto de actividad, dirección técnica de la adecuación y certificado final, para comercios, hostelería, almacenes agrícolas y naves de los polígonos.",
     "intro1": "El Ejido es el tercer municipio más poblado de la provincia, con más de 91.000 habitantes, y vive de la agricultura intensiva bajo plástico y de toda la industria que gira a su alrededor: almacenes de manipulado, talleres, suministros y transporte. A esa base se suman un comercio y unos servicios muy activos en el casco urbano y la hostelería turística de Almerimar. Es un municipio donde se abren locales y naves durante todo el año, y casi todos necesitan una licencia de actividad o de apertura, con documentación técnica firmada por un ingeniero, antes de empezar a trabajar.",
-    "intro2": "Si buscas un ingeniero o técnico para la licencia de apertura en El Ejido, nos ocupamos del expediente completo. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación del local, firmamos el certificado final y lo presentamos en la sede electrónica del Ayuntamiento con nuestra firma digital FNMT. Antes de que firmes el alquiler visitamos el local y comprobamos qué exige la normativa para tu actividad. Si el trámite es declaración responsable o licencia lo decidimos al estudiar tu caso, porque depende de la actividad. Presupuesto cerrado antes de empezar y respuesta en 24 h.",
+    "intro2": "Si buscas un ingeniero o técnico para la licencia de apertura en El Ejido, nos ocupamos de toda la parte técnica. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación del local y firmamos el certificado final. Antes de que firmes el alquiler visitamos el local y comprobamos qué exige la normativa para tu actividad. Si el trámite es declaración responsable o licencia lo decidimos al estudiar tu caso, porque depende de la actividad. Presupuesto cerrado antes de empezar y respuesta en 24 h.",
     "zonas": [
       {
         "zona": "Casco urbano",
@@ -55,7 +55,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Qué necesito para sacar la licencia de apertura en El Ejido?",
-        "a": "Depende de la actividad y del local. Normalmente hace falta documentación técnica firmada por un técnico competente, el cumplimiento del CTE, del REBT y, si procede, del RITE, y un certificado final tras la adecuación. Nosotros lo preparamos y lo presentamos en la sede electrónica del Ayuntamiento, y al estudiar tu caso te indicamos qué documentos corresponden."
+        "a": "Depende de la actividad y del local. Normalmente hace falta documentación técnica firmada por un técnico competente, el cumplimiento del CTE, del REBT y, si procede, del RITE, y un certificado final tras la adecuación. Nosotros preparamos y firmamos esa documentación técnica, y al estudiar tu caso te indicamos qué documentos corresponden."
       },
       {
         "q": "¿Mi negocio necesita declaración responsable o licencia de actividad en El Ejido?",
@@ -71,7 +71,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Quién se encarga de todo el expediente y cuánto tardáis en responder?",
-        "a": "Nos encargamos de todo: redactamos el proyecto, dirigimos la adecuación del local, firmamos el certificado final y presentamos el expediente con firma digital FNMT en la sede electrónica del Ayuntamiento. Respondemos en 24 h y fijamos un presupuesto cerrado antes de empezar, para que sepas qué vas a pagar."
+        "a": "Hacemos toda la parte técnica: redactamos el proyecto, dirigimos la adecuación del local y firmamos el certificado final con firma digital FNMT. Respondemos en 24 h y fijamos un presupuesto cerrado antes de empezar, para que sepas qué vas a pagar."
       }
     ],
     "keywordsExtra": [
@@ -88,7 +88,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "comarca": "Poniente Almeriense",
     "heroSub": "Técnico para la licencia de apertura en Roquetas de Mar: proyecto de actividad, dirección de la adecuación, certificado final y trámite en la sede electrónica del Ayuntamiento, para hostelería de costa, comercios y naves de polígono.",
     "intro1": "Roquetas de Mar es el municipio más poblado de la provincia después de la capital, con más de 111.000 habitantes, y combina dos motores: el turismo y la hostelería de costa, muy presentes en Aguadulce y en la Urbanización, y la agricultura intensiva bajo plástico con su industria auxiliar. A ello se añaden un comercio y unos servicios que atienden a población residente y visitante todo el año. Quien abre un bar, un restaurante, una tienda o un taller en Roquetas necesita una licencia de actividad adecuada al local, y un proyecto técnico que la respalde.",
-    "intro2": "Si buscas un ingeniero para la licencia de apertura en Roquetas de Mar, trabajamos en el municipio y nos desplazamos al local. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación, firmamos el certificado final y presentamos el expediente en la sede electrónica del Ayuntamiento con firma digital FNMT. En hostelería cuidamos de forma especial la ventilación, la seguridad y la normativa autonómica de calidad acústica. Decidimos si procede declaración responsable o licencia al estudiar tu caso. Presupuesto cerrado antes de empezar y respuesta en 24 h.",
+    "intro2": "Si buscas un ingeniero para la licencia de apertura en Roquetas de Mar, trabajamos en el municipio y nos desplazamos al local. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación y firmamos el certificado final. En hostelería cuidamos de forma especial la ventilación, la seguridad y la normativa autonómica de calidad acústica. Decidimos si procede declaración responsable o licencia al estudiar tu caso. Presupuesto cerrado antes de empezar y respuesta en 24 h.",
     "zonas": [
       {
         "zona": "Casco urbano",
@@ -118,7 +118,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Cómo se pide la licencia de apertura en Roquetas de Mar?",
-        "a": "Se presenta en la sede electrónica del Ayuntamiento con la documentación técnica de la actividad. Nosotros redactamos el proyecto, dirigimos la adecuación del local, firmamos el certificado final y hacemos la presentación con firma digital FNMT. Al estudiar tu caso te indicamos qué documentos corresponden y en qué orden conviene prepararlos."
+        "a": "Se presenta en la sede electrónica del Ayuntamiento con la documentación técnica de la actividad. Nosotros redactamos el proyecto, dirigimos la adecuación del local y firmamos el certificado final. Al estudiar tu caso te indicamos qué documentos corresponden y en qué orden conviene prepararlos."
       },
       {
         "q": "¿Cuánto tiempo antes debo contactar con un técnico si voy a abrir un bar o restaurante?",
@@ -130,7 +130,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Legalizáis naves e instalaciones en los polígonos de Roquetas de Mar?",
-        "a": "Legalizamos naves e instalaciones en los polígonos del municipio: redactamos la documentación técnica, comprobamos las instalaciones según el REBT y, si procede, el RITE, y tramitamos el expediente. También redactamos el proyecto de actividad de naves nuevas, con presupuesto cerrado antes de empezar a trabajar."
+        "a": "Legalizamos naves e instalaciones en los polígonos del municipio: redactamos la documentación técnica, comprobamos las instalaciones según el REBT y, si procede, el RITE, y firmamos los certificados. También redactamos el proyecto de actividad de naves nuevas, con presupuesto cerrado antes de empezar a trabajar."
       },
       {
         "q": "¿Qué datos necesitáis para darme un presupuesto?",
@@ -149,9 +149,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "vicar",
     "nombre": "Vícar",
     "comarca": "Poniente Almeriense",
-    "heroSub": "Ingeniero para la licencia de apertura en Vícar: proyecto de actividad, adecuación del local, certificado final y presentación en la sede electrónica del Ayuntamiento, para naves agrícolas, talleres, comercios y servicios.",
+    "heroSub": "Ingeniero para la licencia de apertura en Vícar: proyecto de actividad, dirección técnica de la adecuación y certificado final, para naves agrícolas, talleres, comercios y servicios.",
     "intro1": "Vícar, con más de 29.000 habitantes, es un municipio del Poniente Almeriense donde la agricultura intensiva bajo plástico y su industria auxiliar marcan el ritmo económico de la zona. Almacenes de manipulado, talleres, empresas de suministros y transporte conviven con el comercio y los servicios de núcleos como La Gangosa y Puebla de Vícar. Es un municipio de naves y de negocio muy práctico, donde muchas actividades se instalan en polígonos o en zonas agrícolas, y donde cada apertura o cambio de actividad exige su licencia, con la documentación técnica que la respalde.",
-    "intro2": "Si necesitas un ingeniero o técnico para la licencia de actividad en Vícar, trabajamos en el municipio y nos desplazamos al local o a la nave. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación, firmamos el certificado final y presentamos el expediente en la sede electrónica del Ayuntamiento con firma digital FNMT. Si el trámite es declaración responsable o licencia lo decidimos al estudiar tu caso. Firma un ingeniero técnico industrial colegiado desde 1983 y trabajamos con presupuesto cerrado antes de empezar y respuesta en 24 h.",
+    "intro2": "Si necesitas un ingeniero o técnico para la licencia de actividad en Vícar, trabajamos en el municipio y nos desplazamos al local o a la nave. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación y firmamos el certificado final. Si el trámite es declaración responsable o licencia lo decidimos al estudiar tu caso. Firma un ingeniero técnico industrial colegiado desde 1983 y trabajamos con presupuesto cerrado antes de empezar y respuesta en 24 h.",
     "zonas": [
       {
         "zona": "La Gangosa",
@@ -181,23 +181,23 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Qué necesito para la licencia de apertura de un local en Vícar?",
-        "a": "Depende de la actividad y del local. Normalmente hace falta documentación técnica firmada por un técnico competente, el cumplimiento del CTE, del REBT y, si procede, del RITE, y un certificado final tras la adecuación. Lo preparamos y presentamos en la sede electrónica del Ayuntamiento, y al estudiar tu caso te indicamos qué corresponde."
+        "a": "Depende de la actividad y del local. Normalmente hace falta documentación técnica firmada por un técnico competente, el cumplimiento del CTE, del REBT y, si procede, del RITE, y un certificado final tras la adecuación. Preparamos y firmamos esa documentación técnica, y al estudiar tu caso te indicamos qué corresponde."
       },
       {
         "q": "¿Hacéis el proyecto de actividad de una nave en un polígono de Vícar?",
-        "a": "Redactamos el proyecto o la documentación técnica de naves y talleres, y legalizamos naves e instalaciones en los polígonos del municipio. Visitamos la nave, revisamos las instalaciones y definimos qué documentación necesita. Después tramitamos el expediente, con presupuesto cerrado antes de empezar a trabajar y respuesta en 24 h."
+        "a": "Redactamos el proyecto o la documentación técnica de naves y talleres, y legalizamos naves e instalaciones en los polígonos del municipio. Visitamos la nave, revisamos las instalaciones y definimos qué documentación necesita. Después llevamos la dirección técnica, con presupuesto cerrado antes de empezar a trabajar y respuesta en 24 h."
       },
       {
         "q": "¿Se puede legalizar un almacén agrícola que ya está funcionando?",
-        "a": "Legalizamos instalaciones y naves ya existentes: comprobamos su estado, redactamos la documentación técnica y tramitamos la regularización. Cada caso depende de la actividad y de las instalaciones, así que lo estudiamos antes de fijar el alcance. Te damos un presupuesto cerrado antes de empezar, para que sepas el trabajo que implica."
+        "a": "Legalizamos instalaciones y naves ya existentes: comprobamos su estado, redactamos la documentación técnica y firmamos los certificados para regularizarlas. Cada caso depende de la actividad y de las instalaciones, así que lo estudiamos antes de fijar el alcance. Te damos un presupuesto cerrado antes de empezar, para que sepas el trabajo que implica."
       },
       {
         "q": "¿Cuándo debo contactar con el ingeniero si voy a alquilar un local en Vícar?",
         "a": "Antes de firmar el alquiler. Visitamos el local antes de que firmes, revisamos sus instalaciones y comprobamos qué exigiría la normativa para tu actividad. Así conoces la adecuación necesaria antes de comprometerte, y evitas pagar un alquiler por un local que no puedes abrir sin obras importantes."
       },
       {
-        "q": "¿Cómo presentáis el expediente ante el Ayuntamiento de Vícar?",
-        "a": "Lo presentamos por vía telemática en la sede electrónica del Ayuntamiento con nuestra firma digital FNMT, una vez redactado el proyecto, dirigida la adecuación del local y firmado el certificado final. Tú no tienes que desplazarte para el trámite técnico, y te mantenemos informado de cada paso del expediente."
+        "q": "¿Qué documentación técnica preparáis para abrir en Vícar?",
+        "a": "El proyecto de actividad o la memoria técnica, la dirección técnica de la adecuación del local y el certificado final, todo con firma digital FNMT. Visitamos nosotros el local y te mantenemos informado de cada paso del proyecto."
       }
     ],
     "keywordsExtra": [
@@ -212,9 +212,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "nijar",
     "nombre": "Níjar",
     "comarca": "Área Metropolitana de Almería",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Níjar para almacenes y manipulados hortofrutícolas, naves del polígono de San Isidro, comercios y talleres, restaurantes y alojamientos del Parque Natural de Cabo de Gata y talleres artesanos de la villa de Níjar.",
+    "heroSub": "Proyecto técnico y dirección técnica en Níjar para almacenes y manipulados hortofrutícolas, naves del polígono de San Isidro, comercios y talleres, restaurantes y alojamientos del Parque Natural de Cabo de Gata y talleres artesanos de la villa de Níjar.",
     "intro1": "Níjar es uno de los mayores municipios de Europa en producción hortofrutícola bajo invernadero: miles de hectáreas de tomate, calabacín, pepino y pimiento sostienen una intensa actividad de almacenes de manipulado, cooperativas y empresas auxiliares repartidas por el Campo de Níjar, Campohermoso y San Isidro. A esa base agrícola se suma un potente sector turístico ligado al Parque Natural de Cabo de Gata, con hostelería, restaurantes y alojamientos en San José, Las Negras o Agua Amarga, y la tradición artesana de la villa de Níjar, reconocida por sus jarapas, su cerámica y el esparto. Es un término municipal extenso y muy diverso donde cada mes se abren negocios de perfiles muy distintos.",
-    "intro2": "Para abrir cualquier local, nave o alojamiento en Níjar necesitas licencia municipal de actividad. Según el epígrafe, se resuelve por declaración responsable, con apertura inmediata, o como actividad calificada, con proyecto técnico y resolución expresa del ayuntamiento. Redactamos y firmamos el proyecto como ingeniero técnico industrial colegiado y lo presentamos a través de la Oficina Virtual y la sede electrónica del Ayuntamiento de Níjar, con seguimiento en las oficinas municipales de la villa de Níjar, Campohermoso o San Isidro hasta la resolución.",
+    "intro2": "Para abrir cualquier local, nave o alojamiento en Níjar necesitas licencia municipal de actividad. Según el epígrafe, se resuelve por declaración responsable, con apertura inmediata, o como actividad calificada, con proyecto técnico y resolución expresa del ayuntamiento. Redactamos y firmamos el proyecto como ingeniero técnico industrial colegiado, llevamos la dirección técnica de la adecuación y emitimos el certificado final, tanto en la villa de Níjar como en Campohermoso o San Isidro.",
     "zonas": [
       {
         "zona": "Villa de Níjar (casco histórico)",
@@ -244,10 +244,10 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Níjar?",
-        "a": "En la sede electrónica y la Oficina Virtual del Ayuntamiento de Níjar. Nos ocupamos de la presentación telemática y del seguimiento en las oficinas municipales de la villa de Níjar (Plaza de la Glorieta), Campohermoso y San Isidro hasta obtener la resolución."
+        "a": "En la sede electrónica y la Oficina Virtual del Ayuntamiento de Níjar. El Ayuntamiento atiende en las oficinas municipales de la villa de Níjar (Plaza de la Glorieta), Campohermoso y San Isidro. Nosotros redactamos el proyecto y firmamos la documentación técnica."
       },
       {
-        "q": "¿Cuál es la actividad más habitual que tramitáis en Níjar?",
+        "q": "¿Para qué actividades redactáis más proyectos en Níjar?",
         "a": "Los almacenes de manipulado y confección de hortalizas son la actividad más frecuente en el Campo de Níjar, Campohermoso y San Isidro. Al superar cierta superficie e instalaciones (cámaras, líneas de confección, carga de fuego) suelen ir por actividad calificada, con proyecto que justifica protección contra incendios, evacuación y saneamiento."
       },
       {
@@ -275,9 +275,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "huercal-overa",
     "nombre": "Huércal-Overa",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Huércal-Overa para tu licencia de actividad: comercios del centro comercial comarcal, bares y restaurantes, clínicas y consultas, talleres, naves del polígono y explotaciones agroganaderas de las pedanías.",
+    "heroSub": "Proyecto técnico y dirección técnica en Huércal-Overa para tu licencia de actividad: comercios del centro comercial comarcal, bares y restaurantes, clínicas y consultas, talleres, naves del polígono y explotaciones agroganaderas de las pedanías.",
     "intro1": "Huércal-Overa es la capital comercial y administrativa del Levante Almeriense y cabeza de su partido judicial, con cerca de 21.000 habitantes repartidos entre el casco urbano y casi cuarenta núcleos de población. Su economía se apoya en un potente sector servicios (el Hospital La Inmaculada, los juzgados y las oficinas comarcales atraen a población de toda la comarca), en un comercio que ejerce de referencia para los pueblos del bajo Almanzora y en un tejido agroganadero de peso: almendro, cítricos, olivar y una destacada ganadería porcina. A ello se suman la construcción, la transformación de piedra y mármol y los servicios logísticos junto a la autovía. Ese dinamismo genera aperturas constantes de comercios, hostelería, clínicas, talleres y naves.",
-    "intro2": "A la hora de abrir, la tramitación depende del tipo de negocio: la mayoría de comercios y oficinas se ponen en marcha con una declaración responsable de inicio de actividad, mientras que las actividades calificadas (hostelería con cocina, talleres, industrias o naves con incidencia ambiental) requieren proyecto técnico y calificación ambiental. En Abaco Ingeniería redactamos el proyecto, el certificado técnico y toda la documentación exigida, y lo presentamos de forma telemática en la sede electrónica del Ayuntamiento de Huércal-Overa, con desplazamiento presencial al local cuando hace falta.",
+    "intro2": "A la hora de abrir, la tramitación depende del tipo de negocio: la mayoría de comercios y oficinas se ponen en marcha con una declaración responsable de inicio de actividad, mientras que las actividades calificadas (hostelería con cocina, talleres, industrias o naves con incidencia ambiental) requieren proyecto técnico y calificación ambiental. En Abaco Ingeniería redactamos el proyecto, el certificado técnico y la documentación técnica exigida, con desplazamiento presencial al local cuando hace falta.",
     "zonas": [
       {
         "zona": "Casco urbano y centro comercial (Avenida Guillermo Reina, Calle Ancha, entorno del mercado)",
@@ -307,11 +307,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Es lo mismo la licencia de apertura que la licencia de actividad en Huércal-Overa?",
-        "a": "Sí, son la misma autorización municipal: los ayuntamientos usan ambos nombres indistintamente. Para pedirla redactamos el proyecto técnico o la memoria técnica, según sea una actividad inocua o calificada, y tramitamos el expediente ante el Ayuntamiento de Huércal-Overa."
+        "a": "Sí, son la misma autorización municipal: los ayuntamientos usan ambos nombres indistintamente. Para pedirla redactamos el proyecto técnico o la memoria técnica, según sea una actividad inocua o calificada, y llevamos la dirección técnica de la adecuación."
       },
       {
         "q": "¿Dónde se tramita la licencia de actividad en Huércal-Overa?",
-        "a": "Se presenta ante el Ayuntamiento de Huércal-Overa, en la Avenida Guillermo Reina 7, o de forma telemática en su sede electrónica. Nosotros redactamos toda la documentación técnica, la presentamos por ti, gestionamos el pago de tasas y hacemos el seguimiento del expediente hasta el alta de la actividad."
+        "a": "Se presenta ante el Ayuntamiento de Huércal-Overa, en la Avenida Guillermo Reina 7, o de forma telemática en su sede electrónica. Nosotros redactamos toda la documentación técnica, llevamos la dirección técnica de la adecuación y firmamos el certificado final."
       },
       {
         "q": "¿Qué necesito para abrir un comercio en el centro de Huércal-Overa?",
@@ -327,7 +327,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Cómo legalizo una nave ganadera o una explotación porcina en Huércal-Overa?",
-        "a": "Las explotaciones ganaderas, muy presentes en las diputaciones agrícolas del municipio, son actividades calificadas: necesitan proyecto técnico, calificación ambiental y, según el tamaño, autorización sectorial de ganadería. Redactamos el proyecto, tramitamos la calificación y coordinamos los informes entre el Ayuntamiento y la Junta de Andalucía."
+        "a": "Las explotaciones ganaderas, muy presentes en las diputaciones agrícolas del municipio, son actividades calificadas: necesitan proyecto técnico, calificación ambiental y, según el tamaño, autorización sectorial de ganadería. Redactamos el proyecto y el análisis ambiental, y llevamos la dirección técnica de la obra."
       }
     ],
     "keywordsExtra": [
@@ -342,9 +342,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "adra",
     "nombre": "Adra",
     "comarca": "Poniente Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Adra para abrir tu negocio: comercios y hostelería del centro, pescaderías y bares junto al puerto, chiringuitos de playa, naves en el polígono de La Azucarera y almacenes hortícolas de las pedanías. Redactamos el proyecto y lo presentamos por sede electrónica.",
+    "heroSub": "Proyecto técnico y dirección técnica en Adra para abrir tu negocio: comercios y hostelería del centro, pescaderías y bares junto al puerto, chiringuitos de playa, naves en el polígono de La Azucarera y almacenes hortícolas de las pedanías. Redactamos el proyecto y llevamos la dirección técnica.",
     "intro1": "Adra es una de las poblaciones más antiguas de la costa del Poniente almeriense y hoy vive de tres motores muy definidos. La agricultura intensiva bajo plástico es su principal fuente de empleo y riqueza: forma parte del Campo de Dalías y su vega concentra invernaderos, comercializadoras y almacenes de manipulado hortícola orientados a la exportación. A ello se suma un puerto pesquero histórico, con una de las flotas más activas del litoral andaluz y su propia lonja, y un comercio urbano vivo heredero de una tradición conservera y azucarera. Este tejido genera una demanda constante de licencias para almacenes agrícolas, pescaderías, locales comerciales, hostelería y naves industriales.",
-    "intro2": "A la hora de abrir, la clave está en distinguir entre la declaración responsable, que permite iniciar la actividad de forma prácticamente inmediata para los usos inocuos como una tienda o una oficina, y la actividad calificada, que exige proyecto técnico y un periodo de tramitación y calificación ambiental más largo. En Abaco Ingeniería redactamos el proyecto adaptado a tu local y lo presentamos telemáticamente a través de la sede electrónica del Ayuntamiento de Adra, encargándonos del seguimiento del expediente hasta la resolución.",
+    "intro2": "A la hora de abrir, la clave está en distinguir entre la declaración responsable, que permite iniciar la actividad de forma prácticamente inmediata para los usos inocuos como una tienda o una oficina, y la actividad calificada, que exige proyecto técnico y un periodo de tramitación y calificación ambiental más largo. En Abaco Ingeniería redactamos el proyecto adaptado a tu local, llevamos la dirección técnica de la adecuación y firmamos el certificado final.",
     "zonas": [
       {
         "zona": "Casco urbano y centro comercial",
@@ -374,7 +374,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Adra?",
-        "a": "La tramitación se realiza en el Ayuntamiento de Adra, en la Plaza Puerta del Mar, y de forma telemática a través de su sede electrónica (adra.sedelectronica.es). En Abaco Ingeniería preparamos toda la documentación técnica y presentamos el expediente por vía electrónica, evitándote desplazamientos y colas en ventanilla."
+        "a": "La tramitación se realiza en el Ayuntamiento de Adra, en la Plaza Puerta del Mar, y de forma telemática a través de su sede electrónica (adra.sedelectronica.es). En Abaco Ingeniería preparamos toda la documentación técnica y te la entregamos firmada digitalmente."
       },
       {
         "q": "Quiero abrir un almacén o comercializadora de productos hortícolas, ¿qué licencia necesito?",
@@ -390,7 +390,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Puedo abrir un bar, una pescadería o un chiringuito junto al puerto o las playas de Adra?",
-        "a": "Sí. La hostelería marinera, las pescaderías y los chiringuitos de temporada son negocios muy propios de Adra por su tradición pesquera y su litoral. Estas actividades son calificadas y requieren proyecto técnico con medidas contra ruidos, humos y de seguridad alimentaria. Si el establecimiento se ubica en dominio público marítimo-terrestre, además tramitamos la autorización costera correspondiente."
+        "a": "Sí. La hostelería marinera, las pescaderías y los chiringuitos de temporada son negocios muy propios de Adra por su tradición pesquera y su litoral. Estas actividades son calificadas y requieren proyecto técnico con medidas contra ruidos, humos y de seguridad alimentaria. Si el establecimiento se ubica en dominio público marítimo-terrestre, además preparamos la documentación técnica para la autorización costera correspondiente."
       }
     ],
     "keywordsExtra": [
@@ -405,9 +405,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "berja",
     "nombre": "Berja",
     "comarca": "Alpujarra Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Berja para almacenes hortofrutícolas y de manipulado, cooperativas, comercios, bares y restaurantes, talleres y naves agrícolas de la vega y las barriadas.",
+    "heroSub": "Proyecto técnico y dirección técnica en Berja para almacenes hortofrutícolas y de manipulado, cooperativas, comercios, bares y restaurantes, talleres y naves agrícolas de la vega y las barriadas.",
     "intro1": "Berja es la localidad de mayor peso de la Alpujarra almeriense y ejerce de cabecera comercial de su comarca, la puerta natural entre el Poniente y la montaña. Tras el declive de las minas de plomo de la Sierra de Gádor y del histórico parral de uva de mesa de la variedad Ohanes, su economía gira hoy en torno a la agricultura intensiva bajo plástico: el pimiento es el cultivo dominante, con cientos de hectáreas de invernadero, junto al almendro y otros hortícolas. Con más de mil explotaciones agrarias y cerca de dos mil establecimientos, la demanda de licencias para almacenes de manipulado, cooperativas, comercios y hostelería es constante.",
-    "intro2": "El Ayuntamiento de Berja diferencia las actividades inocuas, que se resuelven por declaración responsable con apertura prácticamente inmediata, de las actividades calificadas, con mayor carga documental y controles ambientales. La presentación se realiza en la sede electrónica municipal, integrada en la plataforma provincial de la Diputación de Almería. Nosotros redactamos el proyecto técnico ajustado a cada régimen, reunimos la documentación exigida y lo presentamos telemáticamente con certificado digital, además de desplazarnos al local para tomar datos.",
+    "intro2": "El Ayuntamiento de Berja diferencia las actividades inocuas, que se resuelven por declaración responsable con apertura prácticamente inmediata, de las actividades calificadas, con mayor carga documental y controles ambientales. La presentación se realiza en la sede electrónica municipal, integrada en la plataforma provincial de la Diputación de Almería. Nosotros redactamos el proyecto técnico ajustado a cada régimen, llevamos la dirección técnica y firmamos el certificado final, además de desplazarnos al local para tomar datos.",
     "zonas": [
       {
         "zona": "Casco urbano de Berja",
@@ -437,10 +437,10 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Berja?",
-        "a": "En la sede electrónica del Ayuntamiento de Berja (Plaza de la Constitución, 1), integrada en la plataforma de la Diputación de Almería. Nos ocupamos de la presentación telemática y del seguimiento del expediente hasta la resolución."
+        "a": "En la sede electrónica del Ayuntamiento de Berja (Plaza de la Constitución, 1), integrada en la plataforma de la Diputación de Almería. Nosotros redactamos y firmamos la documentación técnica."
       },
       {
-        "q": "¿Tramitáis almacenes hortofrutícolas y de manipulado de pimiento?",
+        "q": "¿Hacéis proyectos de almacenes hortofrutícolas y de manipulado de pimiento?",
         "a": "Sí, es la actividad más habitual en Berja. Redactamos el proyecto técnico con justificación de las líneas de confección, cámaras de frío, protección contra incendios y evacuación, tanto para naves nuevas como para legalizar almacenes ya en funcionamiento."
       },
       {
@@ -449,11 +449,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Qué ocurre si compro un local o almacén con actividad previa?",
-        "a": "Gestionamos el cambio de titularidad. Si la actividad se mantiene y las instalaciones no se modifican, el trámite es ágil; si cambia el uso o se reforma el local, redactamos un proyecto nuevo adaptado a la normativa vigente."
+        "a": "Preparamos la documentación técnica del cambio de titularidad. Si la actividad se mantiene y las instalaciones no se modifican, el trámite es ágil; si cambia el uso o se reforma el local, redactamos un proyecto nuevo adaptado a la normativa vigente."
       },
       {
-        "q": "¿Tramitáis restaurantes y alojamientos rurales en Castala y la Sierra de Gádor?",
-        "a": "Sí. El entorno de Castala concentra hostelería y turismo rural. Tramitamos licencias de bares, restaurantes, casas rurales y alojamientos, con las particularidades de salida de humos, aforo, accesibilidad y aislamiento acústico que exige cada caso."
+        "q": "¿Hacéis proyectos de restaurantes y alojamientos rurales en Castala y la Sierra de Gádor?",
+        "a": "Sí. El entorno de Castala concentra hostelería y turismo rural. Redactamos proyectos de bares, restaurantes, casas rurales y alojamientos, con las particularidades de salida de humos, aforo, accesibilidad y aislamiento acústico que exige cada caso."
       }
     ],
     "keywordsExtra": [
@@ -468,9 +468,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "vera",
     "nombre": "Vera",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Vera para tu licencia de actividad: restaurantes y chiringuitos de Vera Playa, comercios y oficinas del casco urbano, apartamentos turísticos, naves y talleres del corredor industrial y locales de hostelería.",
+    "heroSub": "Proyecto técnico y dirección técnica en Vera para tu licencia de actividad: restaurantes y chiringuitos de Vera Playa, comercios y oficinas del casco urbano, apartamentos turísticos, naves y talleres del corredor industrial y locales de hostelería.",
     "intro1": "Vera es el gran núcleo comercial y turístico del Levante Almeriense, con más de 20.000 habitantes y una notable presencia de residentes extranjeros. Su economía combina el comercio tradicional (el mercadillo de los sábados sigue atrayendo compradores de toda la comarca), el turismo de sol y playa a lo largo de sus casi cinco kilómetros de litoral y, de forma singular, el turismo naturista de Vera Playa, pionero en España. A ello se suman una restauración muy activa, los apartamentos turísticos, la agricultura de cítricos y hortalizas y un tejido de talleres, almacenes y comercio de proximidad. Este dinamismo genera en Vera una demanda constante de licencias de apertura y actividad.",
-    "intro2": "Cada apertura en Vera sigue uno de dos caminos. Las actividades inocuas (pequeño comercio, oficinas y muchos servicios) arrancan mediante declaración responsable, de efecto prácticamente inmediato. Las actividades calificadas (hostelería con cocina, talleres, industrias o locales con afección ambiental) exigen proyecto técnico y un procedimiento más largo. En Abaco Ingeniería redactamos el proyecto y la documentación técnica y la presentamos por vía telemática en la sede electrónica del Ayuntamiento de Vera, con desplazamiento presencial al local cuando el trámite lo requiere.",
+    "intro2": "Cada apertura en Vera sigue uno de dos caminos. Las actividades inocuas (pequeño comercio, oficinas y muchos servicios) arrancan mediante declaración responsable, de efecto prácticamente inmediato. Las actividades calificadas (hostelería con cocina, talleres, industrias o locales con afección ambiental) exigen proyecto técnico y un procedimiento más largo. En Abaco Ingeniería redactamos el proyecto y la documentación técnica y llevamos la dirección técnica, con desplazamiento presencial al local.",
     "zonas": [
       {
         "zona": "Casco urbano y Plaza Mayor",
@@ -500,7 +500,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Vera?",
-        "a": "La tramitación se realiza ante el Ayuntamiento de Vera, a través de su sede electrónica (vera.sedelectronica.es) y del departamento de Urbanismo. En Abaco Ingeniería preparamos el proyecto y toda la documentación y la presentamos telemáticamente por usted, evitándole desplazamientos y colas."
+        "a": "La tramitación se realiza ante el Ayuntamiento de Vera, a través de su sede electrónica (vera.sedelectronica.es) y del departamento de Urbanismo. En Abaco Ingeniería preparamos el proyecto y toda la documentación técnica, firmada digitalmente."
       },
       {
         "q": "¿Qué tipo de negocio se abre con más frecuencia en Vera?",
@@ -516,7 +516,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Qué necesito para abrir un restaurante o chiringuito en Vera Playa?",
-        "a": "Al tratarse de una actividad calificada con cocina y afluencia de público, se requiere proyecto técnico de actividad, cumplimiento de condiciones de higiene, ventilación, insonorización y accesibilidad, y en zona de dominio público marítimo-terrestre pueden intervenir autorizaciones adicionales. Redactamos el proyecto y coordinamos toda la tramitación ante el Ayuntamiento de Vera."
+        "a": "Al tratarse de una actividad calificada con cocina y afluencia de público, se requiere proyecto técnico de actividad, cumplimiento de condiciones de higiene, ventilación, insonorización y accesibilidad, y en zona de dominio público marítimo-terrestre pueden intervenir autorizaciones adicionales. Redactamos el proyecto y llevamos la dirección técnica de la adecuación."
       }
     ],
     "keywordsExtra": [
@@ -531,9 +531,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "mojacar",
     "nombre": "Mojácar",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Mojácar para chiringuitos, restaurantes y bares del Paseo del Mediterráneo, hoteles y apartamentos turísticos, comercio del casco histórico y locales de primera línea de playa.",
+    "heroSub": "Proyecto técnico y dirección técnica en Mojácar para chiringuitos, restaurantes y bares del Paseo del Mediterráneo, hoteles y apartamentos turísticos, comercio del casco histórico y locales de primera línea de playa.",
     "intro1": "Mojácar vive del turismo desde hace más de medio siglo y es uno de los destinos pioneros de la costa almeriense. Con algo más de 7.500 vecinos empadronados y más de 18.000 plazas turísticas, es el único municipio de la provincia con más camas para visitantes que habitantes. El modelo es sobre todo hotelero, complementado con camping, alojamiento rural y vivienda vacacional, y el turismo sostiene en torno a 1.340 empleos directos. Esa intensidad genera una rotación constante de aperturas: chiringuitos, restaurantes, bares, heladerías, comercio de temporada y apartamentos turísticos que abren, cambian de manos o se reforman cada temporada.",
-    "intro2": "En Mojácar cada apertura sigue uno de dos caminos. Las actividades inocuas se resuelven con declaración responsable y permiten abrir de inmediato; las calificadas, con más aforo, cocina o incidencia acústica y ambiental, requieren proyecto técnico y un plazo municipal mayor. Todo se presenta en la sede electrónica del Ayuntamiento de Mojácar y en la oficina virtual de tramitación de la Diputación de Almería con certificado digital o Cl@ve. Nosotros redactamos el proyecto, visitamos el local y presentamos el expediente telemáticamente por ti.",
+    "intro2": "En Mojácar cada apertura sigue uno de dos caminos. Las actividades inocuas se resuelven con declaración responsable y permiten abrir de inmediato; las calificadas, con más aforo, cocina o incidencia acústica y ambiental, requieren proyecto técnico y un plazo municipal mayor. Todo se presenta en la sede electrónica del Ayuntamiento de Mojácar y en la oficina virtual de tramitación de la Diputación de Almería con certificado digital o Cl@ve. Nosotros visitamos el local, redactamos el proyecto y llevamos la dirección técnica.",
     "zonas": [
       {
         "zona": "Mojácar Pueblo (casco histórico)",
@@ -563,7 +563,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Mojácar?",
-        "a": "En la sede electrónica del Ayuntamiento de Mojácar y en la oficina virtual de tramitación de la Diputación de Almería, con certificado digital o Cl@ve. El registro presencial está en la Plaza del Ayuntamiento, 1. La presentación es telemática y nos encargamos nosotros con tu autorización."
+        "a": "En la sede electrónica del Ayuntamiento de Mojácar y en la oficina virtual de tramitación de la Diputación de Almería, con certificado digital o Cl@ve. El registro presencial está en la Plaza del Ayuntamiento, 1. La presentación es telemática. Nosotros redactamos y firmamos la documentación técnica."
       },
       {
         "q": "¿Qué actividades son las más habituales en Mojácar?",
@@ -594,9 +594,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "cuevas-del-almanzora",
     "nombre": "Cuevas del Almanzora",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Cuevas del Almanzora para locales comerciales, bares y restaurantes de la costa, almacenes agrícolas, naves del polígono Los Pocicos y alojamientos turísticos.",
+    "heroSub": "Proyecto técnico y dirección técnica en Cuevas del Almanzora para locales comerciales, bares y restaurantes de la costa, almacenes agrícolas, naves del polígono Los Pocicos y alojamientos turísticos.",
     "intro1": "Cuevas del Almanzora es uno de los municipios más extensos de la provincia de Almería y combina un interior agrícola de regadío con catorce kilómetros de costa. La agricultura sigue siendo el motor económico: cítricos y naranjos, cultivos hortícolas, olivar y almendro que se benefician del agua del embalse del Almanzora, con numerosos almacenes de manipulado, cooperativas y agroindustria repartidos por Guazamara, El Largo y El Alhanchete. En paralelo, el litoral de Villaricos, Palomares y Pozo del Esparto, junto al complejo residencial y de golf de Desert Springs, ha impulsado la hostelería, el comercio y los servicios. Todo ello genera una demanda constante de licencias de actividad para nuevos negocios.",
-    "intro2": "La tramitación depende del tipo de negocio. Muchas actividades comerciales y de servicios de bajo impacto se ponen en marcha mediante declaración responsable, mientras que las actividades calificadas (bares, restaurantes, talleres, naves industriales o almacenes agrícolas) exigen proyecto técnico, calificación ambiental y un plazo de resolución más largo. En Abaco Ingeniería redactamos el proyecto, la memoria y la documentación técnica, y lo presentamos telemáticamente en la sede electrónica del Ayuntamiento de Cuevas del Almanzora, con desplazamiento presencial al local siempre que sea necesario.",
+    "intro2": "La tramitación depende del tipo de negocio. Muchas actividades comerciales y de servicios de bajo impacto se ponen en marcha mediante declaración responsable, mientras que las actividades calificadas (bares, restaurantes, talleres, naves industriales o almacenes agrícolas) exigen proyecto técnico, calificación ambiental y un plazo de resolución más largo. En Abaco Ingeniería redactamos el proyecto, la memoria y la documentación técnica, y llevamos la dirección técnica, con desplazamiento presencial al local siempre que sea necesario.",
     "zonas": [
       {
         "zona": "Casco urbano de Cuevas del Almanzora",
@@ -626,11 +626,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Cuevas del Almanzora?",
-        "a": "Se tramita en el Ayuntamiento de Cuevas del Almanzora a través de su sede electrónica (sede.cuevasdelalmanzora.es). Nosotros preparamos toda la documentación técnica y la presentamos telemáticamente por usted; el ayuntamiento atiende además consultas en el correo pac@cuevasdelalmanzora.es."
+        "a": "Se tramita en el Ayuntamiento de Cuevas del Almanzora a través de su sede electrónica (sede.cuevasdelalmanzora.es). Nosotros preparamos toda la documentación técnica; el ayuntamiento atiende consultas en el correo pac@cuevasdelalmanzora.es."
       },
       {
         "q": "Quiero abrir un bar o un chiringuito en Villaricos o Palomares, ¿qué necesito?",
-        "a": "La hostelería es actividad calificada: requiere proyecto técnico con estudio de ruido, ventilación y protección contra incendios, además de la calificación ambiental. Redactamos el proyecto y, si el local ya cumple, gestionamos la puesta en marcha; en la costa conviene anticiparse a la temporada de verano para tener todo en regla."
+        "a": "La hostelería es actividad calificada: requiere proyecto técnico con estudio de ruido, ventilación y protección contra incendios, además de la calificación ambiental. Redactamos el proyecto y, si el local ya cumple, firmamos el certificado para la puesta en marcha; en la costa conviene anticiparse a la temporada de verano para tener todo en regla."
       },
       {
         "q": "¿Cuánto tarda en concederse la licencia?",
@@ -642,7 +642,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "Necesito legalizar un almacén agrícola o una nave en el polígono Los Pocicos, ¿cómo se hace?",
-        "a": "Estos usos suelen exigir proyecto de actividad e instalaciones (electricidad, cámaras de frío, prevención de incendios) y, según el caso, calificación ambiental. Nos desplazamos a la nave, redactamos el proyecto adaptado al manipulado o almacenamiento previsto y presentamos el expediente completo ante el ayuntamiento."
+        "a": "Estos usos suelen exigir proyecto de actividad e instalaciones (electricidad, cámaras de frío, prevención de incendios) y, según el caso, calificación ambiental. Nos desplazamos a la nave, redactamos el proyecto adaptado al manipulado o almacenamiento previsto y llevamos la dirección técnica."
       }
     ],
     "keywordsExtra": [
@@ -657,9 +657,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "huercal-de-almeria",
     "nombre": "Huércal de Almería",
     "comarca": "Área Metropolitana de Almería",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Huércal de Almería para naves de los polígonos San Rafael, La Cepa, Venta Alegre, San Silvestre y Alfa, medianas superficies, comercios de proximidad, talleres, almacenes logísticos y hostelería.",
+    "heroSub": "Proyecto técnico y dirección técnica en Huércal de Almería para naves de los polígonos San Rafael, La Cepa, Venta Alegre, San Silvestre y Alfa, medianas superficies, comercios de proximidad, talleres, almacenes logísticos y hostelería.",
     "intro1": "Huércal de Almería es uno de los municipios más dinámicos del área metropolitana de la capital, a solo siete kilómetros de Almería y con cerca de 18.600 habitantes tras un crecimiento demográfico superior al 12 por ciento en la última década. Su posición estratégica junto a la A-7 y la antigua N-340a lo ha convertido en un gran polo industrial, logístico y comercial: los polígonos San Rafael, La Cepa, Venta Alegre, San Silvestre y Alfa concentran naves de almacenamiento, transporte, comercio mayorista, talleres y concesionarios, mientras que el parque comercial de la avenida Emilio Peña y la calle Rosita reúne medianas superficies y restauración. Todo ello genera una demanda constante de licencias de actividad y apertura.",
-    "intro2": "Cada apertura en Huércal de Almería sigue un camino distinto según su impacto. Las actividades inocuas se resuelven mediante declaración responsable, de efecto prácticamente inmediato, mientras que las calificadas, con incidencia ambiental, sanitaria o de seguridad, exigen proyecto técnico y calificación previa. En Abaco Ingeniería redactamos el proyecto, memorias y certificados, y los presentamos telemáticamente en la sede electrónica del Ayuntamiento de Huércal de Almería, con desplazamiento presencial al local para tomar mediciones y comprobar el cumplimiento normativo.",
+    "intro2": "Cada apertura en Huércal de Almería sigue un camino distinto según su impacto. Las actividades inocuas se resuelven mediante declaración responsable, de efecto prácticamente inmediato, mientras que las calificadas, con incidencia ambiental, sanitaria o de seguridad, exigen proyecto técnico y calificación previa. En Abaco Ingeniería redactamos el proyecto, las memorias y los certificados, y llevamos la dirección técnica, con desplazamiento presencial al local para tomar mediciones y comprobar el cumplimiento normativo.",
     "zonas": [
       {
         "zona": "Casco urbano",
@@ -689,7 +689,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "Dónde se tramita la licencia de actividad en Huércal de Almería?",
-        "a": "La tramitación se realiza ante el Ayuntamiento de Huércal de Almería, en la Plaza de las Mascaranas, a través de su sede electrónica. Nosotros preparamos toda la documentación técnica y la presentamos telemáticamente por usted, evitándole desplazamientos y colas."
+        "a": "La tramitación se realiza ante el Ayuntamiento de Huércal de Almería, en la Plaza de las Mascaranas, a través de su sede electrónica. Nosotros preparamos toda la documentación técnica, firmada digitalmente."
       },
       {
         "q": "Voy a abrir una nave de almacenamiento o logística en el polígono San Rafael. Qué necesito?",
@@ -701,7 +701,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "Voy a traspasar un local que ya tenía licencia. Tengo que empezar de cero?",
-        "a": "No. Si la actividad no cambia, basta con una comunicación previa de cambio de titularidad ante el Ayuntamiento de Huércal de Almería. Comprobamos que la licencia anterior esté vigente y en regla y tramitamos el traspaso; solo si modifica la actividad o hace obras haría falta una nueva licencia."
+        "a": "No. Si la actividad no cambia, basta con una comunicación previa de cambio de titularidad ante el Ayuntamiento de Huércal de Almería. Comprobamos que la licencia anterior esté vigente y en regla y preparamos la documentación técnica del traspaso; solo si modifica la actividad o hace obras haría falta una nueva licencia."
       },
       {
         "q": "Quiero abrir un bar o restaurante con terraza en Huércal de Almería. Qué licencias necesito?",
@@ -720,9 +720,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "macael",
     "nombre": "Macael",
     "comarca": "Valle del Almanzora",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Macael para naves de elaboración de mármol, talleres de corte y pulido, showrooms de piedra natural, industria auxiliar y comercios u hostelería del casco urbano.",
+    "heroSub": "Proyecto técnico y dirección técnica en Macael para naves de elaboración de mármol, talleres de corte y pulido, showrooms de piedra natural, industria auxiliar y comercios u hostelería del casco urbano.",
     "intro1": "Macael es la capital del mármol de España y el corazón industrial del Valle del Almanzora, al pie de la Sierra de los Filabres. Sus canteras, en explotación desde hace más de veinticinco siglos, atesoran uno de los mayores yacimientos de roca ornamental del mundo, con el reconocido Blanco Macael como producto estrella. Alrededor de la extracción se ha consolidado un potente tejido de naves de elaboración, talleres de corte y pulido, showrooms de piedra natural e industria auxiliar. Esa actividad, sumada al comercio y la hostelería que abastecen a la población, genera una demanda constante de licencias de actividad para poner en marcha o legalizar cada instalación.",
-    "intro2": "No todas las aperturas se tramitan igual. Un pequeño comercio u oficina suele resolverse por declaración responsable, con inicio prácticamente inmediato, mientras que una nave de elaboración de mármol, un taller o una industria auxiliar es actividad calificada y exige proyecto técnico y, con frecuencia, calificación ambiental. En Abaco Ingeniería redactamos el proyecto, lo firmamos como ingeniero técnico industrial colegiado y lo presentamos telemáticamente en la sede electrónica del Ayuntamiento de Macael.",
+    "intro2": "No todas las aperturas se tramitan igual. Un pequeño comercio u oficina suele resolverse por declaración responsable, con inicio prácticamente inmediato, mientras que una nave de elaboración de mármol, un taller o una industria auxiliar es actividad calificada y exige proyecto técnico y, con frecuencia, calificación ambiental. En Abaco Ingeniería redactamos el proyecto, lo firmamos como ingeniero técnico industrial colegiado y llevamos la dirección técnica de la adecuación.",
     "zonas": [
       {
         "zona": "Casco urbano de Macael",
@@ -752,11 +752,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Macael?",
-        "a": "La tramitación se realiza en el Ayuntamiento de Macael, en la Avenida Paco Cosentino, 33. La presentación es telemática, a través de la Oficina Virtual y la sede electrónica municipal, con certificado digital o Cl@ve. Nosotros preparamos toda la documentación y la registramos por usted."
+        "a": "La tramitación se realiza en el Ayuntamiento de Macael, en la Avenida Paco Cosentino, 33. La presentación es telemática, a través de la Oficina Virtual y la sede electrónica municipal, con certificado digital o Cl@ve. Nosotros preparamos y firmamos toda la documentación técnica."
       },
       {
         "q": "¿Qué necesito para abrir una nave de elaboración de mármol en Macael?",
-        "a": "Al tratarse de una industria con corte, pulido, generación de polvo, ruido y vertidos de agua, es una actividad calificada. Requiere proyecto técnico de actividad firmado por ingeniero, en la mayoría de casos calificación ambiental, y justificación de protección contra incendios, insonorización y gestión de residuos y aguas. Lo redactamos y tramitamos completo."
+        "a": "Al tratarse de una industria con corte, pulido, generación de polvo, ruido y vertidos de agua, es una actividad calificada. Requiere proyecto técnico de actividad firmado por ingeniero, en la mayoría de casos calificación ambiental, y justificación de protección contra incendios, insonorización y gestión de residuos y aguas. Lo redactamos completo y llevamos la dirección técnica."
       },
       {
         "q": "¿Cuánto tarda en concederse la licencia?",
@@ -764,11 +764,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Puedo cambiar la titularidad de un local o nave que ya tenía licencia?",
-        "a": "Sí. El cambio de titularidad se tramita mediante declaración responsable siempre que la actividad no varíe y las instalaciones se mantengan. Revisamos que la licencia anterior esté vigente y en regla y gestionamos el traspaso ante el Ayuntamiento de Macael."
+        "a": "Sí. El cambio de titularidad se tramita mediante declaración responsable siempre que la actividad no varíe y las instalaciones se mantengan. Revisamos que la licencia anterior esté vigente y en regla y preparamos la documentación técnica del traspaso."
       },
       {
         "q": "¿Una cantera o una planta de tratamiento de mármol necesita licencia ambiental?",
-        "a": "Sí. Las explotaciones extractivas y muchas plantas de machaqueo, micronizado o tratamiento de la Sierra de los Filabres están sometidas a instrumentos de prevención ambiental, como la calificación o la autorización ambiental, además de la licencia de actividad. Le indicamos el procedimiento que corresponde a su caso y lo tramitamos."
+        "a": "Sí. Las explotaciones extractivas y muchas plantas de machaqueo, micronizado o tratamiento de la Sierra de los Filabres están sometidas a instrumentos de prevención ambiental, como la calificación o la autorización ambiental, además de la licencia de actividad. Le indicamos el procedimiento que corresponde a su caso y preparamos la documentación técnica."
       }
     ],
     "keywordsExtra": [
@@ -783,9 +783,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "albox",
     "nombre": "Albox",
     "comarca": "Valle del Almanzora",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Albox para tiendas de muebles y decoración, comercio, hostelería, talleres y naves de elaboración de mármol del Valle del Almanzora.",
+    "heroSub": "Proyecto técnico y dirección técnica en Albox para tiendas de muebles y decoración, comercio, hostelería, talleres y naves de elaboración de mármol del Valle del Almanzora.",
     "intro1": "Albox es la capital comercial del Valle del Almanzora: su casco urbano concentra el comercio que abastece a toda la comarca, con una densidad de tiendas de muebles, decoración y colchonerías poco habitual para su tamaño, junto a moda, electrodomésticos, concesionarios y grandes superficies como Mercadona, Lidl y Dia. El mercadillo de los martes, en la Calle Ramón y Cajal, es uno de los mayores de la provincia y atrae a compradores de toda la zona y a una notable comunidad residente extranjera, cercana al 27 por ciento de la población. A ese comercio se suma la extracción y elaboración de travertino amarillo en las canteras de Los Marcelinos y una actividad hostelera y de servicios en crecimiento. Todo ello genera una demanda constante de aperturas de locales y naves.",
-    "intro2": "Cada apertura sigue uno de dos caminos. Las actividades inocuas, la mayoría del comercio y muchos servicios, se resuelven con declaración responsable y comunicación previa, con apertura prácticamente inmediata. Las actividades calificadas, como la hostelería con cocina, los talleres o las naves de elaboración de piedra, exigen proyecto técnico y calificación ambiental antes de abrir. Redactamos el proyecto de actividad, lo firmamos como ingeniero técnico industrial colegiado y lo presentamos de forma telemática en la sede electrónica del Ayuntamiento de Albox, en albox.sedelectronica.es, acompañándote durante todo el trámite.",
+    "intro2": "Cada apertura sigue uno de dos caminos. Las actividades inocuas, la mayoría del comercio y muchos servicios, se resuelven con declaración responsable y comunicación previa, con apertura prácticamente inmediata. Las actividades calificadas, como la hostelería con cocina, los talleres o las naves de elaboración de piedra, exigen proyecto técnico y calificación ambiental antes de abrir. Redactamos el proyecto de actividad, lo firmamos como ingeniero técnico industrial colegiado y llevamos la dirección técnica de la adecuación hasta el certificado final.",
     "zonas": [
       {
         "zona": "Casco urbano y Avenida América",
@@ -815,7 +815,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Albox?",
-        "a": "En el Ayuntamiento de Albox, con sede en la Plaza San Vicente de Paúl. La presentación es telemática a través de su sede electrónica, albox.sedelectronica.es. Nosotros redactamos el proyecto, lo firmamos como ingeniero técnico industrial colegiado y lo presentamos con certificado digital, así que no tienes que desplazarte."
+        "a": "En el Ayuntamiento de Albox, con sede en la Plaza San Vicente de Paúl. La presentación es telemática a través de su sede electrónica, albox.sedelectronica.es. Nosotros redactamos el proyecto y lo firmamos digitalmente como ingeniero técnico industrial colegiado."
       },
       {
         "q": "¿Qué tipo de negocio se abre con más frecuencia en Albox?",
@@ -827,11 +827,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Puedo cambiar la titularidad de un local que ya tenía licencia?",
-        "a": "Sí. Si el local ya contaba con licencia o declaración responsable en regla y no cambian la actividad ni las instalaciones, el cambio de titularidad se resuelve con una comunicación en el Ayuntamiento de Albox. Revisamos que la documentación anterior esté correcta y tramitamos el cambio; si la actividad se modificó, valoramos si hace falta un nuevo proyecto."
+        "a": "Sí. Si el local ya contaba con licencia o declaración responsable en regla y no cambian la actividad ni las instalaciones, el cambio de titularidad se resuelve con una comunicación en el Ayuntamiento de Albox. Revisamos que la documentación anterior esté correcta y preparamos la documentación técnica del cambio; si la actividad se modificó, valoramos si hace falta un nuevo proyecto."
       },
       {
         "q": "¿Cómo se legaliza una nave de elaboración de mármol o travertino en Albox?",
-        "a": "Las naves de aserrado, corte y pulido de piedra del entorno de Terdiguera y de las canteras de Los Marcelinos son actividades calificadas: requieren proyecto técnico y calificación ambiental que justifique el control del ruido, del polvo y la gestión del agua y los lodos de corte. Redactamos el proyecto completo con sus instalaciones y lo tramitamos ante el Ayuntamiento de Albox."
+        "a": "Las naves de aserrado, corte y pulido de piedra del entorno de Terdiguera y de las canteras de Los Marcelinos son actividades calificadas: requieren proyecto técnico y calificación ambiental que justifique el control del ruido, del polvo y la gestión del agua y los lodos de corte. Redactamos el proyecto completo con sus instalaciones y llevamos la dirección técnica."
       }
     ],
     "keywordsExtra": [
@@ -846,9 +846,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "pulpi",
     "nombre": "Pulpí",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Pulpí para tu licencia de actividad: comercios y oficinas en el casco urbano, chiringuitos y restaurantes en San Juan de los Terreros, y almacenes de manipulado hortofrutícola, talleres y naves en el Polígono Industrial.",
+    "heroSub": "Proyecto técnico y dirección técnica en Pulpí para tu licencia de actividad: comercios y oficinas en el casco urbano, chiringuitos y restaurantes en San Juan de los Terreros, y almacenes de manipulado hortofrutícola, talleres y naves en el Polígono Industrial.",
     "intro1": "Pulpí es el municipio más septentrional de la provincia, en el Levante Almeriense, y su economía descansa sobre dos motores muy distintos. Por un lado, una potente agricultura intensiva al aire libre: sus campos figuran entre los mayores productores europeos de lechuga iceberg, cogollos, brócoli, apio, sandía y melón, con grandes almacenes de manipulado y comercializadoras que exportan a Alemania, Reino Unido y Francia. Por otro, el turismo del litoral en San Juan de los Terreros, con trece kilómetros de costa, urbanizaciones residenciales y una hostelería estacional muy viva. A ello se suma el tirón geoturístico de la Geoda de Pulpí, en Pilar de Jaravía. Todo este tejido genera una demanda constante de licencias para comercios, restaurantes, alojamientos, talleres y naves agroindustriales.",
-    "intro2": "En la mayoría de comercios, oficinas y pequeños locales la apertura se resuelve mediante declaración responsable, que permite iniciar la actividad de forma casi inmediata tras su presentación. Las actividades calificadas o con incidencia ambiental (hostelería con cocina, talleres, industria agroalimentaria o naves con procesos) exigen proyecto técnico y calificación, con plazos más amplios. En Abaco Ingeniería redactamos el proyecto, la memoria y la documentación técnica y la presentamos telemáticamente en la sede electrónica del Ayuntamiento de Pulpí, integrada en la plataforma provincial de la Diputación de Almería y accesible con Cl@ve.",
+    "intro2": "En la mayoría de comercios, oficinas y pequeños locales la apertura se resuelve mediante declaración responsable, que permite iniciar la actividad de forma casi inmediata tras su presentación. Las actividades calificadas o con incidencia ambiental (hostelería con cocina, talleres, industria agroalimentaria o naves con procesos) exigen proyecto técnico y calificación, con plazos más amplios. En Abaco Ingeniería redactamos el proyecto, la memoria y la documentación técnica, y llevamos la dirección técnica hasta el certificado final.",
     "zonas": [
       {
         "zona": "Casco urbano de Pulpí",
@@ -878,7 +878,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Dónde se tramita la licencia de actividad en Pulpí?",
-        "a": "La tramitación se realiza ante el Ayuntamiento de Pulpí, a través de su sede electrónica integrada en la plataforma de la Diputación de Almería, con acceso mediante Cl@ve. Nosotros redactamos el proyecto y presentamos toda la documentación de forma telemática, sin que tengas que desplazarte."
+        "a": "La tramitación se realiza ante el Ayuntamiento de Pulpí, a través de su sede electrónica integrada en la plataforma de la Diputación de Almería, con acceso mediante Cl@ve. Nosotros redactamos el proyecto y te entregamos toda la documentación técnica firmada digitalmente."
       },
       {
         "q": "¿Qué licencia necesito para un almacén de manipulado hortofrutícola o una nave agrícola en Pulpí?",
@@ -909,9 +909,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "carboneras",
     "nombre": "Carboneras",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Carboneras para abrir tu negocio: bares, restaurantes y alojamientos del paseo marítimo, comercios del casco urbano, naves y talleres del polígono industrial e industria auxiliar del entorno portuario.",
+    "heroSub": "Proyecto técnico y dirección técnica en Carboneras para abrir tu negocio: bares, restaurantes y alojamientos del paseo marítimo, comercios del casco urbano, naves y talleres del polígono industrial e industria auxiliar del entorno portuario.",
     "intro1": "Carboneras es uno de los grandes polos industriales del Levante Almeriense y, al mismo tiempo, un municipio pesquero y turístico en plena costa mediterránea. Su economía combina la fábrica de cemento de Holcim (la antigua Hornos Ibéricos), la central térmica del Litoral en proceso de reconversión, una de las mayores plantas desaladoras de España y un puerto pesquero muy activo dedicado al palangre y el arrastre. A ese tejido se suman el comercio del casco urbano, la hostelería del paseo marítimo y un turismo de playa en crecimiento. Por eso conviven aquí licencias muy distintas: desde bares, comercios y alojamientos hasta talleres, almacenes, naves logísticas e industria auxiliar.",
-    "intro2": "La tramitación depende del tipo de negocio. Muchas actividades comerciales y de servicios de bajo impacto se abren mediante declaración responsable, con puesta en marcha prácticamente inmediata una vez presentada la documentación. Otras, como industria, talleres o locales de hostelería con cocina, se consideran actividades calificadas y requieren proyecto técnico y, según el caso, evaluación ambiental. En Ábaco Ingeniería redactamos el proyecto, preparamos la documentación y la presentamos telemáticamente a través de la sede electrónica del Ayuntamiento de Carboneras, con desplazamiento presencial al local cuando hace falta.",
+    "intro2": "La tramitación depende del tipo de negocio. Muchas actividades comerciales y de servicios de bajo impacto se abren mediante declaración responsable, con puesta en marcha prácticamente inmediata una vez presentada la documentación. Otras, como industria, talleres o locales de hostelería con cocina, se consideran actividades calificadas y requieren proyecto técnico y, según el caso, evaluación ambiental. En Ábaco Ingeniería redactamos el proyecto, preparamos la documentación técnica y llevamos la dirección técnica, con desplazamiento presencial al local cuando hace falta.",
     "zonas": [
       {
         "zona": "Casco urbano y paseo marítimo",
@@ -941,11 +941,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "Dónde se tramita una licencia de actividad en Carboneras?",
-        "a": "Las licencias y declaraciones responsables de apertura se gestionan en el Ayuntamiento de Carboneras, con presentación telemática a través de su sede electrónica (carboneras.sedelectronica.es). En Ábaco Ingeniería preparamos toda la documentación técnica y la presentamos por ti, evitándote desplazamientos y trámites."
+        "a": "Las licencias y declaraciones responsables de apertura se gestionan en el Ayuntamiento de Carboneras, con presentación telemática a través de su sede electrónica (carboneras.sedelectronica.es). En Ábaco Ingeniería preparamos toda la documentación técnica, firmada digitalmente."
       },
       {
         "q": "Quiero abrir un bar o restaurante en el paseo marítimo de Carboneras, qué necesito?",
-        "a": "La hostelería con cocina se considera actividad calificada, así que necesita proyecto técnico y justificación de las condiciones de ruido, ventilación de humos, extracción y seguridad contra incendios, además de evaluación ambiental en muchos casos. Redactamos el proyecto, coordinamos la puesta en marcha y tramitamos la licencia ante el ayuntamiento."
+        "a": "La hostelería con cocina se considera actividad calificada, así que necesita proyecto técnico y justificación de las condiciones de ruido, ventilación de humos, extracción y seguridad contra incendios, además de evaluación ambiental en muchos casos. Redactamos el proyecto y llevamos la dirección técnica hasta el certificado final."
       },
       {
         "q": "Cuánto se tarda en poder abrir con la licencia?",
@@ -953,11 +953,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "Voy a traspasar un local que ya tenía licencia, hay que hacer algún trámite?",
-        "a": "Si el local ya contaba con licencia en regla y no cambias la actividad ni realizas obras, normalmente basta con comunicar el cambio de titularidad al Ayuntamiento de Carboneras. Revisamos que la licencia anterior siga siendo válida y tramitamos la comunicación para que el negocio siga funcionando sin interrupciones."
+        "a": "Si el local ya contaba con licencia en regla y no cambias la actividad ni realizas obras, normalmente basta con comunicar el cambio de titularidad al Ayuntamiento de Carboneras. Revisamos que la licencia anterior siga siendo válida y preparamos la documentación técnica para que el negocio siga funcionando sin interrupciones."
       },
       {
         "q": "Necesito abrir una nave o un taller en el Polígono Industrial de Carboneras, cómo es el proceso?",
-        "a": "Las naves, almacenes y talleres del polígono suelen ser actividades calificadas: requieren proyecto técnico, justificación de instalaciones (electricidad, contra incendios, gestión de residuos) y, según la actividad, autorización ambiental. Nos desplazamos a la nave, tomamos datos y redactamos el proyecto adaptado a tu proceso productivo, y lo tramitamos ante el ayuntamiento."
+        "a": "Las naves, almacenes y talleres del polígono suelen ser actividades calificadas: requieren proyecto técnico, justificación de instalaciones (electricidad, contra incendios, gestión de residuos) y, según la actividad, autorización ambiental. Nos desplazamos a la nave, tomamos datos y redactamos el proyecto adaptado a tu proceso productivo, y llevamos la dirección técnica."
       }
     ],
     "keywordsExtra": [
@@ -972,9 +972,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "garrucha",
     "nombre": "Garrucha",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en Garrucha: bares y restaurantes, comercios, locales turísticos y náuticos, y almacenes vinculados al puerto, con visita previa al local y presupuesto cerrado.",
+    "heroSub": "Proyecto técnico y dirección técnica para la licencia de actividad en Garrucha: bares y restaurantes, comercios, locales turísticos y náuticos, y almacenes vinculados al puerto, con visita previa al local y presupuesto cerrado.",
     "intro1": "Garrucha, con más de 10.800 habitantes, vive de la mano del mar. Su puerto y su paseo marítimo concentran una actividad constante de hostelería, comercio y servicios, y la llegada de visitantes durante buena parte del año anima la apertura de restaurantes, terrazas, tiendas y alojamientos. A ello se suman los negocios ligados a la actividad portuaria y pesquera, como almacenes, locales de suministros y pequeños talleres náuticos. Es un municipio costero y compacto, donde cada local tiene sus propias particularidades de uso, aforo y ventilación, y donde conviene revisar el estado de la instalación antes de comprometerse con un alquiler o una compra.",
-    "intro2": "Trabajamos en Garrucha como ingeniero técnico industrial colegiado desde 1983 y nos desplazamos al local para visitarlo antes de que firmes el alquiler. Redactamos el proyecto o la documentación técnica que exija tu actividad, dirigimos la adecuación del local, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. Si la actividad incluye cocina, música o terraza, estudiamos desde el principio y con detalle la ventilación, instalaciones y aislamiento acústico, para que el local cumpla desde el principio con el CTE, el REBT y la normativa autonómica de calidad acústica.",
+    "intro2": "Trabajamos en Garrucha como ingeniero técnico industrial colegiado desde 1983 y nos desplazamos al local para visitarlo antes de que firmes el alquiler. Redactamos el proyecto o la documentación técnica que exija tu actividad, dirigimos la adecuación del local y firmamos el certificado final. Si la actividad incluye cocina, música o terraza, estudiamos desde el principio y con detalle la ventilación, instalaciones y aislamiento acústico, para que el local cumpla desde el principio con el CTE, el REBT y la normativa autonómica de calidad acústica.",
     "zonas": [
       {
         "zona": "Paseo marítimo y puerto",
@@ -1004,11 +1004,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Qué necesito para abrir un restaurante o bar en el paseo marítimo de Garrucha?",
-        "a": "Depende de la actividad y del aforo, y lo decidimos en el estudio previo. En hostelería suelen pesar la salida de humos, la ventilación, el aislamiento acústico y la evacuación. Visitamos el local, redactamos la documentación técnica, dirigimos la adecuación y presentamos el certificado final en la sede electrónica."
+        "a": "Depende de la actividad y del aforo, y lo decidimos en el estudio previo. En hostelería suelen pesar la salida de humos, la ventilación, el aislamiento acústico y la evacuación. Visitamos el local, redactamos la documentación técnica, dirigimos la adecuación y firmamos el certificado final."
       },
       {
         "q": "¿Os desplazáis a Garrucha para ver el local?",
-        "a": "Sí. Trabajamos en el municipio y nos desplazamos al local para la visita técnica, la dirección de las obras de adecuación y las comprobaciones finales. El resto de gestiones, incluida la presentación en la sede electrónica del Ayuntamiento, las hacemos de forma telemática con tu autorización y nuestra firma digital FNMT."
+        "a": "Sí. Trabajamos en el municipio y nos desplazamos al local para la visita técnica, la dirección de las obras de adecuación y las comprobaciones finales. La documentación técnica te la entregamos con nuestra firma digital FNMT."
       },
       {
         "q": "¿Puedo visitar el local con vosotros antes de alquilarlo?",
@@ -1016,7 +1016,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Qué diferencia hay entre licencia y declaración responsable?",
-        "a": "El trámite concreto depende de la actividad y del local, y no podemos afirmarlo sin conocerlos. En el estudio previo lo determinamos y te explicamos qué documentación técnica hay que presentar. En ambos casos el proyecto o la documentación la firma un técnico competente, y nosotros nos ocupamos de todo el proceso."
+        "a": "El trámite concreto depende de la actividad y del local, y no podemos afirmarlo sin conocerlos. En el estudio previo lo determinamos y te explicamos qué documentación técnica hay que presentar. En ambos casos el proyecto o la documentación la firma un técnico competente, y nosotros nos ocupamos de toda la parte técnica."
       },
       {
         "q": "¿El estudio previo tiene coste?",
@@ -1035,9 +1035,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "la-mojonera",
     "nombre": "La Mojonera",
     "comarca": "Poniente Almeriense",
-    "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en La Mojonera: almacenes agrícolas, naves de manipulado, talleres, comercios y servicios auxiliares de la agricultura intensiva, con presupuesto cerrado.",
+    "heroSub": "Proyecto técnico y dirección técnica para la licencia de actividad en La Mojonera: almacenes agrícolas, naves de manipulado, talleres, comercios y servicios auxiliares de la agricultura intensiva, con presupuesto cerrado.",
     "intro1": "La Mojonera, con cerca de 8.800 habitantes, es un municipio pequeño en extensión pero muy activo, cuya economía gira en torno a la agricultura intensiva bajo plástico. Alrededor del invernadero se ha formado un tejido completo de negocios: almacenes de manipulado y confección, naves de suministros, talleres de maquinaria, empresas de transporte, comercios de insumos y servicios para los agricultores. Esa actividad constante hace que cada año se reformen naves y se abran locales nuevos, a menudo con instalaciones eléctricas exigentes, cámaras frigoríficas y requisitos de protección contra incendios que conviene estudiar antes de empezar cualquier obra.",
-    "intro2": "Como ingeniero técnico industrial colegiado desde 1983, redactamos el proyecto o la documentación técnica de tu nave o local en La Mojonera, dirigimos la adecuación, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. Visitamos la nave antes de que firmes el alquiler para comprobar instalación eléctrica, ventilación y estado general. Aplicamos el CTE, el REBT y el RITE cuando corresponde, y el trámite exacto lo decidimos en el estudio previo, con respuesta en 24 horas.",
+    "intro2": "Como ingeniero técnico industrial colegiado desde 1983, redactamos el proyecto o la documentación técnica de tu nave o local en La Mojonera, dirigimos la adecuación y firmamos el certificado final. Visitamos la nave antes de que firmes el alquiler para comprobar instalación eléctrica, ventilación y estado general. Aplicamos el CTE, el REBT y el RITE cuando corresponde, y el trámite exacto lo decidimos en el estudio previo, con respuesta en 24 horas.",
     "zonas": [
       {
         "zona": "Entorno agrícola y almacenes",
@@ -1075,11 +1075,11 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Se tramita todo de forma telemática?",
-        "a": "La presentación se hace en la sede electrónica del Ayuntamiento con nuestra firma digital FNMT. Lo que no puede ser telemático es la visita técnica y la dirección de las obras de adecuación, para las que nos desplazamos a tu local o nave en La Mojonera, siempre coordinándonos contigo."
+        "a": "La presentación se hace en la sede electrónica del Ayuntamiento, con la documentación técnica que firmamos digitalmente. Lo que no puede ser telemático es la visita técnica y la dirección de las obras de adecuación, para las que nos desplazamos a tu local o nave en La Mojonera, siempre coordinándonos contigo."
       },
       {
         "q": "¿Es declaración responsable o licencia?",
-        "a": "Depende de la actividad, de la superficie y de las instalaciones, y no lo afirmamos sin conocer el caso. Lo decidimos en el estudio previo y te explicamos la documentación que se presenta. En cualquier caso, el certificado final lo firmamos nosotros y nos encargamos de presentarlo."
+        "a": "Depende de la actividad, de la superficie y de las instalaciones, y no lo afirmamos sin conocer el caso. Lo decidimos en el estudio previo y te explicamos la documentación que se presenta. En cualquier caso, el certificado final lo firmamos nosotros."
       },
       {
         "q": "¿El estudio previo tiene coste?",
@@ -1098,9 +1098,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "viator",
     "nombre": "Viator",
     "comarca": "Área Metropolitana de Almería",
-    "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en Viator: comercios, hostelería, clínicas, gestorías y naves del Polígono Industrial La Juaida, a un paso de la capital, con visita previa al local.",
+    "heroSub": "Proyecto técnico y dirección técnica para la licencia de actividad en Viator: comercios, hostelería, clínicas, gestorías y naves del Polígono Industrial La Juaida, a un paso de la capital, con visita previa al local.",
     "intro1": "Viator, con más de 6.300 habitantes, forma parte del área metropolitana y está muy cerca de la capital. Esa cercanía lo convierte en un municipio residencial con un comercio y unos servicios en crecimiento: tiendas, bares, consultas, academias, gimnasios y pequeños servicios profesionales que dan servicio a los vecinos sin obligarles a desplazarse. Además, el Polígono Industrial La Juaida acoge naves, talleres y almacenes de empresas que buscan suelo industrial bien comunicado. La mezcla de uso residencial y actividad económica exige prestar atención al ruido, la ventilación y la convivencia con las viviendas cercanas desde el primer momento.",
-    "intro2": "Con un ingeniero técnico industrial colegiado desde 1983, trabajamos en Viator: nos desplazamos al local, lo visitamos antes de que firmes el alquiler y valoramos con honestidad su estado real y las obras necesarias. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. El trámite que corresponde depende de la actividad, de la superficie y del estado del local, y lo concretamos en el estudio previo, con presupuesto cerrado y respuesta en 24 horas.",
+    "intro2": "Con un ingeniero técnico industrial colegiado desde 1983, trabajamos en Viator: nos desplazamos al local, lo visitamos antes de que firmes el alquiler y valoramos con honestidad su estado real y las obras necesarias. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación y firmamos el certificado final. El trámite que corresponde depende de la actividad, de la superficie y del estado del local, y lo concretamos en el estudio previo, con presupuesto cerrado y respuesta en 24 horas.",
     "zonas": [
       {
         "zona": "Casco urbano",
@@ -1130,7 +1130,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Os desplazáis a Viator para ver el local?",
-        "a": "Sí, trabajamos en Viator y nos desplazamos al local para visitarlo, dirigir las obras y hacer las comprobaciones finales. La documentación se presenta en la sede electrónica del Ayuntamiento de Viator con nuestra firma digital FNMT."
+        "a": "Sí, trabajamos en Viator y nos desplazamos al local para visitarlo, dirigir las obras y hacer las comprobaciones finales. La documentación se presenta en la sede electrónica del Ayuntamiento de Viator; la parte técnica te la entregamos firmada digitalmente."
       },
       {
         "q": "¿Qué necesito para abrir una nave en La Juaida?",
@@ -1142,7 +1142,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Declaración responsable o licencia de apertura?",
-        "a": "Depende de la actividad y del local, y no podemos asegurarlo sin conocerlos. En el estudio previo lo determinamos y te indicamos qué documentación técnica corresponde. Nosotros redactamos, dirigimos la adecuación, firmamos el certificado final y lo presentamos, para que no tengas que preocuparte del procedimiento."
+        "a": "Depende de la actividad y del local, y no podemos asegurarlo sin conocerlos. En el estudio previo lo determinamos y te indicamos qué documentación técnica corresponde. Nosotros redactamos, dirigimos la adecuación y firmamos el certificado final, para que tengas resuelta la parte técnica."
       },
       {
         "q": "¿Qué incluye el estudio previo?",
@@ -1161,9 +1161,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "olula-del-rio",
     "nombre": "Olula del Río",
     "comarca": "Valle del Almanzora",
-    "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en Olula del Río: naves del Polígono Industrial Olula del Río, talleres de piedra y mármol, comercios y hostelería, con presupuesto cerrado.",
+    "heroSub": "Proyecto técnico y dirección técnica para la licencia de actividad en Olula del Río: naves del Polígono Industrial Olula del Río, talleres de piedra y mármol, comercios y hostelería, con presupuesto cerrado.",
     "intro1": "Olula del Río, con más de 6.500 habitantes, pertenece al corazón de la comarca del mármol. Su economía se apoya en la extracción, elaboración y comercialización de la piedra, y en torno a ella se ha formado un tejido de talleres, naves de corte y pulido, empresas de transporte y almacenes de maquinaria. Esa industria convive con un comercio y una hostelería que atienden a los vecinos y a quienes llegan por trabajo. Las naves de elaboración de piedra tienen necesidades técnicas muy particulares, como instalaciones eléctricas de potencia, captación de polvo, ruido de maquinaria y protección contra incendios, que conviene resolver desde el proyecto.",
-    "intro2": "Como ingeniero técnico industrial colegiado desde 1983, trabajamos en Olula del Río y nos desplazamos a tu nave o local. Lo visitamos antes de que firmes el alquiler, redactamos el proyecto o la documentación técnica, dirigimos la adecuación, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. Aplicamos el CTE, el REBT y el RITE cuando corresponde, y te explicamos cada paso con claridad. El trámite concreto depende de la actividad y lo decidimos en un estudio previo, con respuesta en 24 horas.",
+    "intro2": "Como ingeniero técnico industrial colegiado desde 1983, trabajamos en Olula del Río y nos desplazamos a tu nave o local. Lo visitamos antes de que firmes el alquiler, redactamos el proyecto o la documentación técnica, dirigimos la adecuación y firmamos el certificado final. Aplicamos el CTE, el REBT y el RITE cuando corresponde, y te explicamos cada paso con claridad. El trámite concreto depende de la actividad y lo decidimos en un estudio previo, con respuesta en 24 horas.",
     "zonas": [
       {
         "zona": "Polígono Industrial Olula del Río",
@@ -1197,7 +1197,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Atendéis naves del polígono de Olula del Río?",
-        "a": "Sí. Trabajamos en el municipio y nos desplazamos a la nave para visitarla, dirigir las obras de adecuación y comprobar la instalación. Después presentamos la documentación y el certificado final en la sede electrónica del Ayuntamiento con nuestra firma digital FNMT, sin que tengas que acudir."
+        "a": "Sí. Trabajamos en el municipio y nos desplazamos a la nave para visitarla, dirigir las obras de adecuación y comprobar la instalación. Después te entregamos la documentación y el certificado final con nuestra firma digital FNMT."
       },
       {
         "q": "¿Podéis ver la nave antes de que alquile?",
@@ -1205,7 +1205,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Es declaración responsable o licencia?",
-        "a": "Depende de la actividad, de la superficie y de las instalaciones, y no lo afirmamos sin conocer tu caso. Lo determinamos en el estudio previo y te explicamos qué documentación se presenta. Nosotros redactamos, dirigimos la adecuación, firmamos el certificado final y lo presentamos."
+        "a": "Depende de la actividad, de la superficie y de las instalaciones, y no lo afirmamos sin conocer tu caso. Lo determinamos en el estudio previo y te explicamos qué documentación se presenta. Nosotros redactamos, dirigimos la adecuación y firmamos el certificado final."
       },
       {
         "q": "¿El presupuesto es cerrado?",
@@ -1224,9 +1224,9 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "velez-rubio",
     "nombre": "Vélez-Rubio",
     "comarca": "Los Vélez",
-    "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en Vélez-Rubio: comercios del casco urbano, hostelería, clínicas, talleres y almacenes agroganaderos de la comarca de Los Vélez, con visita previa al local.",
+    "heroSub": "Proyecto técnico y dirección técnica para la licencia de actividad en Vélez-Rubio: comercios del casco urbano, hostelería, clínicas, talleres y almacenes agroganaderos de la comarca de Los Vélez, con visita previa al local.",
     "intro1": "Vélez-Rubio, con cerca de 6.700 habitantes, es uno de los núcleos de servicios de la comarca de Los Vélez, en el norte de la provincia. Su casco urbano concentra comercio, hostelería, consultas y gestorías que atienden a los vecinos y a quienes llegan de los pueblos cercanos. En el entorno rural se mantienen explotaciones agrícolas y ganaderas con sus naves y almacenes. Es una economía de interior, con negocios de tamaño medio y reducido, donde cada local aprovecha edificios antiguos que a menudo exigen revisar la instalación eléctrica, la ventilación y las salidas antes de poner en marcha cualquier actividad nueva.",
-    "intro2": "Trabajamos en Vélez-Rubio como ingeniero técnico industrial colegiado desde 1983. Nos desplazamos al local, lo visitamos antes de que firmes el alquiler y comprobamos si se puede adaptar a tu actividad. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. El trámite aplicable depende de la actividad, de la superficie y del estado del local, y lo decidimos en el estudio previo, con presupuesto cerrado y respuesta en 24 horas.",
+    "intro2": "Trabajamos en Vélez-Rubio como ingeniero técnico industrial colegiado desde 1983. Nos desplazamos al local, lo visitamos antes de que firmes el alquiler y comprobamos si se puede adaptar a tu actividad. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación y firmamos el certificado final. El trámite aplicable depende de la actividad, de la superficie y del estado del local, y lo decidimos en el estudio previo, con presupuesto cerrado y respuesta en 24 horas.",
     "zonas": [
       {
         "zona": "Casco urbano",
@@ -1256,7 +1256,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "faqs": [
       {
         "q": "¿Os desplazáis a Vélez-Rubio?",
-        "a": "Sí. Trabajamos en Vélez-Rubio y nos desplazamos al local para la visita, la dirección de las obras y las comprobaciones finales. La presentación se hace por vía telemática en la sede electrónica del Ayuntamiento, con nuestra firma digital FNMT, de modo que no tienes que desplazarte."
+        "a": "Sí. Trabajamos en Vélez-Rubio y nos desplazamos al local para la visita, la dirección de las obras y las comprobaciones finales. La presentación se hace por vía telemática en la sede electrónica del Ayuntamiento, con la documentación técnica que te entregamos firmada digitalmente."
       },
       {
         "q": "¿Qué problemas dan los locales antiguos?",
@@ -1268,7 +1268,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "q": "¿Cómo sé si es declaración responsable o licencia?",
-        "a": "Depende de la actividad y del local, y no lo afirmamos sin conocer el caso. En el estudio previo lo determinamos y te explicamos la documentación técnica que se presenta. Nosotros redactamos, dirigimos la adecuación, firmamos el certificado final y lo presentamos en la sede electrónica."
+        "a": "Depende de la actividad y del local, y no lo afirmamos sin conocer el caso. En el estudio previo lo determinamos y te explicamos la documentación técnica que se presenta. Nosotros redactamos, dirigimos la adecuación y firmamos el certificado final."
       },
       {
         "q": "¿Qué incluye el estudio previo?",
@@ -1309,7 +1309,7 @@ export function buildMunicipioMetadata(m: MunicipioAlmeria): Metadata {
       url: `${siteUrl}${path}`,
       siteName: "Abaco Ingeniería",
       title: `Licencia de Actividad en ${m.nombre}`,
-      description: `Tramitación completa de licencia de actividad en ${m.nombre}.`,
+      description: `Proyecto técnico y dirección técnica para la licencia de actividad en ${m.nombre}.`,
       images: [
         {
           url: "/images/og-abaco.jpg",

@@ -68,11 +68,11 @@ const faqs = [
   },
   {
     "q": "¿Cuánto cuesta y cuánto tarda legalizar una nave en El Ejido?",
-    "a": "Depende de la superficie, del número de ampliaciones, de la vía urbanística aplicable y de las instalaciones, y no damos cifras sin ver la nave. Tras el estudio previo entregamos un presupuesto cerrado que desglosa proyecto, certificados y tramitación. Los plazos de resolución los marcan el Ayuntamiento y la Junta, pero te informamos de cada paso y respondemos en 24 horas."
+    "a": "Depende de la superficie, del número de ampliaciones, de la vía urbanística aplicable y de las instalaciones, y no damos cifras sin ver la nave. Tras el estudio previo entregamos un presupuesto cerrado que desglosa proyecto, certificados y dirección técnica. Los plazos de resolución los marcan el Ayuntamiento y la Junta, pero te informamos de cada paso y respondemos en 24 horas."
   },
   {
     "q": "¿Os desplazáis a Almerimar, Balerma o Las Norias de Daza?",
-    "a": "Sí. Nos desplazamos a todos los núcleos del término de El Ejido, como Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana. Visitamos la nave para medir y el resto del expediente se gestiona con firma digital FNMT, sin que tengas que desplazarte."
+    "a": "Sí. Nos desplazamos a todos los núcleos del término de El Ejido, como Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana. Visitamos la nave para medir y te entregamos los proyectos y certificados con firma digital FNMT."
   }
 ];
 
@@ -103,7 +103,7 @@ const bloques = [
   },
   {
     "titulo": "Actividad ante el Ayuntamiento de El Ejido",
-    "cuerpo": "Una nave regularizada en lo constructivo sigue necesitando que su actividad esté amparada ante el Ayuntamiento de El Ejido. Según la actividad, se tramita mediante licencia o mediante declaración responsable, y eso solo se decide analizando qué se hace realmente en la nave: manipulado y envasado, almacén de suministros, taller de maquinaria, logística con frío o industria auxiliar no se tratan igual. Redactamos el proyecto de actividad con la descripción de procesos, maquinaria, superficies y medidas de seguridad, y presentamos la documentación por vía telemática. Si compraste una nave con actividad previa o cambiaste de uso, revisamos si basta una actualización o hace falta un expediente nuevo, y coordinamos los tiempos con la obra y las instalaciones para que ninguna capa retrase a las demás."
+    "cuerpo": "Una nave regularizada en lo constructivo sigue necesitando que su actividad esté amparada ante el Ayuntamiento de El Ejido. Según la actividad, se tramita mediante licencia o mediante declaración responsable, y eso solo se decide analizando qué se hace realmente en la nave: manipulado y envasado, almacén de suministros, taller de maquinaria, logística con frío o industria auxiliar no se tratan igual. Redactamos el proyecto de actividad con la descripción de procesos, maquinaria, superficies y medidas de seguridad, y lo firmamos digitalmente. Si compraste una nave con actividad previa o cambiaste de uso, revisamos si basta una actualización o hace falta un expediente nuevo, y coordinamos los tiempos con la obra y las instalaciones para que ninguna capa retrase a las demás."
   },
   {
     "titulo": "Instalaciones: frío, baja tensión y contra incendios",
@@ -111,7 +111,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos",
-    "cuerpo": "Primero, un estudio previo: nos cuentas qué nave tienes y qué te preocupa, y vamos a verla. Medimos, contrastamos con la documentación existente y te entregamos un diagnóstico con las vías posibles. Con tu conformidad fijamos un presupuesto cerrado que desglosa proyecto, certificados y tramitación, para que sepas el coste antes de empezar; las tasas de las administraciones se suman aparte y no dependen de nosotros. Redactamos y firmamos los proyectos y certificados con firma digital FNMT, dirigimos la obra cuando procede y gestionamos el expediente ante el Ayuntamiento de El Ejido y la Junta de Andalucía. Te informamos de cada paso y respondemos en 24 horas. No prometemos resultados que dependen de la administración: te decimos con franqueza qué recorrido tiene tu nave."
+    "cuerpo": "Primero, un estudio previo: nos cuentas qué nave tienes y qué te preocupa, y vamos a verla. Medimos, contrastamos con la documentación existente y te entregamos un diagnóstico con las vías posibles. Con tu conformidad fijamos un presupuesto cerrado que desglosa proyecto, certificados y dirección técnica, para que sepas el coste antes de empezar; las tasas de las administraciones se suman aparte y no dependen de nosotros. Redactamos y firmamos los proyectos y certificados con firma digital FNMT, dirigimos la obra cuando procede y legalizamos las instalaciones ante la Junta de Andalucía. Te informamos de cada paso y respondemos en 24 horas. No prometemos resultados que dependen de la administración: te decimos con franqueza qué recorrido tiene tu nave."
   }
 ];
 
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D modelo="nave">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Naves del Poniente · El Ejido"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Legalizar nave en El Ejido"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalización de nave industrial en El Ejido: almacenes de manipulado, talleres y naves logísticas con obra, actividad o instalaciones pendientes. Diagnóstico, proyecto y tramitación ante el Ayuntamiento, con estudio previo y presupuesto cerrado."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalización de nave industrial en El Ejido: almacenes de manipulado, talleres y naves logísticas con obra, actividad o instalaciones pendientes. Diagnóstico, proyecto y dirección técnica, con estudio previo y presupuesto cerrado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"El Poniente almeriense está lleno de naves que crecieron al ritmo del negocio: un almacén de manipulado hortofrutícola al que se añadió una cámara, una nave de suministros agrícolas ampliada hacia la parcela contigua, un taller de maquinaria que empezó como simple almacén o una nave de transporte refrigerado que cambió de uso sin tocar la documentación. Cada fase se hizo con prisa y casi nunca se cerró el papel. El resultado es una nave en pleno funcionamiento cuyo expediente no coincide con lo construido. Eso se nota el día que quieres vender, pedir financiación, contratar un seguro o ampliar, y también cuando llega un requerimiento. Nos desplazamos a cualquier núcleo de El Ejido para medir y diagnosticar."}</p>
-          <p>{"Trabajamos en El Ejido, Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana. Un ingeniero técnico industrial colegiado desde 1983 revisa tu nave sobre el terreno, contrasta lo construido con lo autorizado y te explica, antes de que gastes en proyectos, qué capas hay que resolver: la obra, la actividad y las instalaciones. Redactamos y firmamos los proyectos y certificados, y tramitamos ante el Ayuntamiento de El Ejido y ante la Junta de Andalucía con firma digital FNMT."}</p>
+          <p>{"Trabajamos en El Ejido, Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana. Un ingeniero técnico industrial colegiado desde 1983 revisa tu nave sobre el terreno, contrasta lo construido con lo autorizado y te explica, antes de que gastes en proyectos, qué capas hay que resolver: la obra, la actividad y las instalaciones. Redactamos y firmamos los proyectos y certificados, llevamos la dirección técnica y legalizamos las instalaciones ante la Junta de Andalucía."}</p>
         </div>
       </section>
 

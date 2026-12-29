@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     "q": "¿Cuánto cobráis por el proyecto en Granada?",
-    "a": "Los honorarios de referencia son los de la tabla y se cierran por escrito antes de empezar. Nos desplazamos a ver el local en Granada capital y la provincia y el resto del trámite se hace online, con firma digital FNMT."
+    "a": "Los honorarios de referencia son los de la tabla y se cierran por escrito antes de empezar. Nos desplazamos a ver el local en Granada capital y la provincia y el proyecto te lo entregamos con firma digital FNMT."
   },
   {
     "q": "¿Qué partidas incluye el precio total?",

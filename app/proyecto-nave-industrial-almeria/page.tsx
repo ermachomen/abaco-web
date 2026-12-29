@@ -69,11 +69,11 @@ const faqs = [
   },
   {
     "q": "¿Necesito licencia de obra y también licencia de actividad?",
-    "a": "Sí, son dos trámites distintos y complementarios. La licencia de obra autoriza a construir o reformar la nave y se apoya en el proyecto de obra. La licencia de actividad, o la declaración responsable según el municipio, autoriza a ejercer la actividad dentro de ella y se apoya en el proyecto de actividad, que justifica instalaciones, protección contra incendios, accesibilidad y medio ambiente. En Abaco redactamos ambos proyectos y los tramitamos de forma coordinada para que no haya incoherencias entre expedientes."
+    "a": "Sí, son dos trámites distintos y complementarios. La licencia de obra autoriza a construir o reformar la nave y se apoya en el proyecto de obra. La licencia de actividad, o la declaración responsable según el municipio, autoriza a ejercer la actividad dentro de ella y se apoya en el proyecto de actividad, que justifica instalaciones, protección contra incendios, accesibilidad y medio ambiente. En Abaco redactamos ambos proyectos de forma coordinada para que no haya incoherencias entre ellos."
   },
   {
     "q": "¿Trabajáis en toda la provincia de Almería y de forma online?",
-    "a": "Sí. Somos una oficina técnica de ingeniería con ingeniero técnico industrial colegiado desde 1983. Firmamos con certificado digital FNMT, así que tramitamos el 100% online y nos desplazamos a medir e inspeccionar a Almería capital y a los municipios del Poniente y el Levante como El Ejido, Roquetas de Mar, Níjar, Vícar o Huércal-Overa. Estudio previo y respuesta en menos de 24 horas."
+    "a": "Sí. Somos una oficina técnica de ingeniería con ingeniero técnico industrial colegiado desde 1983. Firmamos con certificado digital FNMT y nos desplazamos a medir e inspeccionar a Almería capital y a los municipios del Poniente y el Levante como El Ejido, Roquetas de Mar, Níjar, Vícar o Huércal-Overa. Estudio previo y respuesta en menos de 24 horas."
   }
 ];
 
@@ -103,7 +103,7 @@ const bloques = [
   },
   {
     "titulo": "Licencia de obra, licencia de actividad y puesta en servicio",
-    "cuerpo": "Construir la nave exige licencia de obra municipal; abrirla, la licencia o declaración responsable de actividad con su proyecto de actividad. Si la nave agrícola se ubica en suelo rústico o no urbanizable, tramitamos la habilitación urbanística que exige la ley del suelo de Andalucía (LISTA). Terminada la obra emitimos el certificado final y presentamos de forma telemática la legalización de instalaciones y la puesta en servicio ante la Delegación de Industria, incluido el registro industrial cuando procede. El resultado es una nave con toda la documentación en regla, lista para funcionar y para pasar inspecciones."
+    "cuerpo": "Construir la nave exige licencia de obra municipal; abrirla, la licencia o declaración responsable de actividad con su proyecto de actividad. Si la nave agrícola se ubica en suelo rústico o no urbanizable, preparamos la documentación técnica para la habilitación urbanística que exige la ley del suelo de Andalucía (LISTA). Terminada la obra emitimos el certificado final y presentamos de forma telemática la legalización de instalaciones y la puesta en servicio ante la Delegación de Industria, incluido el registro industrial cuando procede. El resultado es una nave con toda la documentación en regla, lista para funcionar y para pasar inspecciones."
   },
   {
     "titulo": "Precio orientativo y presupuesto cerrado",
@@ -144,7 +144,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Un proyecto de nave industrial o agrícola es el documento técnico que define la obra, la estructura y las instalaciones del edificio y que firma un ingeniero competente para poder construir, abrir y legalizar la nave. En Almería la demanda es marcadamente agroindustrial: almacenes de manipulado hortofrutícola, cámaras frigoríficas y de pre-frío, naves logísticas y de acopio en el Poniente (El Ejido, Roquetas de Mar, Níjar y Vícar) y en el Levante (Huércal-Overa). Cada nave necesita justificar el cálculo estructural, la instalación eléctrica, la protección contra incendios y el saneamiento, además de la licencia de obra y la de actividad antes de entrar en funcionamiento."}</p>
-          <p>{"En Abaco Ingeniería, marca abacoingeniería, lo resolvemos como oficina técnica de ingeniería, dirigida por un ingeniero técnico industrial colegiado desde 1983 y con más de cuarenta años de experiencia. Redactamos el proyecto completo, calculamos la estructura, coordinamos las instalaciones y tramitamos licencias, legalización y puesta en servicio ante la Junta de Andalucía. Firmamos con certificado digital FNMT, así que trabajamos el 100% online y nos desplazamos a Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
+          <p>{"En Abaco Ingeniería, marca abacoingeniería, lo resolvemos como oficina técnica de ingeniería, dirigida por un ingeniero técnico industrial colegiado desde 1983 y con más de cuarenta años de experiencia. Redactamos el proyecto completo, calculamos la estructura, coordinamos las instalaciones, llevamos la dirección técnica y presentamos la legalización y puesta en servicio ante la Junta de Andalucía. Firmamos con certificado digital FNMT, así que trabajamos el 100% online y nos desplazamos a Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
         </div>
       </section>
 

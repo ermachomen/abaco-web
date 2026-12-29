@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis de forma online o presencial en Almería?",
-    "a": "Las dos. Trabajamos 100% online con firma digital FNMT, con plena validez legal, así que buena parte de los encargos se resuelven sin que tengas que desplazarte. Cuando hay que visitar el local, la nave o la instalación, nos desplazamos por Almería capital y provincia."
+    "a": "Las dos. Trabajamos 100% online con firma digital FNMT, con plena validez legal, y nos desplazamos cuando hay que ver el local o la nave. Cuando hay que visitar el local, la nave o la instalación, nos desplazamos por Almería capital y provincia."
   },
   {
     "q": "¿Podéis firmar mi proyecto como ingeniero colegiado?",
@@ -65,7 +65,7 @@ const faqs = [
   },
   {
     "q": "¿Qué servicios de ingeniería industrial ofrecéis en Almería?",
-    "a": "Proyectos de actividad y licencias de apertura, legalización de instalaciones eléctricas de baja y alta tensión, climatización y protección contra incendios, registro industrial, proyectos de naves industriales y agrícolas, energía solar y autoconsumo, homologación de vehículos y fichas técnicas, y peritaciones y tasaciones. Funcionamos como oficina técnica única para todos los trámites de tu empresa."
+    "a": "Proyectos de actividad y licencias de apertura, legalización de instalaciones eléctricas de baja y alta tensión, climatización y protección contra incendios, registro industrial, proyectos de naves industriales y agrícolas, energía solar y autoconsumo, homologación de vehículos y fichas técnicas, y peritaciones y tasaciones. Funcionamos como oficina técnica única para todos los proyectos de tu empresa."
   },
   {
     "q": "¿Hacéis proyectos de naves industriales y agrícolas en la provincia?",
@@ -91,11 +91,11 @@ const breadcrumbLd = {
 const bloques = [
   {
     "titulo": "Proyectos y trámites de ingeniería en Almería",
-    "cuerpo": "Si tienes en Almería una actividad, una nave o una instalación que legalizar, necesitas lo mismo: profesionales que conviertan tu idea o tu obligación legal en un proyecto solvente y firmado. Eso es Ábaco. Redactamos memorias, planos, cálculos y documentación técnica para actividades, industrias e instalaciones, y los presentamos ante el ayuntamiento y los organismos competentes de la provincia. Un único interlocutor, del estudio inicial a la puesta en marcha."
+    "cuerpo": "Si tienes en Almería una actividad, una nave o una instalación que legalizar, necesitas lo mismo: profesionales que conviertan tu idea o tu obligación legal en un proyecto solvente y firmado. Eso es Ábaco. Redactamos memorias, planos, cálculos y documentación técnica para actividades, industrias e instalaciones, y llevamos la dirección técnica en toda la provincia. Un único interlocutor, del estudio inicial a la puesta en marcha."
   },
   {
     "titulo": "Un ingeniero colegiado que firma tu proyecto",
-    "cuerpo": "Muchos clientes llegan buscando simplemente un ingeniero que firme su proyecto de actividad o su legalización. Aquí lo hace un ingeniero técnico industrial colegiado desde 1983, que se responsabiliza técnicamente del trabajo y lo tramita por ti. Estés en Almería o en cualquier punto de España, podemos gestionarlo en remoto con firma digital FNMT: nos envías la documentación, resolvemos dudas por teléfono o correo y firmamos. Rigor, disponibilidad y una firma con respaldo real."
+    "cuerpo": "Muchos clientes llegan buscando simplemente un ingeniero que firme su proyecto de actividad o su legalización. Aquí lo hace un ingeniero técnico industrial colegiado desde 1983, que se responsabiliza técnicamente del trabajo. Estés en Almería o en cualquier punto de España, podemos gestionarlo en remoto con firma digital FNMT: nos envías la documentación, resolvemos dudas por teléfono o correo y firmamos. Rigor, disponibilidad y una firma con respaldo real."
   },
   {
     "titulo": "Servicios de ingeniería industrial en Almería",
@@ -103,11 +103,11 @@ const bloques = [
   },
   {
     "titulo": "Consultoría e ingeniería de proyectos",
-    "cuerpo": "Además de la tramitación, ofrecemos consultoría industrial y asesoría técnica para empresas de Almería que necesitan una mirada de ingeniería antes de invertir: viabilidad de una nueva línea o nave, adecuación de instalaciones a normativa, eficiencia energética o resolución de requerimientos de la Administración. Ponemos la ingeniería de proyectos al servicio de tu decisión, con informes claros y recomendaciones aplicables, no con teoría. Consúltanos tu caso sin compromiso."
+    "cuerpo": "Además de los proyectos, ofrecemos consultoría industrial y asesoría técnica para empresas de Almería que necesitan una mirada de ingeniería antes de invertir: viabilidad de una nueva línea o nave, adecuación de instalaciones a normativa, eficiencia energética o resolución de requerimientos de la Administración. Ponemos la ingeniería de proyectos al servicio de tu decisión, con informes claros y recomendaciones aplicables, no con teoría. Consúltanos tu caso sin compromiso."
   },
   {
     "titulo": "Naves e instalaciones en la provincia de Almería",
-    "cuerpo": "El tejido industrial almeriense es marcadamente agroindustrial: almacenes de manipulado, cámaras frigoríficas y naves de confección en El Ejido, Roquetas de Mar, Níjar, Vícar o Huércal-Overa. Proyectamos y legalizamos naves industriales y agrícolas, con su protección contra incendios, sus instalaciones eléctricas y su registro industrial, y damos un precio orientativo antes de encargar. Sea una nave nueva o la regularización de una existente, lo llevamos completo hasta la licencia."
+    "cuerpo": "El tejido industrial almeriense es marcadamente agroindustrial: almacenes de manipulado, cámaras frigoríficas y naves de confección en El Ejido, Roquetas de Mar, Níjar, Vícar o Huércal-Overa. Proyectamos y legalizamos naves industriales y agrícolas, con su protección contra incendios, sus instalaciones eléctricas y su registro industrial, y damos un precio orientativo antes de encargar. Sea una nave nueva o la regularización de una existente, redactamos el proyecto y llevamos la dirección técnica."
   }
 ];
 
@@ -144,7 +144,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Ábaco Ingeniería (marca abacoingeniería®) es una oficina técnica de ingeniería que ayuda a empresas, autónomos y particulares a poner en marcha y legalizar su actividad. Somos un estudio de ingeniería privado que redacta, calcula y firma proyectos, no un centro académico ni un organismo público: somos la empresa que resuelve tu trámite. Damos servicio a todo el tejido productivo almeriense, desde la agroindustria del Poniente y el Levante hasta el comercio y la hostelería de la capital, los talleres y las naves de los polígonos. Si necesitas en Almería capital o provincia a alguien que lleve tu proyecto de principio a fin, con criterio técnico y trato cercano, este es tu sitio."}</p>
-          <p>{"Detrás de cada trabajo hay un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia firmando proyectos. Trabajamos 100% online con firma digital FNMT, lo que permite tramitar sin desplazamientos y con plena validez legal en cualquier comunidad; y cuando el caso lo exige, nos desplazamos a Almería capital y provincia para visitar tu local, tu nave o tu instalación. Antes de empezar hacemos un estudio previo y te damos un presupuesto cerrado, sin sorpresas ni sobrecostes."}</p>
+          <p>{"Detrás de cada trabajo hay un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia firmando proyectos. Trabajamos 100% online con firma digital FNMT, con plena validez legal en cualquier comunidad; y cuando el caso lo exige, nos desplazamos a Almería capital y provincia para visitar tu local, tu nave o tu instalación. Antes de empezar hacemos un estudio previo y te damos un presupuesto cerrado, sin sorpresas ni sobrecostes."}</p>
         </div>
       </section>
 
@@ -180,7 +180,7 @@ export default function Page() {
           <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Agroindustria en Almería</h2>
           <p className="mt-4 text-slate-600">
             El tejido industrial de la provincia es agrícola: invernaderos, almacenes de
-            manipulado, cámaras de frío y riego. Son los expedientes que más tramitamos, con la
+            manipulado, cámaras de frío y riego. Son los proyectos que más redactamos, con la
             ventaja de que un mismo ingeniero cubre la obra y las instalaciones.
           </p>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2">

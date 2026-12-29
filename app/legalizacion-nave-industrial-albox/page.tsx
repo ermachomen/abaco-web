@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     "q": "¿Vais también a naves fuera del polígono?",
-    "a": "Sí. Visitamos la nave tanto en el Polígono Industrial de Albox como en el casco urbano, las barriadas o suelo rústico. Hacemos la visita presencial para tomar datos y el resto del expediente se gestiona online con firma digital FNMT."
+    "a": "Sí. Visitamos la nave tanto en el Polígono Industrial de Albox como en el casco urbano, las barriadas o suelo rústico. Hacemos la visita presencial para tomar datos y te entregamos los proyectos y certificados con firma digital FNMT."
   },
   {
     "q": "¿Qué hago si he comprado una nave en Albox con ampliaciones sin declarar?",
@@ -111,7 +111,7 @@ const bloques = [
   },
   {
     "titulo": "De la visita al registro",
-    "cuerpo": "Empezamos visitando la nave: medimos, vemos las instalaciones y entendemos la actividad. Con eso y con tu documentación preparamos un estudio previo, con las vías posibles y el orden recomendado, y un presupuesto cerrado si decides continuar. Luego redactamos y firmamos el proyecto o la memoria técnica, los certificados de cada instalación y, cuando procede, el expediente de licencia de actividad. Lo presentamos ante el Ayuntamiento y la Delegación de Industria de la Junta de Andalucía con firma digital FNMT, así que no necesitas desplazarte. Respondemos en 24 horas y no prometemos resultados que dependen de la administración: te decimos con franqueza qué recorrido tiene tu nave."
+    "cuerpo": "Empezamos visitando la nave: medimos, vemos las instalaciones y entendemos la actividad. Con eso y con tu documentación preparamos un estudio previo, con las vías posibles y el orden recomendado, y un presupuesto cerrado si decides continuar. Luego redactamos y firmamos el proyecto o la memoria técnica, los certificados de cada instalación y, cuando procede, el proyecto de actividad. Presentamos las instalaciones ante la Delegación de Industria de la Junta de Andalucía con firma digital FNMT. Respondemos en 24 horas y no prometemos resultados que dependen de la administración: te decimos con franqueza qué recorrido tiene tu nave."
   }
 ];
 
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Albox, con unos 12.800 habitantes, es uno de los núcleos principales del Valle del Almanzora. Aquí se mezclan talleres con maquinaria de potencia, almacenes, naves de servicios y pequeña industria, y muchas han ido creciendo sobre la marcha con nuevas máquinas, nuevos usos y ampliaciones. Ese ritmo suele dejar el expediente por detrás de la realidad. Visitamos tu nave, vemos qué se hace en ella y qué consta en los papeles, y te explicamos qué hay que resolver, en qué orden y con qué presupuesto."}</p>
-          <p>{"Trabajamos en el Polígono Industrial de Albox y en las naves repartidas por el resto del término. Un ingeniero técnico industrial colegiado desde 1983 redacta y firma los proyectos, memorias técnicas y certificados, y los tramita ante el Ayuntamiento y la Delegación de Industria de la Junta. Tras la visita, el expediente es online con firma digital FNMT. Estudio previo, presupuesto cerrado y respuesta en 24 horas."}</p>
+          <p>{"Trabajamos en el Polígono Industrial de Albox y en las naves repartidas por el resto del término. Un ingeniero técnico industrial colegiado desde 1983 redacta y firma los proyectos, memorias técnicas y certificados, y los tramita ante el Ayuntamiento y la Delegación de Industria de la Junta. Tras la visita, los proyectos y certificados se entregan con firma digital FNMT. Estudio previo, presupuesto cerrado y respuesta en 24 horas."}</p>
         </div>
       </section>
 

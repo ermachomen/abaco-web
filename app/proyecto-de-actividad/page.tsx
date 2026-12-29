@@ -77,7 +77,7 @@ const faqs = [
   },
   {
     q: "¿Es lo mismo proyecto de actividad que licencia de actividad?",
-    a: "No exactamente: el proyecto es el documento técnico; la licencia es la autorización municipal que se obtiene presentándolo. Sin proyecto firmado por técnico competente no hay licencia. Nosotros hacemos ambas cosas: redactamos el proyecto y tramitamos la licencia hasta la resolución.",
+    a: "No exactamente: el proyecto es el documento técnico; la licencia es la autorización municipal que se obtiene presentándolo. Sin proyecto firmado por técnico competente no hay licencia. Nosotros redactamos el proyecto y llevamos la dirección técnica hasta el certificado final.",
   },
   {
     q: "¿Quién puede firmar un proyecto de actividad?",

@@ -71,8 +71,8 @@ const faqs = [
     "a": "Las que tenga tu nave: la eléctrica en baja tensión, la protección contra incendios y, si las hay, alta tensión o centro de transformación, climatización y ventilación, cámaras frigoríficas o autoconsumo solar. Cada una tiene su normativa, su documentación técnica y su registro ante Industria, en la Junta. En la visita las identificamos todas y te damos un listado de lo que falta."
   },
   {
-    "q": "¿Cómo gestionáis la legalización si estoy en plena campaña y no puedo parar?",
-    "a": "Concentramos la parte presencial en una sola visita a la nave, que se programa cuando menos moleste. A partir de ahí, proyectos, certificados y tramitación se hacen online con firma digital FNMT, sin que tengas que ir a ninguna ventanilla. Te vamos informando de cada paso y respondemos en 24 h, de modo que la gestión se adapta al ritmo de tu trabajo."
+    "q": "¿Cómo organizáis la legalización si estoy en plena campaña y no puedo parar?",
+    "a": "Concentramos la parte presencial en una sola visita a la nave, que se programa cuando menos moleste. A partir de ahí, redactamos los proyectos y certificados con firma digital FNMT, sin interrumpir tu trabajo. Te vamos informando de cada paso y respondemos en 24 h, de modo que la gestión se adapta al ritmo de tu trabajo."
   }
 ];
 
@@ -111,7 +111,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos con tu nave",
-    "cuerpo": "Primero te visitamos: tomamos medidas, vemos la actividad real y repasamos las instalaciones, sin que tengas que desplazarte a ningún sitio. Después redactamos el diagnóstico y el estudio previo, con las vías posibles y el orden en que conviene recorrerlas. Si te encaja, fijamos un presupuesto cerrado. A continuación elaboramos los proyectos, memorias y certificados, los firmamos con firma digital FNMT y los tramitamos ante el Ayuntamiento y la Delegación de Industria de la Junta. En campaña, cuando el tiempo escasea, ese trabajo en remoto es lo que más se agradece. Respondemos en 24 h y evitamos prometer resultados que decide la administración."
+    "cuerpo": "Primero te visitamos: tomamos medidas, vemos la actividad real y repasamos las instalaciones, sin que tengas que desplazarte a ningún sitio. Después redactamos el diagnóstico y el estudio previo, con las vías posibles y el orden en que conviene recorrerlas. Si te encaja, fijamos un presupuesto cerrado. A continuación elaboramos los proyectos, memorias y certificados, los firmamos con firma digital FNMT y presentamos las instalaciones ante la Delegación de Industria de la Junta. En campaña, cuando el tiempo escasea, ese trabajo en remoto es lo que más se agradece. Respondemos en 24 h y evitamos prometer resultados que decide la administración."
   }
 ];
 
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D modelo="nave">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Naves y almacenes en Vícar"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Legalización de naves e instalaciones en Vícar"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Trabajamos en La Gangosa, Agruenco y el resto del término de Vícar: almacenes de manipulado, cámaras y talleres agrícolas con papeles pendientes. Visitamos la nave, redactamos los proyectos y tramitamos online."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Trabajamos en La Gangosa, Agruenco y el resto del término de Vícar: almacenes de manipulado, cámaras y talleres agrícolas con papeles pendientes. Visitamos la nave, redactamos los proyectos y llevamos la dirección técnica."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"En Vícar, buena parte de la actividad industrial gira alrededor de la agricultura intensiva, y eso se nota en las naves. Es habitual encontrar almacenes de manipulado, cámaras, naves de suministros y talleres que atienden a las explotaciones de alrededor, muchos de ellos levantados por fases según crecía el negocio. Una cámara añadida después, un muelle nuevo o un cambio de titular suelen dejar el expediente por detrás de la realidad. Legalizamos naves en el Polígono Industrial La Gangosa y en el Polígono Industrial Agruenco, y nos desplazamos a la nave para medir, ver cómo se trabaja dentro y decirte qué hay que ordenar primero."}</p>
-          <p>{"Detrás de cada expediente hay un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de oficio. Firmamos los proyectos, memorias técnicas y certificados de baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad, y los presentamos ante el Ayuntamiento y la Delegación de Industria de la Junta. La visita a la nave es lo único presencial: el resto se resuelve online con firma digital FNMT, algo que agradece quien no puede parar la campaña. Estudio previo, presupuesto cerrado y respuesta en 24 h."}</p>
+          <p>{"Detrás de cada expediente hay un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de oficio. Firmamos los proyectos, memorias técnicas y certificados de baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad, y presentamos las instalaciones ante la Delegación de Industria de la Junta. Los proyectos y certificados te los entregamos con firma digital FNMT, algo que agradece quien no puede parar la campaña. Estudio previo, presupuesto cerrado y respuesta en 24 h."}</p>
         </div>
       </section>
 

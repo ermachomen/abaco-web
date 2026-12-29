@@ -60,19 +60,19 @@ const faqs = [
   },
   {
     "q": "¿Cuánto tarda el reconocimiento de asimilado a fuera de ordenación?",
-    "a": "La LISTA fija en seis meses el plazo máximo para que el Ayuntamiento resuelva, y si no hay resolución expresa la solicitud se entiende desestimada por silencio administrativo. Eso es el máximo legal, no una previsión: el tiempo real depende del Ayuntamiento y de los informes sectoriales que se exijan. Por eso presentamos el expediente completo desde el inicio, para evitar requerimientos que lo alarguen."
+    "a": "La LISTA fija en seis meses el plazo máximo para que el Ayuntamiento resuelva, y si no hay resolución expresa la solicitud se entiende desestimada por silencio administrativo. Eso es el máximo legal, no una previsión: el tiempo real depende del Ayuntamiento y de los informes sectoriales que se exijan. Por eso preparamos la documentación técnica completa desde el inicio."
   },
   {
     "q": "¿Tengo que tramitar la licencia de actividad aunque la nave tenga obra legal?",
-    "a": "Son cosas distintas. La licencia o autorización de la obra ampara la edificación, mientras que la actividad necesita su propio título, licencia o declaración responsable según el caso, para el uso concreto que se haga de la nave. Por eso revisamos en el diagnóstico si lo que consta en el Ayuntamiento corresponde a la actividad actual, y lo tramitamos si no es así."
+    "a": "Son cosas distintas. La licencia o autorización de la obra ampara la edificación, mientras que la actividad necesita su propio título, licencia o declaración responsable según el caso, para el uso concreto que se haga de la nave. Por eso revisamos en el diagnóstico si lo que consta en el Ayuntamiento corresponde a la actividad actual, y redactamos el proyecto si no es así."
   },
   {
     "q": "¿Cuánto cuesta legalizar una nave industrial?",
-    "a": "No hay una cifra única: depende de la superficie, de si hay que levantar el estado real, de las actividades e instalaciones que existan y de la vía administrativa que corresponda. Tras el estudio previo te damos un presupuesto cerrado, desglosado por proyecto y tramitación. Las tasas municipales y los costes de posibles obras de adaptación no los fijamos nosotros y se suman aparte."
+    "a": "No hay una cifra única: depende de la superficie, de si hay que levantar el estado real, de las actividades e instalaciones que existan y de la vía administrativa que corresponda. Tras el estudio previo te damos un presupuesto cerrado, desglosado por proyecto y dirección técnica. Las tasas municipales y los costes de posibles obras de adaptación no los fijamos nosotros y se suman aparte."
   },
   {
     "q": "¿Os desplazáis a polígonos y municipios de toda la provincia?",
-    "a": "Sí. Trabajamos en Almería capital y sus polígonos, Huércal de Almería, Viator, Pechina, Benahadux, Níjar, El Ejido, Roquetas de Mar, Vícar, Huércal-Overa y Albox, entre otros. Nos desplazamos a medir la nave y recoger los datos, y el resto del expediente lo gestionamos con firma digital FNMT, de modo que la tramitación no exige que te desplaces."
+    "a": "Sí. Trabajamos en Almería capital y sus polígonos, Huércal de Almería, Viator, Pechina, Benahadux, Níjar, El Ejido, Roquetas de Mar, Vícar, Huércal-Overa y Albox, entre otros. Nos desplazamos a medir la nave y recoger los datos, y te entregamos los proyectos y certificados con firma digital FNMT."
   }
 ];
 
@@ -103,7 +103,7 @@ const bloques = [
   },
   {
     "titulo": "Licencia o declaración responsable de la actividad",
-    "cuerpo": "Que la obra esté resuelta no basta: la actividad que se ejerce en la nave necesita su propio título ante el Ayuntamiento, ya sea licencia o declaración responsable. Cuál corresponde depende de la actividad concreta y del municipio, y lo determinamos en el estudio previo, sin darlo por supuesto. Redactamos el proyecto de actividad, que describe el uso, la maquinaria, las instalaciones, la protección contra incendios, la accesibilidad y las condiciones ambientales, y lo tramitamos por vía electrónica. Es el expediente habitual de talleres, almacenes, naves de logística, pequeña industria y centros de manipulado. Si ya tienes una licencia a nombre de un titular anterior o para otra actividad, revisamos si cubre lo que haces hoy."
+    "cuerpo": "Que la obra esté resuelta no basta: la actividad que se ejerce en la nave necesita su propio título ante el Ayuntamiento, ya sea licencia o declaración responsable. Cuál corresponde depende de la actividad concreta y del municipio, y lo determinamos en el estudio previo, sin darlo por supuesto. Redactamos el proyecto de actividad, que describe el uso, la maquinaria, las instalaciones, la protección contra incendios, la accesibilidad y las condiciones ambientales, y lo firmamos digitalmente. Es el expediente habitual de talleres, almacenes, naves de logística, pequeña industria y centros de manipulado. Si ya tienes una licencia a nombre de un titular anterior o para otra actividad, revisamos si cubre lo que haces hoy."
   },
   {
     "titulo": "Instalaciones y registro industrial",
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D modelo="nave">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Almería · Naves, almacenes y talleres"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Legalizar nave industrial en Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Regularizamos tu nave industrial, almacén o taller en tres frentes: la obra, la actividad y las instalaciones. Estudio previo, presupuesto cerrado y tramitación ante Ayuntamiento y Junta de Andalucía."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Regularizamos tu nave industrial, almacén o taller en tres frentes: la obra, la actividad y las instalaciones. Estudio previo, presupuesto cerrado, proyecto y dirección técnica."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Legalizar una nave industrial rara vez es un solo trámite. Una nave puede tener la obra en regla y no la actividad, o contar con licencia de actividad y no tener registradas sus instalaciones. Por eso la tratamos en tres capas: la edificación, la actividad que se ejerce dentro y las instalaciones de seguridad industrial. Cada una tiene su procedimiento, su administración y su documentación, y conviene resolverlas en orden y de forma coordinada para que los expedientes no se contradigan entre sí. Esta página se dirige a propietarios y arrendatarios de almacenes, talleres, naves logísticas y establecimientos industriales con papeles pendientes."}</p>
-          <p>{"Somos Abaco Ingeniería, oficina técnica de ingeniería dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de ejercicio. Redactamos y firmamos los proyectos y certificados, dirigimos la obra cuando procede y tramitamos ante el Ayuntamiento y la Junta de Andalucía. Firmamos con certificado digital FNMT, nos desplazamos a medir la nave en toda la provincia y respondemos en menos de 24 horas. Si tu nave es agrícola, o necesitas proyectar una nueva, tenemos páginas específicas, enlazadas más abajo."}</p>
+          <p>{"Somos Abaco Ingeniería, oficina técnica de ingeniería dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de ejercicio. Redactamos y firmamos los proyectos y certificados, dirigimos la obra cuando procede y legalizamos las instalaciones ante la Junta de Andalucía. Firmamos con certificado digital FNMT, nos desplazamos a medir la nave en toda la provincia y respondemos en menos de 24 horas. Si tu nave es agrícola, o necesitas proyectar una nueva, tenemos páginas específicas, enlazadas más abajo."}</p>
         </div>
       </section>
 

@@ -11,7 +11,7 @@ const path = "/licencia-bar-restaurante-malaga";
 
 export const metadata: Metadata = {
   title: "Licencia de apertura de bar en Málaga: proyecto y trámite",
-  description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local y el resto es online.",
+  description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.",
   keywords: ["licencia de apertura de bar en Málaga","licencia de apertura restaurante Málaga","licencia actividad bar Málaga","proyecto de actividad hostelería Málaga","abrir un bar en Málaga","licencia cafetería Málaga","salida de humos bar Málaga","traspaso de bar licencia Málaga","declaración responsable bar Málaga","ingeniero hostelería Málaga"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/licencia-bar-restaurante-malaga",
     siteName: "Abaco Ingeniería",
     title: "Licencia de apertura de bar en Málaga | Proyecto y trámite",
-    description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local y el resto es online.",
+    description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Licencia de apertura de bar en Málaga: proyecto de actividad y trámite – Abaco Ingeniería" }],
   },
-  twitter: { card: "summary_large_image", title: "Licencia de apertura de bar en Málaga | Proyecto y trámite", description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local y el resto es online.", images: ["/images/og-abaco.jpg"] },
+  twitter: { card: "summary_large_image", title: "Licencia de apertura de bar en Málaga | Proyecto y trámite", description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.", images: ["/images/og-abaco.jpg"] },
 };
 
 const serviceLd = {
@@ -46,7 +46,7 @@ const serviceLd = {
     { "@type": "AdministrativeArea", name: "Provincia de Málaga" },
   ],
   url: "https://www.ingenierial.es/licencia-bar-restaurante-malaga",
-  description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local y el resto es online.",
+  description: "Licencia de apertura de bar en Málaga: proyecto de actividad, salida de humos, ruido y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.",
 };
 
 const faqs = [
@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis en Marbella, Fuengirola o fuera de la capital?",
-    "a": "Sí. Nos desplazamos al local, en la capital, la Costa del Sol, la Axarquía, Antequera o la Serranía, y el resto del trámite es online, con firma digital con certificado FNMT. Cada municipio tiene su ayuntamiento y su sede electrónica, así que presentamos ante el que corresponda al local. Para Vélez-Málaga y la Axarquía tienes una página propia con su enlace en esta misma guía."
+    "a": "Sí. Nos desplazamos al local, en la capital, la Costa del Sol, la Axarquía, Antequera o la Serranía, y el proyecto te lo entregamos con firma digital FNMT. Cada municipio tiene su ayuntamiento y su sede electrónica, así que el proyecto se adapta al que corresponda al local. Para Vélez-Málaga y la Axarquía tienes una página propia con su enlace en esta misma guía."
   },
   {
     "q": "¿Cuánto cuesta y cuánto tarda la licencia de un bar en Málaga?",
@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "Declaración responsable o licencia, y certificado final",
-    "cuerpo": "Con el proyecto firmado digitalmente presentamos el trámite en la sede electrónica del Ayuntamiento de Málaga (sede.malaga.eu). Si en tu caso procede declaración responsable o licencia depende de la actividad y de cómo la vayas a explotar: no lo damos por hecho, lo decidimos en el estudio previo, con el local visto. Cuando las instalaciones están ejecutadas, emitimos el certificado técnico final de que lo ejecutado se ajusta al proyecto y reunimos los certificados de las instalaciones. Después seguimos el expediente y contestamos los requerimientos que lleguen. Para abrir un bar en Málaga conviene ir en este orden: estudio del local, proyecto, obras y certificado final; encargar las obras antes de saber qué exige el local es arriesgado."
+    "cuerpo": "El trámite se presenta, con el proyecto firmado digitalmente, en la sede electrónica del Ayuntamiento de Málaga (sede.malaga.eu). Si en tu caso procede declaración responsable o licencia depende de la actividad y de cómo la vayas a explotar: no lo damos por hecho, lo decidimos en el estudio previo, con el local visto. Cuando las instalaciones están ejecutadas, emitimos el certificado técnico final de que lo ejecutado se ajusta al proyecto y reunimos los certificados de las instalaciones. Nosotros llevamos la dirección técnica de la obra y firmamos el certificado final. Para abrir un bar en Málaga conviene ir en este orden: estudio del local, proyecto, obras y certificado final; encargar las obras antes de saber qué exige el local es arriesgado."
   }
 ];
 
@@ -134,7 +134,7 @@ export default function Page() {
         <Hero3D local="bar" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Hostelería Málaga · Visita y online"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de bar en Málaga: proyecto de actividad y trámite"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Proyecto de actividad y tramitación para tu licencia de apertura de bar en Málaga. Nos desplazamos a medir el local y resolvemos el resto online, con estudio previo y presupuesto cerrado antes de empezar."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Proyecto de actividad y dirección técnica para tu licencia de apertura de bar en Málaga. Nos desplazamos a medir el local y dirigimos la obra, con estudio previo y presupuesto cerrado antes de empezar."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -145,8 +145,8 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"La licencia de apertura de bar en Málaga no empieza en el Ayuntamiento, sino en el local. Un bajo del Centro histórico, un local del Soho, una cafetería junto al paseo marítimo de Pedregalejo o El Palo: cada uno tiene su propia ventilación, su propia salida de humos posible y sus propios vecinos encima. Por eso el primer paso es ver el local y comprobar qué actividad admite, antes de firmar el alquiler o el traspaso. Lo hacemos con ingeniero técnico industrial colegiado desde 1983: medimos el local, redactamos el proyecto de actividad, lo firmamos digitalmente con certificado FNMT y lo presentamos en la sede electrónica del Ayuntamiento."}</p>
-          <p>{"En Málaga nos desplazamos a medir el local y atendemos online el resto: planos, memoria, certificados y presentación. Lo mismo vale para la Costa del Sol (Marbella, Fuengirola, Torremolinos, Benalmádena, Estepona, Mijas), la Axarquía, Antequera o Ronda, aunque cada municipio tiene su propio ayuntamiento y es ante él donde se presenta el trámite. Con más de 40 años de trayectoria, preferimos decirte con franqueza si un local es viable: el presupuesto es cerrado antes de empezar y respondemos en menos de 24 h. Si el local no sale por humos, ventilación o ruido, mejor saberlo antes de firmar que después."}</p>
+          <p>{"La licencia de apertura de bar en Málaga no empieza en el Ayuntamiento, sino en el local. Un bajo del Centro histórico, un local del Soho, una cafetería junto al paseo marítimo de Pedregalejo o El Palo: cada uno tiene su propia ventilación, su propia salida de humos posible y sus propios vecinos encima. Por eso el primer paso es ver el local y comprobar qué actividad admite, antes de firmar el alquiler o el traspaso. Lo hacemos con ingeniero técnico industrial colegiado desde 1983: medimos el local, redactamos el proyecto de actividad, lo firmamos digitalmente con certificado FNMT y llevamos la dirección técnica."}</p>
+          <p>{"En Málaga nos desplazamos a medir el local y preparamos planos, memoria, dirección técnica y certificados. Lo mismo vale para la Costa del Sol (Marbella, Fuengirola, Torremolinos, Benalmádena, Estepona, Mijas), la Axarquía, Antequera o Ronda, aunque cada municipio tiene su propio ayuntamiento y es ante él donde se presenta el trámite. Con más de 40 años de trayectoria, preferimos decirte con franqueza si un local es viable: el presupuesto es cerrado antes de empezar y respondemos en menos de 24 h. Si el local no sale por humos, ventilación o ruido, mejor saberlo antes de firmar que después."}</p>
         </div>
       </section>
 

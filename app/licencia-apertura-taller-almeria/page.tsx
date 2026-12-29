@@ -11,7 +11,7 @@ const path = "/licencia-apertura-taller-almeria";
 
 export const metadata: Metadata = {
   title: "Licencia de apertura de taller mecánico en Almería",
-  description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visitamos el local, proyecto y trámite completo.",
+  description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visita al local, proyecto y dirección técnica.",
   keywords: ["licencia de apertura de taller mecánico en Almería","abrir un taller mecánico en Almería","licencia taller de chapa y pintura","licencia taller de motos","licencia lavadero de coches Almería","legalizar taller Almería","proyecto de taller mecánico Almería","licencia de actividad taller Almería","registro industrial taller Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/licencia-apertura-taller-almeria",
     siteName: "Abaco Ingeniería",
     title: "Licencia de apertura de taller mecánico en Almería",
-    description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visitamos el local, proyecto y trámite completo.",
+    description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visita al local, proyecto y dirección técnica.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Licencia de apertura de taller mecánico en Almería – Abaco Ingeniería" }],
   },
-  twitter: { card: "summary_large_image", title: "Licencia de apertura de taller mecánico en Almería", description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visitamos el local, proyecto y trámite completo.", images: ["/images/og-abaco.jpg"] },
+  twitter: { card: "summary_large_image", title: "Licencia de apertura de taller mecánico en Almería", description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visita al local, proyecto y dirección técnica.", images: ["/images/og-abaco.jpg"] },
 };
 
 const serviceLd = {
@@ -46,7 +46,7 @@ const serviceLd = {
     { "@type": "AdministrativeArea", name: "Provincia de Almería" },
   ],
   url: "https://www.ingenierial.es/licencia-apertura-taller-almeria",
-  description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visitamos el local, proyecto y trámite completo.",
+  description: "Licencia de apertura de taller mecánico en Almería: mecánica, chapa y pintura, motos y lavaderos. Visita al local, proyecto y dirección técnica.",
 };
 
 const faqs = [
@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     "q": "¿Cómo se legaliza un lavadero de coches en Almería?",
-    "a": "Un lavadero genera agua con detergentes, grasas e hidrocarburos que no pueden ir sin tratar a la red. Por eso el proyecto incluye la separación de grasas e hidrocarburos en los desagües, además de la instalación eléctrica en zona húmeda y el control del ruido de los equipos. Redactamos el proyecto, dirigimos la obra y tramitamos la apertura ante el Ayuntamiento."
+    "a": "Un lavadero genera agua con detergentes, grasas e hidrocarburos que no pueden ir sin tratar a la red. Por eso el proyecto incluye la separación de grasas e hidrocarburos en los desagües, además de la instalación eléctrica en zona húmeda y el control del ruido de los equipos. Redactamos el proyecto, dirigimos la obra y firmamos el certificado final."
   },
   {
     "q": "¿Quién se encarga de los aceites usados y las baterías?",
@@ -107,11 +107,11 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos",
-    "cuerpo": "Primero, la visita: vemos el local, hablamos de tu actividad y te decimos si es viable. Segundo, el estudio previo, donde fijamos el trámite que corresponde y las obras necesarias. Tercero, el proyecto técnico, con presupuesto cerrado desde el principio. Cuarto, la dirección de la obra de adecuación, si la hay: extracción, desagües, instalación eléctrica y protección contra incendios. Quinto, el certificado final de obra e instalaciones. Y sexto, la presentación de toda la documentación en la sede electrónica del Ayuntamiento con firma FNMT, además de la inscripción industrial en la Junta. Respondemos en 24 horas y trabajamos en toda la provincia, desde El Ejido o Roquetas de Mar hasta Vera."
+    "cuerpo": "Primero, la visita: vemos el local, hablamos de tu actividad y te decimos si es viable. Segundo, el estudio previo, donde fijamos el trámite que corresponde y las obras necesarias. Tercero, el proyecto técnico, con presupuesto cerrado desde el principio. Cuarto, la dirección de la obra de adecuación, si la hay: extracción, desagües, instalación eléctrica y protección contra incendios. Quinto, el certificado final de obra e instalaciones. Y sexto, la entrega de toda la documentación técnica con firma FNMT, también la que pide la inscripción industrial. Respondemos en 24 horas y trabajamos en toda la provincia, desde El Ejido o Roquetas de Mar hasta Vera."
   },
   {
     "titulo": "Traspaso o cambio de titular de un taller",
-    "cuerpo": "Si te ofrecen un taller que ya funciona, no des por buena la licencia sin revisarla. Antes de pagar el traspaso, comprobamos que la actividad está legalizada, que lo construido coincide con lo autorizado y que las instalaciones tienen su documentación en regla: eléctrica, extracción, separador de hidrocarburos y protección contra incendios. Un taller con obras no declaradas o sin separador puede darte problemas en la primera inspección. Si todo está correcto, tramitamos el cambio de titularidad ante el Ayuntamiento y actualizamos la inscripción industrial. Si falta algo, te lo decimos con claridad, para que renegocies el traspaso o legalices el taller antes de abrir."
+    "cuerpo": "Si te ofrecen un taller que ya funciona, no des por buena la licencia sin revisarla. Antes de pagar el traspaso, comprobamos que la actividad está legalizada, que lo construido coincide con lo autorizado y que las instalaciones tienen su documentación en regla: eléctrica, extracción, separador de hidrocarburos y protección contra incendios. Un taller con obras no declaradas o sin separador puede darte problemas en la primera inspección. Si todo está correcto, preparamos la documentación técnica para el cambio de titularidad y la inscripción industrial. Si falta algo, te lo decimos con claridad, para que renegocies el traspaso o legalices el taller antes de abrir."
   }
 ];
 
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D local="taller" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Talleres y lavaderos en Almería"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de taller mecánico en Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Si vas a abrir un taller mecánico en Almería, visitamos el local antes de que firmes, redactamos el proyecto, dirigimos la obra y presentamos la documentación en la sede electrónica del Ayuntamiento."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Si vas a abrir un taller mecánico en Almería, visitamos el local antes de que firmes, redactamos el proyecto, dirigimos la obra y firmamos el certificado final."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Un taller no es un local cualquiera: trabaja con aceites, baterías, gases de escape, pintura, aire comprimido y maquinaria de fuerza. Por eso abrir un taller mecánico en Almería exige un proyecto técnico bien hecho, que demuestre que el local soporta esa actividad con seguridad y sin molestar a los vecinos. Cubrimos talleres de mecánica, electricidad del automóvil, chapa y pintura, motos y lavaderos de coches. Esta página te explica qué suele pedirse en cada caso, qué conviene mirar antes de firmar el alquiler y en qué orden se hace el trámite, para que no pierdas tiempo ni dinero con un local que luego no pueda abrir."}</p>
-          <p>{"En Abaco Ingeniería somos una oficina técnica de ingeniería, con un ingeniero técnico industrial colegiado desde 1983. Redactamos y firmamos el proyecto, dirigimos la obra de adecuación cuando procede, emitimos el certificado final y lo tramitamos todo por la sede electrónica con firma FNMT. Antes de que te comprometas con el local, lo visitamos y te decimos si es viable. El presupuesto es cerrado. Llámanos al 670 607 830 o escríbenos y te respondemos en 24 horas, con una primera valoración de tu taller."}</p>
+          <p>{"En Abaco Ingeniería somos una oficina técnica de ingeniería, con un ingeniero técnico industrial colegiado desde 1983. Redactamos y firmamos el proyecto, dirigimos la obra de adecuación cuando procede y emitimos el certificado final. Antes de que te comprometas con el local, lo visitamos y te decimos si es viable. El presupuesto es cerrado. Llámanos al 670 607 830 o escríbenos y te respondemos en 24 horas, con una primera valoración de tu taller."}</p>
         </div>
       </section>
 

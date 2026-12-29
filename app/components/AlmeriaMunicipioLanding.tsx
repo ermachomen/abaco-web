@@ -48,7 +48,7 @@ export default function AlmeriaMunicipioLanding({
       containedInPlace: { "@type": "AdministrativeArea", name: "Almería" },
     },
     url: `${siteUrl}${path}`,
-    description: `Proyecto técnico y tramitación de licencia de actividad para locales e industrias en ${m.nombre}, Almería.`,
+    description: `Proyecto técnico y dirección técnica de licencia de actividad para locales e industrias en ${m.nombre}, Almería.`,
   };
 
   const faqLd = {
@@ -175,10 +175,7 @@ export default function AlmeriaMunicipioLanding({
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Ingeniero colegiado, presupuesto cerrado</h2>
           <p className="mt-4 text-slate-700 leading-relaxed">
             Oficina técnica con más de 40 años de experiencia e ingeniero
-            técnico industrial colegiado desde 1983. Redactamos el proyecto,
-            lo presentamos telemáticamente en la sede electrónica del
-            Ayuntamiento de {m.nombre} con firma digital FNMT y hacemos el
-            seguimiento hasta la resolución. Nos desplazamos al local
+            técnico industrial colegiado desde 1983. Redactamos el proyecto, llevamos la dirección técnica de la adecuación y firmamos el certificado final. Nos desplazamos al local
             y damos presupuesto cerrado desde el primer momento.
           </p>
         </div>

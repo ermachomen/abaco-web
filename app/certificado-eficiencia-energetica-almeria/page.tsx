@@ -5,7 +5,7 @@ const p: PaginaCertificado = {
   titulo: "Certificado Energético en Almería desde 50 € + IVA",
   descripcion: "Certificado energético en Almería y provincia para vender o alquilar piso, casa o local: visita, cálculo y registro en la Junta de Andalucía. Desde 50 € + IVA.",
   h1: "Certificado energético en Almería",
-  entrada: "Certificados de eficiencia energética para viviendas, locales y edificios de Almería y su provincia, con la visita y el registro incluidos en un precio cerrado.",
+  entrada: "Certificados de eficiencia energética para viviendas, locales y edificios de Almería y su provincia, con visita al inmueble y registro.",
   intro: [
     "Si vas a vender o alquilar un piso en Almería, un apartamento en Roquetas de Mar, una casa en Níjar o un local en El Ejido, necesitas el certificado de eficiencia energética antes de publicar el anuncio. Visitamos el inmueble, calculamos su letra y lo registramos en la Junta de Andalucía.",
     "En Almería pesan mucho el sol del verano y la orientación. Por eso las recomendaciones del certificado suelen centrarse en la protección solar, la cubierta, las ventanas y el equipo de aire acondicionado, que es donde más se nota cada mejora.",

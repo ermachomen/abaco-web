@@ -103,7 +103,7 @@ const bloques = [
   },
   {
     "titulo": "Qué se presenta con la declaración responsable",
-    "cuerpo": "La declaración se presenta con las obras e instalaciones terminadas y con las licencias urbanísticas que procedan, incluida en su caso la de utilización. La ordenanza de Almería pide, como mínimo, el modelo normalizado, el NIF o CIF con la representación, el justificante de la tasa, la referencia catastral con el recibo del IBI, el alta en el epígrafe del IAE y el nombre y la titulación del técnico. Si hay obras, además la licencia urbanística y el certificado final de obra. Si es una actividad inocua sin obras, el proyecto técnico de actividad, el certificado de ajuste al proyecto y fotografías. Nos encargamos de la parte técnica y de presentarlo."
+    "cuerpo": "La declaración se presenta con las obras e instalaciones terminadas y con las licencias urbanísticas que procedan, incluida en su caso la de utilización. La ordenanza de Almería pide, como mínimo, el modelo normalizado, el NIF o CIF con la representación, el justificante de la tasa, la referencia catastral con el recibo del IBI, el alta en el epígrafe del IAE y el nombre y la titulación del técnico. Si hay obras, además la licencia urbanística y el certificado final de obra. Si es una actividad inocua sin obras, el proyecto técnico de actividad, el certificado de ajuste al proyecto y fotografías. Nos encargamos de la parte técnica."
   },
   {
     "titulo": "Obras e instalaciones de una tienda",
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D local="tienda" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Tiendas y comercio minorista"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de local comercial o tienda en Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Abrir una tienda en Almería suele resolverse con declaración responsable, pero el local tiene que estar bien adecuado. Visitamos el local antes del alquiler, preparamos la documentación técnica y presentamos todo en la sede electrónica."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Abrir una tienda en Almería suele resolverse con declaración responsable, pero el local tiene que estar bien adecuado. Visitamos el local antes del alquiler, preparamos la documentación técnica y dirigimos la adecuación."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Abrir una tienda en Almería no suele exigir una licencia previa, pero tampoco basta con colgar el cartel. Para el comercio minorista de ropa, regalos, alimentación sin obrador o ferretería, la ley estatal sustituye la licencia previa por una declaración responsable o una comunicación previa cuando el establecimiento es permanente y tiene hasta 750 m² útiles de exposición y venta. Esa declaración afirma que cumples la normativa, que tienes la documentación y, cuando corresponda, un proyecto firmado por técnico competente. Lo que cambia de un local a otro es lo que hay detrás: obras, accesibilidad, escaparate, instalación eléctrica, climatización y salidas. Aquí te explicamos qué mirar antes de alquilar, qué se presenta y cuándo puedes abrir."}</p>
-          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Visitamos el local antes de que firmes el alquiler y te decimos si encaja con tu comercio, qué obras necesita y qué documentación hay que preparar. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación, firmamos el certificado final y presentamos todo en la sede electrónica del Ayuntamiento con firma digital FNMT. Trabajamos en Almería capital y en toda la provincia, y nos desplazamos al local. Te damos un presupuesto cerrado antes de empezar y respondemos en 24 horas. Cuéntanos qué vas a vender y cómo es el local, y te decimos por dónde empezar."}</p>
+          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Visitamos el local antes de que firmes el alquiler y te decimos si encaja con tu comercio, qué obras necesita y qué documentación hay que preparar. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación y firmamos el certificado final. Trabajamos en Almería capital y en toda la provincia, y nos desplazamos al local. Te damos un presupuesto cerrado antes de empezar y respondemos en 24 horas. Cuéntanos qué vas a vender y cómo es el local, y te decimos por dónde empezar."}</p>
         </div>
       </section>
 

@@ -12,7 +12,7 @@ const path = "/declaracion-responsable-actividad-almeria";
 export const metadata: Metadata = {
   title: "Declaración Responsable de Actividad y Apertura en Almería",
   description: "Declaración responsable de actividad y apertura en Almería: qué hay que presentar, cuándo hace falta proyecto o memoria técnica y quién lo firma. Ingeniero colegiado.",
-  keywords: ["declaración responsable actividad Almería","declaración responsable apertura Almería","actividad inocua Almería","licencia ambiental municipal Almería","comunicación previa actividad Almería","abrir negocio Almería declaración responsable","proyecto actividad técnico competente Almería","ingeniero técnico industrial Almería","Ley 2/2026 gestión ambiental Andalucía","tramitación licencia actividad Almería"],
+  keywords: ["declaración responsable actividad Almería","declaración responsable apertura Almería","actividad inocua Almería","licencia ambiental municipal Almería","comunicación previa actividad Almería","abrir negocio Almería declaración responsable","proyecto actividad técnico competente Almería","ingeniero técnico industrial Almería","Ley 2/2026 gestión ambiental Andalucía","ingeniero licencia actividad Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
     type: "article",
@@ -72,8 +72,8 @@ const faqs = [
     "a": "La comprobación posterior puede terminar en un requerimiento de subsanación o, si las deficiencias son sustanciales, en el cese de la actividad, con posibles responsabilidades para el titular. Por eso preparamos el expediente para que resista la inspección desde el primer día."
   },
   {
-    "q": "¿Podéis tramitar la declaración responsable si no estoy en Almería capital?",
-    "a": "Sí. Trabajamos en toda la provincia de Almería de forma presencial y en cualquier municipio 100% online con firma digital FNMT. Redactamos la documentación, la presentamos ante el ayuntamiento correspondiente y atendemos los requerimientos que surjan."
+    "q": "¿Podéis preparar la documentación de la declaración responsable si no estoy en Almería capital?",
+    "a": "Sí. Trabajamos en toda la provincia de Almería de forma presencial y en cualquier municipio 100% online con firma digital FNMT. Redactamos la documentación técnica, dirigimos la adecuación y firmamos los certificados."
   }
 ];
 
@@ -106,8 +106,8 @@ const bloques = [
     "cuerpo": "Al firmar la declaración responsable asumes que el local y la actividad cumplen la normativa desde el primer día y te comprometes a mantener ese cumplimiento. El ayuntamiento no desaparece: realiza una comprobación posterior y, si detecta deficiencias sustanciales, puede requerir su subsanación o acordar el cese de la actividad, con las responsabilidades que correspondan. Por eso la documentación que firmas no es un trámite: es tu respaldo. Preparar bien el expediente antes de presentarlo es la mejor forma de que esa comprobación llegue y no encuentre nada que reprochar."
   },
   {
-    "titulo": "Cómo lo tramitamos, del estudio previo a la apertura",
-    "cuerpo": "Empezamos con un estudio previo: revisamos la actividad, el local y su situación urbanística para confirmar si procede declaración responsable, comunicación previa o licencia ambiental. Después redactamos el proyecto o la memoria, reunimos los certificados y presentamos la declaración ante el Ayuntamiento de Almería o el municipio que corresponda, con firma digital FNMT. Te entregamos copia sellada para que puedas abrir y, si el ayuntamiento requiere algo, respondemos nosotros. Presupuesto cerrado, sin sorpresas, y acompañamiento hasta que tu negocio queda en regla."
+    "titulo": "Cómo trabajamos, del estudio previo al certificado final",
+    "cuerpo": "Empezamos con un estudio previo: revisamos la actividad, el local y su situación urbanística para confirmar si procede declaración responsable, comunicación previa o licencia ambiental. Después redactamos el proyecto o la memoria, llevamos la dirección técnica de la adecuación y firmamos el certificado final. Te entregamos la documentación técnica con firma digital FNMT, lista para acompañar a la declaración. Presupuesto cerrado, sin sorpresas."
   }
 ];
 
@@ -143,7 +143,7 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"Abrir tu negocio en Almería mediante declaración responsable de actividad significa poder empezar a operar el mismo día que presentas la documentación, sin esperar a que el ayuntamiento resuelva. Es el gran cambio del modelo actual: en las actividades inocuas y de baja incidencia, el control previo se sustituye por una comprobación posterior. Ahora bien, inmediato no quiere decir sin requisitos. Sigues necesitando un proyecto o una memoria técnica firmada por técnico competente, y eres tú, como titular, quien declara y asume que el local cumple. En Abaco Ingeniería redactamos esa documentación y tramitamos la declaración con firma digital, para que abras rápido y con respaldo técnico real."}</p>
+          <p>{"Abrir tu negocio en Almería mediante declaración responsable de actividad significa poder empezar a operar el mismo día que presentas la documentación, sin esperar a que el ayuntamiento resuelva. Es el gran cambio del modelo actual: en las actividades inocuas y de baja incidencia, el control previo se sustituye por una comprobación posterior. Ahora bien, inmediato no quiere decir sin requisitos. Sigues necesitando un proyecto o una memoria técnica firmada por técnico competente, y eres tú, como titular, quien declara y asume que el local cumple. En Abaco Ingeniería redactamos y firmamos esa documentación, para que abras rápido y con respaldo técnico real."}</p>
           <p>{"Muchos empresarios buscan la declaración responsable pensando que les evita el proyecto técnico, y no es así. Esa es la parte que más problemas genera cuando llega la inspección municipal. Como ingeniero técnico industrial colegiado desde 1983, valoro primero si tu actividad es realmente inocua o si necesita licencia ambiental municipal, redacto la documentación que corresponde y te explico qué firmas y de qué respondes. Trabajamos en Almería capital y provincia, de forma presencial o 100% online con firma digital FNMT, con estudio previo y presupuesto cerrado."}</p>
         </div>
       </section>

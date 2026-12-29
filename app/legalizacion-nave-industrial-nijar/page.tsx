@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     "q": "¿Podéis venir a una nave de San Isidro o de Los Grillos?",
-    "a": "Sí. Visitamos naves en el sector industrial Los Grillos de San Isidro, en el núcleo de San Isidro y en el resto del término. La visita sirve para medir, ver la actividad y revisar las instalaciones; el resto del expediente, con proyectos, certificados y tramitación, se resuelve online con firma digital FNMT, así que no necesitas desplazarte a ninguna parte."
+    "a": "Sí. Visitamos naves en el sector industrial Los Grillos de San Isidro, en el núcleo de San Isidro y en el resto del término. La visita sirve para medir, ver la actividad y revisar las instalaciones; después te entregamos los proyectos y certificados con firma digital FNMT."
   },
   {
     "q": "¿Puedo alquilar una nave en Níjar para un almacén de manipulado?",
@@ -99,7 +99,7 @@ const bloques = [
   },
   {
     "titulo": "Protección contra incendios en tu nave",
-    "cuerpo": "Con el Real Decreto 164/2025, cada establecimiento industrial se clasifica por tipo, de A a E, y por nivel de riesgo intrínseco, y de ahí se deduce qué protección necesita. Dos naves del mismo tamaño pueden resultar muy distintas: no pesa igual un almacén de producto envasado que un taller con combustibles. En las naves que revisamos suele faltar la clasificación justificada, la señalización al día, el alumbrado de emergencia completo o el mantenimiento acreditado de los equipos, que se rige por el Real Decreto 513/2017, RIPCI. Una vez visto el caso, preparamos el proyecto o la memoria y el certificado que correspondan y los registramos."
+    "cuerpo": "Con el Real Decreto 164/2025, cada establecimiento industrial se clasifica por tipo, de A a E, y por nivel de riesgo intrínseco, y de ahí se deduce qué protección necesita. Dos naves del mismo tamaño pueden resultar muy distintas: no pesa igual un almacén de producto envasado que un taller con combustibles. En las naves que revisamos suele faltar la clasificación justificada, la señalización al día, el alumbrado de emergencia completo o el mantenimiento acreditado de los equipos, que se rige por el Real Decreto 513/2017, RIPCI. Una vez visto el caso, preparamos el proyecto o la memoria y el certificado que correspondan y los firmamos."
   },
   {
     "titulo": "Instalación eléctrica y energía",
@@ -110,8 +110,8 @@ const bloques = [
     "cuerpo": "La compraventa o el alquiler de una nave en uso, cuando el nuevo titular necesita licencia a su nombre y certificados al día. El cambio de actividad, por ejemplo de almacén a manipulado o de almacén a taller. La ampliación con altillos, cubiertas, cámaras u oficinas, donde la parte no industrial se somete al Código Técnico, Real Decreto 314/2006, en lo que aplique. La nave antigua sin papeles, cuya situación urbanística se estudia antes de proponer nada. Y los requerimientos de inspección, que piden documentación concreta. En todos ellos el primer paso es el mismo: ver la nave y contrastar lo construido con lo que consta en los papeles."
   },
   {
-    "titulo": "De la visita a la tramitación",
-    "cuerpo": "La visita a la nave es el punto de partida: tomamos datos, medimos y valoramos las instalaciones. Con ella redactamos el diagnóstico y el estudio previo, donde vas a ver qué falta y en qué orden resolverlo. Después te damos un presupuesto cerrado. Si lo aceptas, elaboramos y firmamos los proyectos, memorias y certificados con firma digital FNMT y los presentamos ante el Ayuntamiento y la Delegación de Industria de la Junta. Todo ello online, de modo que no hacen falta más desplazamientos. Te informamos en cada fase, respondemos en 24 h y te decimos con claridad qué depende de nosotros y qué de la administración."
+    "titulo": "De la visita al certificado final",
+    "cuerpo": "La visita a la nave es el punto de partida: tomamos datos, medimos y valoramos las instalaciones. Con ella redactamos el diagnóstico y el estudio previo, donde vas a ver qué falta y en qué orden resolverlo. Después te damos un presupuesto cerrado. Si lo aceptas, elaboramos y firmamos los proyectos, memorias y certificados con firma digital FNMT y presentamos las instalaciones ante la Delegación de Industria de la Junta. Todo ello online, de modo que no hacen falta más desplazamientos. Te informamos en cada fase, respondemos en 24 h y te decimos con claridad qué depende de nosotros y qué de la administración."
   }
 ];
 
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"El término de Níjar es extenso y su actividad industrial está repartida. Hay naves en los núcleos agrícolas de Campohermoso y San Isidro, vinculadas en buena medida a la producción hortícola de la zona, y otras en polígonos de uso más variado. Esa dispersión complica algo que en otros sitios se resuelve con una llamada: encontrar a un técnico que se desplace de verdad a la nave. Nosotros vamos. Visitamos la nave, medimos, vemos qué actividad se hace y qué instalaciones hay, y con eso te decimos si lo que tienes está en orden, si falta algo y por dónde conviene empezar, sin presupuestos a ciegas."}</p>
-          <p>{"Somos un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia. Redactamos y firmamos proyectos, memorias técnicas y certificados de baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad, y los tramitamos ante el Ayuntamiento y la Delegación de Industria de la Junta. Tras la visita, el expediente se gestiona online con firma digital FNMT, lo que evita desplazamientos innecesarios en un término tan grande como el de Níjar, y te permite seguir cada paso sin perder jornadas de trabajo. Estudio previo, presupuesto cerrado y respuesta en 24 h."}</p>
+          <p>{"Somos un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia. Redactamos y firmamos proyectos, memorias técnicas y certificados de baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad, y presentamos las instalaciones ante la Delegación de Industria de la Junta. Tras la visita, te entregamos los proyectos y certificados con firma digital FNMT, algo práctico en un término tan grande como el de Níjar. Estudio previo, presupuesto cerrado y respuesta en 24 h."}</p>
         </div>
       </section>
 

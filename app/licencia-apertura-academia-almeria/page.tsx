@@ -11,7 +11,7 @@ const path = "/licencia-apertura-academia-almeria";
 
 export const metadata: Metadata = {
   title: "Licencia de apertura de academia en Almería",
-  description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos la documentación y la presentamos.",
+  description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos el proyecto y dirigimos la adecuación.",
   keywords: ["licencia de apertura de academia en Almería","abrir una academia en Almería","licencia academia de idiomas Almería","licencia academia de oposiciones","licencia academia de refuerzo escolar","licencia academia de baile Almería","declaración responsable academia Almería","proyecto de actividad academia","legalizar academia Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/licencia-apertura-academia-almeria",
     siteName: "Abaco Ingeniería",
     title: "Licencia de apertura de academia en Almería",
-    description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos la documentación y la presentamos.",
+    description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos el proyecto y dirigimos la adecuación.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Licencia de apertura de academia en Almería – Abaco Ingeniería" }],
   },
-  twitter: { card: "summary_large_image", title: "Licencia de apertura de academia en Almería", description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos la documentación y la presentamos.", images: ["/images/og-abaco.jpg"] },
+  twitter: { card: "summary_large_image", title: "Licencia de apertura de academia en Almería", description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos el proyecto y dirigimos la adecuación.", images: ["/images/og-abaco.jpg"] },
 };
 
 const serviceLd = {
@@ -46,7 +46,7 @@ const serviceLd = {
     { "@type": "AdministrativeArea", name: "Provincia de Almería" },
   ],
   url: "https://www.ingenierial.es/licencia-apertura-academia-almeria",
-  description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos la documentación y la presentamos.",
+  description: "Licencia de apertura de academia en Almería: idiomas, refuerzo, oposiciones y formación. Visitamos el local, redactamos el proyecto y dirigimos la adecuación.",
 };
 
 const faqs = [
@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     "q": "¿Qué documentos piden para presentar la declaración responsable?",
-    "a": "Piden el modelo normalizado, el NIF o CIF, el justificante de la tasa, la referencia catastral, el alta en el IAE y los datos del técnico. Con obras, la licencia urbanística y el certificado final. Sin obras, el proyecto técnico de actividad, el certificado de ajuste al proyecto y fotografías. Nosotros reunimos la parte técnica y la presentamos en la sede electrónica."
+    "a": "Piden el modelo normalizado, el NIF o CIF, el justificante de la tasa, la referencia catastral, el alta en el IAE y los datos del técnico. Con obras, la licencia urbanística y el certificado final. Sin obras, el proyecto técnico de actividad, el certificado de ajuste al proyecto y fotografías. Nosotros preparamos y firmamos la parte técnica."
   },
   {
     "q": "¿Puedo dar clases desde el día en que presento la declaración?",
@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "Qué documentación se presenta",
-    "cuerpo": "La declaración responsable lleva el modelo normalizado, el NIF o CIF y la representación, el justificante de pago de la tasa, la referencia catastral (con el recibo del IBI), el alta en el epígrafe del IAE y el nombre y la titulación del técnico. Si hay obras, se añaden la licencia urbanística y el certificado final de obra. Si no hay obras, se aporta el proyecto técnico de actividad, el certificado de ajuste al proyecto y fotografías del local. La declaración se presenta con las obras e instalaciones terminadas y no te exime de otras licencias o autorizaciones que apliquen. Nos ocupamos de reunir y presentar todo con firma digital FNMT."
+    "cuerpo": "La declaración responsable lleva el modelo normalizado, el NIF o CIF y la representación, el justificante de pago de la tasa, la referencia catastral (con el recibo del IBI), el alta en el epígrafe del IAE y el nombre y la titulación del técnico. Si hay obras, se añaden la licencia urbanística y el certificado final de obra. Si no hay obras, se aporta el proyecto técnico de actividad, el certificado de ajuste al proyecto y fotografías del local. La declaración se presenta con las obras e instalaciones terminadas y no te exime de otras licencias o autorizaciones que apliquen. Nosotros preparamos la parte técnica, con firma digital FNMT."
   },
   {
     "titulo": "Abrir, revisiones posteriores y traspasos",
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D local="academia" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Academias y centros de formación"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de academia en Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Si vas a abrir una academia de idiomas, refuerzo, oposiciones o formación en Almería, visitamos el local antes de que firmes el alquiler, redactamos la documentación técnica y la presentamos en la sede electrónica del Ayuntamiento."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Si vas a abrir una academia de idiomas, refuerzo, oposiciones o formación en Almería, visitamos el local antes de que firmes el alquiler, redactamos la documentación técnica y dirigimos la adecuación."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Una academia parece una actividad sencilla, pero el local tiene que acoger a mucha gente a la vez en espacios pequeños. Las aulas, el aforo, las puertas de salida, el alumbrado de emergencia, los aseos y el acceso para personas con movilidad reducida son los puntos donde suelen aparecer los problemas, sobre todo cuando el local fue antes una tienda, una oficina o una vivienda. Esta página te explica qué trámite suele corresponder a una academia en Almería, qué conviene mirar antes de alquilar y cómo ordenamos el proceso para que abras con la documentación en regla y sin sorpresas con el Ayuntamiento."}</p>
-          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación del local si hace falta obra, firmamos el certificado final y presentamos el expediente en la sede electrónica del Ayuntamiento con firma digital FNMT. Antes de que firmes el alquiler visitamos el local y te contamos qué tiene y qué le falta. Te damos un presupuesto cerrado antes de empezar y respondemos en 24 horas. Trabajamos en Almería capital y en toda la provincia, y nos desplazamos al local para verlo con la actividad que tienes en mente."}</p>
+          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Redactamos el proyecto de actividad o la documentación técnica, dirigimos la adecuación del local si hace falta obra y firmamos el certificado final. Antes de que firmes el alquiler visitamos el local y te contamos qué tiene y qué le falta. Te damos un presupuesto cerrado antes de empezar y respondemos en 24 horas. Trabajamos en Almería capital y en toda la provincia, y nos desplazamos al local para verlo con la actividad que tienes en mente."}</p>
         </div>
       </section>
 

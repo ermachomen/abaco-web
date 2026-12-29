@@ -238,10 +238,10 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-navy">
-                {esPericial ? "Inspección, informe y ratificación" : "Visita y trámite online"}
+                {esPericial ? "Inspección, informe y ratificación" : "Visita y firma digital"}
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-                {esPericial ? "Vamos a verlo, lo escribimos y lo defendemos" : "Tramitación sin desplazamientos, estés donde estés"}
+                {esPericial ? "Vamos a verlo, lo escribimos y lo defendemos" : "Sin desplazamientos, estés donde estés"}
               </h2>
               <p className="mt-5 text-base leading-8 text-slate-600">
                 {esPericial

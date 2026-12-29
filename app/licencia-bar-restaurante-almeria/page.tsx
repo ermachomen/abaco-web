@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Licencia de Apertura Bar y Restaurante en Almería",
-    description: "Guía y tramitación con ingeniero colegiado.",
+    description: "Proyecto y dirección técnica con ingeniero colegiado.",
     images: ["/images/og-abaco.jpg"],
   },
 };
@@ -71,7 +71,7 @@ const serviceLd = {
   ],
   url: `${siteUrl}${path}`,
   description:
-    "Proyecto técnico y tramitación de licencia de apertura para bares, restaurantes, cafeterías y locales de hostelería en Almería.",
+    "Proyecto técnico y dirección técnica para la licencia de apertura de bares, restaurantes, cafeterías y locales de hostelería en Almería.",
 };
 
 const faqs = [
@@ -157,9 +157,8 @@ export default function LicenciaBarRestauranteAlmeria() {
             Licencia de Apertura para Bar y Restaurante en Almería
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">
-            Proyecto técnico y tramitación completa para abrir tu bar,
-            restaurante, cafetería o local de hostelería en Almería. Visita al local, presupuesto cerrado y gestión ante el
-            Ayuntamiento hasta la apertura.
+            Proyecto técnico y dirección técnica para abrir tu bar,
+            restaurante, cafetería o local de hostelería en Almería. Visita al local, presupuesto cerrado y certificado final firmado por ingeniero.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
@@ -214,8 +213,8 @@ export default function LicenciaBarRestauranteAlmeria() {
           <li><strong>2. Presupuesto cerrado</strong> — sin sorpresas. Si el local no es viable, te lo decimos antes de redactar el proyecto.</li>
           <li><strong>3. Redacción del proyecto técnico</strong> — memoria, planos, cálculos y anexos.</li>
           <li><strong>4. Visado colegial</strong> cuando lo exija la actividad.</li>
-          <li><strong>5. Presentación telemática</strong> en el Ayuntamiento de Almería (o municipio correspondiente).</li>
-          <li><strong>6. Seguimiento</strong> hasta la apertura efectiva y respuesta a cualquier requerimiento municipal.</li>
+          <li><strong>5. Dirección técnica</strong> de la adecuación del local y de sus instalaciones.</li>
+          <li><strong>6. Certificado final</strong> firmado por ingeniero colegiado.</li>
         </ol>
       </section>
 
@@ -253,7 +252,7 @@ export default function LicenciaBarRestauranteAlmeria() {
           Son honorarios orientativos del proyecto, sin tasas municipales ni obra. Aquí tienes la{" "}
           <Link href="/precio-licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">tabla de precios completa</Link>.
         </p>
-        <h3 className="mt-10 text-xl font-semibold">Dónde tramitamos licencias de bar en la provincia</h3>
+        <h3 className="mt-10 text-xl font-semibold">Dónde hacemos proyectos de bar en la provincia</h3>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           {[
             ["roquetas-de-mar", "Roquetas de Mar y Aguadulce"],

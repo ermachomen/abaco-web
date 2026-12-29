@@ -67,7 +67,7 @@ const serviceLd = {
   areaServed: { "@type": "AdministrativeArea", name: "Almería" },
   url: `${siteUrl}${path}`,
   description:
-    "Presupuesto orientativo de la licencia de actividad en Almería y gestión completa del trámite.",
+    "Presupuesto orientativo del proyecto y la dirección técnica para la licencia de actividad en Almería.",
 };
 
 const faqs = [

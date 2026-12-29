@@ -11,7 +11,7 @@ const path = "/licencia-bar-restaurante-granada";
 
 export const metadata: Metadata = {
   title: "Licencia de apertura de bar en Granada · Proyecto técnico",
-  description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local y el resto es online.",
+  description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.",
   keywords: ["licencia de apertura de bar en Granada","licencia de apertura restaurante Granada","licencia de actividad bar Granada","abrir un bar en Granada","proyecto de actividad hostelería Granada","licencia de apertura Albaicín","licencia de hostelería Granada","salida de humos bar Granada","traspaso de bar Granada licencia","cambio de titularidad bar Granada"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -20,16 +20,16 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/licencia-bar-restaurante-granada",
     siteName: "Abaco Ingeniería",
     title: "Licencia de apertura de bar en Granada: ingeniero colegiado",
-    description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local y el resto es online.",
-    images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Licencia de apertura de bar en Granada: proyecto de actividad y tramitación – Abaco Ingeniería" }],
+    description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.",
+    images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Licencia de apertura de bar en Granada: proyecto de actividad y dirección técnica – Abaco Ingeniería" }],
   },
-  twitter: { card: "summary_large_image", title: "Licencia de apertura de bar en Granada: ingeniero colegiado", description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local y el resto es online.", images: ["/images/og-abaco.jpg"] },
+  twitter: { card: "summary_large_image", title: "Licencia de apertura de bar en Granada: ingeniero colegiado", description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.", images: ["/images/og-abaco.jpg"] },
 };
 
 const serviceLd = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Licencia de apertura de bar en Granada: proyecto de actividad y tramitación",
+  name: "Licencia de apertura de bar en Granada: proyecto de actividad y dirección técnica",
   provider: {
     "@type": "ProfessionalService",
     "@id": "https://www.ingenierial.es/#organization",
@@ -46,7 +46,7 @@ const serviceLd = {
     { "@type": "AdministrativeArea", name: "Provincia de Granada" },
   ],
   url: "https://www.ingenierial.es/licencia-bar-restaurante-granada",
-  description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local y el resto es online.",
+  description: "Licencia de apertura de bar en Granada: proyecto de actividad, salida de humos y trámite en sede electrónica. Medimos el local, redactamos el proyecto y dirigimos la obra.",
 };
 
 const faqs = [
@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     "q": "¿Qué debo revisar si voy a coger un bar en traspaso en Granada?",
-    "a": "Comprueba, antes de pagar el traspaso, que la actividad que se ejerce tiene su título de apertura y que el local encaja con lo que tú quieres hacer: añadir cocina, terraza o música cambia las exigencias. Nosotros revisamos la documentación y las instalaciones en una visita, te decimos si hay que adaptar algo y tramitamos el cambio de titularidad ante el Ayuntamiento de Granada."
+    "a": "Comprueba, antes de pagar el traspaso, que la actividad que se ejerce tiene su título de apertura y que el local encaja con lo que tú quieres hacer: añadir cocina, terraza o música cambia las exigencias. Nosotros revisamos la documentación y las instalaciones en una visita, te decimos si hay que adaptar algo y preparamos la documentación técnica del cambio de titularidad."
   },
   {
     "q": "¿Es posible instalar salida de humos en un edificio de viviendas del Centro?",
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis en toda la provincia de Granada?",
-    "a": "Sí. Nos desplazamos para ver y medir el local y hacemos online el resto: firma con certificado digital FNMT, presentación en la sede electrónica y seguimiento del expediente. Atendemos la ciudad, el área metropolitana, Motril y Almuñécar. Respondemos en menos de 24 h. Llámanos al 670 607 830."
+    "a": "Sí. Nos desplazamos para ver y medir el local y te entregamos el proyecto firmado con certificado digital FNMT. Atendemos la ciudad, el área metropolitana, Motril y Almuñécar. Respondemos en menos de 24 h. Llámanos al 670 607 830."
   }
 ];
 
@@ -84,7 +84,7 @@ const breadcrumbLd = {
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl },
     { "@type": "ListItem", position: 2, name: "Licencias", item: "https://www.ingenierial.es/licencia-de-actividad" },
-    { "@type": "ListItem", position: 3, name: "Licencia de apertura de bar en Granada: proyecto de actividad y tramitación", item: "https://www.ingenierial.es/licencia-bar-restaurante-granada" },
+    { "@type": "ListItem", position: 3, name: "Licencia de apertura de bar en Granada: proyecto de actividad y dirección técnica", item: "https://www.ingenierial.es/licencia-bar-restaurante-granada" },
   ],
 };
 
@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "Declaración responsable o licencia, certificado final y traspasos",
-    "cuerpo": "Si la licencia de actividad de un bar en Granada se tramita por declaración responsable o por licencia depende de la actividad concreta, y lo decidimos en el estudio previo. En ambos casos la gestión se hace en la sede electrónica del Ayuntamiento de Granada (sede.granada.org), con firma digital FNMT. Al terminar las obras emitimos el certificado final, que acredita que el local ejecutado coincide con el proyecto y con sus instalaciones. Si coges un bar en traspaso, comprobamos antes de que firmes si la actividad existente tiene su título y si encaja con lo que quieres hacer, y gestionamos el cambio de titularidad ante el Ayuntamiento. Un traspaso sin esa revisión puede dejarte con un local que no puedes abrir como esperabas."
+    "cuerpo": "Si la licencia de actividad de un bar en Granada se tramita por declaración responsable o por licencia depende de la actividad concreta, y lo decidimos en el estudio previo. En ambos casos el trámite se presenta en la sede electrónica del Ayuntamiento de Granada (sede.granada.org). Al terminar las obras emitimos el certificado final, que acredita que el local ejecutado coincide con el proyecto y con sus instalaciones. Si coges un bar en traspaso, comprobamos antes de que firmes si la actividad existente tiene su título y si encaja con lo que quieres hacer, y preparamos la documentación técnica del cambio de titularidad. Un traspaso sin esa revisión puede dejarte con un local que no puedes abrir como esperabas."
   }
 ];
 
@@ -126,15 +126,15 @@ export default function Page() {
           <li aria-hidden>›</li>
           <li><Link href="/licencia-de-actividad" className="hover:text-slate-900">Licencias</Link></li>
           <li aria-hidden>›</li>
-          <li aria-current="page" className="text-slate-700">{"Licencia de apertura de bar en Granada: proyecto de actividad y tramitación"}</li>
+          <li aria-current="page" className="text-slate-700">{"Licencia de apertura de bar en Granada: proyecto de actividad y dirección técnica"}</li>
         </ol>
       </nav>
 
       <section className="bg-slate-900 text-white">
         <Hero3D local="bar" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Granada · Desplazamiento y online"}</p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de bar en Granada: proyecto de actividad y tramitación"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Ingeniero técnico industrial colegiado desde 1983. Nos desplazamos a medir tu local en Granada y llevamos el resto online: proyecto de actividad, salida de humos, trámite en sede electrónica y certificado final. Estudio previo y presupuesto cerrado."}</p>
+          <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de bar en Granada: proyecto de actividad y dirección técnica"}</h1>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Ingeniero técnico industrial colegiado desde 1983. Nos desplazamos a medir tu local en Granada y preparamos el proyecto de actividad, la salida de humos, la dirección técnica y el certificado final. Estudio previo y presupuesto cerrado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -146,7 +146,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La licencia de apertura de bar en Granada empieza mucho antes de presentar ningún papel: empieza al elegir el local. Un bar de tapeo en el Centro, un restaurante en el Realejo o una cafetería junto a la zona universitaria de Pedro Antonio de Alarcón comparten trámite, pero no los mismos problemas. Cambian el edificio, los vecinos de las plantas superiores, la posibilidad de sacar humos y, a veces, la protección del entorno. Somos una oficina técnica de ingeniería con más de 40 años de trayectoria y redactamos el proyecto de actividad que acredita que tu local cumple, antes de que pagues un traspaso o firmes un alquiler."}</p>
-          <p>{"Nuestro trabajo en Granada es práctico. Nos desplazamos a ver y medir el local, comprobamos qué se puede hacer con la salida de humos, los accesos y las instalaciones existentes, y te decimos con franqueza si abrir un bar en Granada ahí es viable. Si lo es, el resto del expediente va online: firmamos con certificado digital FNMT, presentamos en la sede electrónica del Ayuntamiento de Granada y atendemos los requerimientos que lleguen. Atendemos la ciudad, el área metropolitana, Motril y Almuñécar. El presupuesto es cerrado antes de empezar y respondemos en menos de 24 h."}</p>
+          <p>{"Nuestro trabajo en Granada es práctico. Nos desplazamos a ver y medir el local, comprobamos qué se puede hacer con la salida de humos, los accesos y las instalaciones existentes, y te decimos con franqueza si abrir un bar en Granada ahí es viable. Si lo es, redactamos el proyecto, lo firmamos con certificado digital FNMT y llevamos la dirección técnica de la obra. Atendemos la ciudad, el área metropolitana, Motril y Almuñécar. El presupuesto es cerrado antes de empezar y respondemos en menos de 24 h."}</p>
         </div>
       </section>
 

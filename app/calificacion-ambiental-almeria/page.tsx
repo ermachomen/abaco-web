@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     "q": "¿La calificación ambiental sustituye a la licencia de obras?",
-    "a": "No. En Almería capital la ordenanza integra la calificación ambiental en la licencia de obras, y después se necesitan la licencia de utilización y la declaración responsable de inicio. Son pasos distintos que se encadenan. Si hay obras, también el certificado final. Te ordenamos los pasos según tu local y tu actividad, y los presentamos con firma digital FNMT."
+    "a": "No. En Almería capital la ordenanza integra la calificación ambiental en la licencia de obras, y después se necesitan la licencia de utilización y la declaración responsable de inicio. Son pasos distintos que se encadenan. Si hay obras, también el certificado final. Te ordenamos los pasos según tu local y tu actividad, y firmamos la documentación técnica."
   }
 ];
 
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La calificación ambiental es el control municipal de los efectos ambientales que una actividad puede causar en su entorno. En Andalucía la regula la Ley 7/2007 de Gestión Integrada de la Calidad Ambiental (GICA), y se aplica a las actividades del Anexo I. No es un trámite que afecte a todos los negocios: una oficina, una peluquería o una tienda de ropa no figuran en ese anexo. Pero a quien monta un bar, un gimnasio, un taller o una carnicería le condiciona el calendario entero de la apertura, porque debe estar resuelta antes de poder abrir. Esta página explica cuándo se exige y cómo se prepara."}</p>
-          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Redactamos el proyecto de actividad y el análisis ambiental que exige la ley, dirigimos la adecuación del local, firmamos el certificado final y presentamos el expediente en la sede electrónica del Ayuntamiento con firma digital FNMT. Visitamos el local antes de que firmes el alquiler, para que sepas si la actividad que quieres montar necesita calificación y qué obras te harán falta. Presupuesto cerrado antes de empezar y respuesta en 24 horas. Trabajamos en Almería capital y en toda la provincia, y nos desplazamos al local."}</p>
+          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Redactamos el proyecto de actividad y el análisis ambiental que exige la ley, dirigimos la adecuación del local y firmamos el certificado final. Visitamos el local antes de que firmes el alquiler, para que sepas si la actividad que quieres montar necesita calificación y qué obras te harán falta. Presupuesto cerrado antes de empezar y respuesta en 24 horas. Trabajamos en Almería capital y en toda la provincia, y nos desplazamos al local."}</p>
         </div>
       </section>
 

@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     "q": "¿Vais también a naves fuera del polígono?",
-    "a": "Sí. Vamos al Polígono Industrial de Huércal-Overa, a las pedanías y a las naves aisladas en suelo rústico. Visitamos la nave y el resto del expediente se tramita online con firma digital FNMT."
+    "a": "Sí. Vamos al Polígono Industrial de Huércal-Overa, a las pedanías y a las naves aisladas en suelo rústico. Visitamos la nave y te entregamos los proyectos y certificados con firma digital FNMT."
   },
   {
     "q": "¿Puedo alquilar una nave en Huércal-Overa para un almacén?",
@@ -111,7 +111,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos en Huércal-Overa",
-    "cuerpo": "La visita es presencial y sirve para tomar datos y diagnosticar; nos desplazamos a la nave, esté en un polígono o aislada. Con esos datos preparamos un estudio previo y un presupuesto cerrado, para que sepas qué vas a pagar antes de empezar. Después redactamos y firmamos el proyecto, las memorias técnicas y los certificados que haga falta, y los presentamos ante el Ayuntamiento y la Delegación de Industria de la Junta. Todo el trámite posterior es online, con firma digital FNMT. Contestamos en 24 horas y te explicamos cada paso con claridad, sin prometer resultados que dependen de la administración."
+    "cuerpo": "La visita es presencial y sirve para tomar datos y diagnosticar; nos desplazamos a la nave, esté en un polígono o aislada. Con esos datos preparamos un estudio previo y un presupuesto cerrado, para que sepas qué vas a pagar antes de empezar. Después redactamos y firmamos el proyecto, las memorias técnicas y los certificados que haga falta, y presentamos las instalaciones ante la Delegación de Industria de la Junta. Todo se entrega con firma digital FNMT. Contestamos en 24 horas y te explicamos cada paso con claridad, sin prometer resultados que dependen de la administración."
   }
 ];
 
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Huércal-Overa, con unos 20.860 habitantes, es uno de los núcleos del Levante Almeriense. Sus naves y almacenes atienden actividades muy variadas, desde talleres y almacenaje hasta pequeña industria y servicios al campo, y es frecuente que hayan crecido por fases, con ampliaciones y cambios de uso que nunca llegaron al expediente. Cuando llega una compraventa, un alquiler, una financiación o un requerimiento, esa diferencia entre lo construido y lo documentado aparece de golpe. Nos desplazamos a tu nave, revisamos qué hay y te decimos qué falta antes de que gastes en proyectos."}</p>
-          <p>{"Trabajamos en el Polígono Industrial de Huércal-Overa, en las pedanías y en las naves aisladas del término. Un ingeniero técnico industrial colegiado desde 1983 firma los proyectos, memorias técnicas y certificados, y tramitamos ante el Ayuntamiento y ante la Delegación de Industria de la Junta. Tras la visita, todo se hace online con firma digital FNMT. Estudio previo, presupuesto cerrado y respuesta en 24 horas."}</p>
+          <p>{"Trabajamos en el Polígono Industrial de Huércal-Overa, en las pedanías y en las naves aisladas del término. Un ingeniero técnico industrial colegiado desde 1983 firma los proyectos, memorias técnicas y certificados, y presentamos las instalaciones ante la Delegación de Industria de la Junta. Tras la visita, redactamos y firmamos los proyectos con firma digital FNMT. Estudio previo, presupuesto cerrado y respuesta en 24 horas."}</p>
         </div>
       </section>
 

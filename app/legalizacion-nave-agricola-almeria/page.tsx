@@ -65,7 +65,7 @@ const faqs = [
   },
   {
     "q": "Cuánto cuesta legalizar una nave agrícola?",
-    "a": "Depende de la superficie, de si hay que levantar lo ya construido y de la vía administrativa que corresponda. Damos siempre presupuesto cerrado tras el estudio previo, desglosando proyecto, visado si procede y tramitación, para que sepas el coste total antes de empezar. A ese importe hay que sumar las tasas municipales, que no dependen de nosotros."
+    "a": "Depende de la superficie, de si hay que levantar lo ya construido y de la vía administrativa que corresponda. Damos siempre presupuesto cerrado tras el estudio previo, desglosando proyecto, visado si procede y dirección técnica, para que sepas el coste total antes de empezar. A ese importe hay que sumar las tasas municipales, que no dependen de nosotros."
   },
   {
     "q": "Hace falta visado del colegio profesional?",
@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "Os desplazáis a la finca para medir?",
-    "a": "Sí. Nos desplazamos por toda la provincia de Almería para la toma de datos y las mediciones, que en regularizaciones son imprescindibles porque hay que documentar lo realmente ejecutado. El resto del expediente se gestiona en remoto con firma digital FNMT."
+    "a": "Sí. Nos desplazamos por toda la provincia de Almería para la toma de datos y las mediciones, que en regularizaciones son imprescindibles porque hay que documentar lo realmente ejecutado. Los proyectos y certificados te los entregamos con firma digital FNMT."
   }
 ];
 
@@ -99,7 +99,7 @@ const bloques = [
   },
   {
     "titulo": "Caseta de aperos, caseta de riego y balsa",
-    "cuerpo": "No es lo mismo una caseta de aperos que una nave: el planeamiento suele tratarlas de forma distinta en superficie y condiciones, y clasificar mal la construcción es motivo habitual de requerimiento. Tramitamos también la caseta de riego con su cabezal y la balsa asociada a la explotación, que en muchas fincas van en el mismo expediente que la nave porque forman una unidad funcional."
+    "cuerpo": "No es lo mismo una caseta de aperos que una nave: el planeamiento suele tratarlas de forma distinta en superficie y condiciones, y clasificar mal la construcción es motivo habitual de requerimiento. Proyectamos también la caseta de riego con su cabezal y la balsa asociada a la explotación, que en muchas fincas van en el mismo expediente que la nave porque forman una unidad funcional."
   },
   {
     "titulo": "Catastro, antigüedad y valoración",

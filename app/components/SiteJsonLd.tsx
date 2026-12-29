@@ -97,10 +97,10 @@ const datos = (telefono: Telefono, contactos: object[]) => ({
       "@id": `${siteUrl}/#licencia-actividad`,
       name: "Proyecto para Licencia de Actividad",
       provider: { "@id": `${siteUrl}/#organization` },
-      serviceType: "Proyecto técnico y tramitación de licencia de actividad",
+      serviceType: "Proyecto técnico y dirección técnica para licencia de actividad",
       areaServed: { "@type": "Country", name: "España" },
       description:
-        "Redacción de proyecto técnico y tramitación completa de la licencia de actividad para locales, comercios e industrias en toda España.",
+        "Redacción del proyecto técnico y dirección técnica para la licencia de actividad de locales, comercios e industrias en toda España.",
     },
     {
       "@type": "Service",

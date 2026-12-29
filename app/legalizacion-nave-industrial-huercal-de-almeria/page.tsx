@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     "q": "¿Vais a naves de todos los polígonos?",
-    "a": "Sí. Vamos a La Cepa, San Rafael, Venta Alegre, San Silvestre y Alfa, y también a las naves que están fuera de ellos. La visita se hace en la propia nave para tomar datos y ver la actividad real; el resto del expediente, desde los proyectos hasta la tramitación, se gestiona online con firma digital FNMT."
+    "a": "Sí. Vamos a La Cepa, San Rafael, Venta Alegre, San Silvestre y Alfa, y también a las naves que están fuera de ellos. La visita se hace en la propia nave para tomar datos y ver la actividad real; después te entregamos los proyectos y certificados con firma digital FNMT."
   },
   {
     "q": "¿Qué debo tener a mano antes de que vayáis a ver la nave?",
@@ -111,7 +111,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos",
-    "cuerpo": "Empezamos con una visita a la nave para tomar datos, ver la actividad real y revisar las instalaciones. Con eso hacemos el diagnóstico: qué está en orden, qué falta y en qué orden conviene resolverlo. Te entregamos un estudio previo y un presupuesto cerrado, para que sepas el coste antes de decidir. Si seguimos adelante, redactamos y firmamos los proyectos, memorias y certificados, y tramitamos ante el Ayuntamiento y la Delegación de Industria de la Junta. Salvo la visita, todo se hace online con firma digital FNMT, así que no tienes que perder una mañana en ventanillas. Respondemos en 24 h y no prometemos resultados que dependen de la administración: te decimos con franqueza qué recorrido tiene tu nave."
+    "cuerpo": "Empezamos con una visita a la nave para tomar datos, ver la actividad real y revisar las instalaciones. Con eso hacemos el diagnóstico: qué está en orden, qué falta y en qué orden conviene resolverlo. Te entregamos un estudio previo y un presupuesto cerrado, para que sepas el coste antes de decidir. Si seguimos adelante, redactamos y firmamos los proyectos, memorias y certificados, y presentamos las instalaciones ante la Delegación de Industria de la Junta. Los proyectos y certificados llevan firma digital FNMT. Respondemos en 24 h y no prometemos resultados que dependen de la administración: te decimos con franqueza qué recorrido tiene tu nave."
   }
 ];
 
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D modelo="nave">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Naves en Huércal de Almería"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Legalización de naves e instalaciones en Huércal de Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos naves industriales en La Cepa, San Rafael y Venta Alegre: licencia de actividad, instalaciones registradas ante Industria y situación urbanística aclarada. Visitamos la nave y el resto lo tramitamos online con firma digital."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos naves industriales en La Cepa, San Rafael y Venta Alegre: licencia de actividad, instalaciones registradas ante Industria y situación urbanística aclarada. Visitamos la nave, redactamos el proyecto y llevamos la dirección técnica."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Una nave en Huércal de Almería rara vez falla por una sola cosa. Lo habitual es que la actividad cambie de manos, que alguien añada un altillo o una cámara, que el contrato de alquiler pida un certificado que nadie tiene y que el expediente acabe contando algo distinto de lo que hay dentro. Esa distancia entre papeles y realidad la vemos una y otra vez, y casi siempre se puede ordenar si se empieza por mirar la nave y no por rellenar impresos. Trabajamos en los polígonos La Cepa, San Rafael, Venta Alegre, San Silvestre y Alfa, y nos desplazamos a la nave para tomar datos y hacer el diagnóstico antes de proponerte ningún gasto."}</p>
-          <p>{"Somos un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia en instalaciones. Redactamos y firmamos los proyectos, memorias técnicas y certificados de la nave: baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad. Presentamos el expediente ante el Ayuntamiento y ante la Delegación de Industria de la Junta. Después de la visita, todo se hace online con firma digital FNMT. El presupuesto es cerrado y respondemos en 24 h."}</p>
+          <p>{"Somos un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia en instalaciones. Redactamos y firmamos los proyectos, memorias técnicas y certificados de la nave: baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad. Presentamos las instalaciones ante la Delegación de Industria de la Junta. Después de la visita, redactamos y firmamos los proyectos con firma digital FNMT. El presupuesto es cerrado y respondemos en 24 h."}</p>
         </div>
       </section>
 

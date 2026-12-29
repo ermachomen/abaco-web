@@ -5,7 +5,7 @@ const p: PaginaCertificado = {
   titulo: "Certificado Energético en Granada desde 50 € + IVA",
   descripcion: "Certificado energético en Granada y provincia para vender o alquilar piso, casa o local: visita, cálculo y registro en la Junta de Andalucía. Desde 50 € + IVA.",
   h1: "Certificado energético en Granada",
-  entrada: "Certificados de eficiencia energética para pisos, casas, locales y edificios de Granada y su provincia, con la visita y el registro incluidos en un precio cerrado.",
+  entrada: "Certificados de eficiencia energética para pisos, casas, locales y edificios de Granada y su provincia, con visita al inmueble y registro.",
   intro: [
     "Para vender o alquilar un piso en Granada necesitas el certificado de eficiencia energética antes de publicar el anuncio. Visitamos el inmueble, calculamos su letra y lo registramos en la Junta de Andalucía.",
     "En Granada manda el invierno: la calefacción pesa más en la letra que el aire acondicionado. Por eso las recomendaciones suelen ir a las ventanas, al aislamiento de fachada y cubierta y al cambio de la caldera.",

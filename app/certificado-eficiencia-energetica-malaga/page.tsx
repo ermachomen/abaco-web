@@ -5,7 +5,7 @@ const p: PaginaCertificado = {
   titulo: "Certificado Energético en Málaga desde 50 € + IVA",
   descripcion: "Certificado energético en Málaga y Costa del Sol para vender o alquilar piso, villa o local: visita, cálculo y registro en la Junta. Desde 50 € + IVA.",
   h1: "Certificado energético en Málaga",
-  entrada: "Certificados de eficiencia energética para pisos, villas, apartamentos y locales de Málaga y la Costa del Sol, con la visita y el registro incluidos en un precio cerrado.",
+  entrada: "Certificados de eficiencia energética para pisos, villas, apartamentos y locales de Málaga y la Costa del Sol, con visita al inmueble y registro.",
   intro: [
     "Si vendes o alquilas una vivienda en Málaga, la calificación energética tiene que aparecer ya en el anuncio. Visitamos el inmueble, calculamos su letra y registramos el certificado en la Junta de Andalucía.",
     "Con el clima de Málaga, la refrigeración y el agua caliente pesan más que la calefacción. Los toldos, el vidrio de los ventanales y el equipo de aire acondicionado son lo que más mueve la letra.",

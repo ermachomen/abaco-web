@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     "q": "Las cámaras frigoríficas van dentro del mismo proyecto?",
-    "a": "La instalación frigorífica tiene su propia vía de legalización conforme al Reglamento de seguridad para instalaciones frigoríficas, con requisitos específicos de documentación, empresa frigorista y control del refrigerante. La redactamos y tramitamos nosotros también, pero como expediente diferenciado. Lo explicamos en detalle en nuestra página de legalización de cámaras frigoríficas."
+    "a": "La instalación frigorífica tiene su propia vía de legalización conforme al Reglamento de seguridad para instalaciones frigoríficas, con requisitos específicos de documentación, empresa frigorista y control del refrigerante. La redactamos nosotros también, pero como documento diferenciado. Lo explicamos en detalle en nuestra página de legalización de cámaras frigoríficas."
   },
   {
     "q": "Necesito centro de transformación?",

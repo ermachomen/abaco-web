@@ -131,7 +131,7 @@ export default function LicenciaCiudad({ citySlug, negocios }: { citySlug: strin
 
         <section className="lect">
           <div className="w">
-            <h2>Tramitación sin desplazamientos, estés donde estés</h2>
+            <h2>Sin desplazamientos, estés donde estés</h2>
             <div>
               <p>
                 La documentación se envía por correo electrónico y se firma

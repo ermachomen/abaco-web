@@ -53,7 +53,7 @@ const serviceLd = {
 const faqs = [
   {
     "q": "¿Dónde se tramita la licencia de apertura en Vélez-Málaga?",
-    "a": "Ante el Ayuntamiento de Vélez-Málaga, por su sede electrónica. Según la actividad se presenta una declaración responsable o se solicita licencia, y no podemos decirte cuál sin conocer el local y lo que vas a hacer en él: lo decidimos en el estudio previo. Nosotros preparamos la documentación técnica, la firmamos con certificado digital FNMT, la presentamos y seguimos el expediente por ti."
+    "a": "Ante el Ayuntamiento de Vélez-Málaga, por su sede electrónica. Según la actividad se presenta una declaración responsable o se solicita licencia, y no podemos decirte cuál sin conocer el local y lo que vas a hacer en él: lo decidimos en el estudio previo. Nosotros preparamos la documentación técnica, la firmamos con certificado digital FNMT y llevamos la dirección técnica."
   },
   {
     "q": "¿Necesito proyecto de actividad para mi local en Vélez-Málaga?",
@@ -61,19 +61,19 @@ const faqs = [
   },
   {
     "q": "¿Atendéis en Torre del Mar y en los demás núcleos?",
-    "a": "Sí. Dentro de Vélez-Málaga nos desplazamos al casco, a Torre del Mar, Caleta de Vélez, Almayate y Benajarafe. Vemos el local en persona y el resto del trámite lo hacemos online."
+    "a": "Sí. Dentro de Vélez-Málaga nos desplazamos al casco, a Torre del Mar, Caleta de Vélez, Almayate y Benajarafe. Vemos el local en persona y te entregamos el proyecto firmado digitalmente."
   },
   {
     "q": "¿Qué debo comprobar del local antes de alquilarlo o comprarlo?",
     "a": "Que el uso urbanístico admita tu actividad y que no haya sorpresas con una licencia anterior: qué actividad amparaba y qué instalaciones tenía. Lo revisamos con la documentación del local y, si hay dudas, consultando al Ayuntamiento. Conviene hacerlo antes de firmar el contrato, porque si el uso no es compatible, el resto del trámite no sirve de nada. Escríbenos con la dirección del local y lo miramos."
   },
   {
-    "q": "¿Gestionáis el cambio de titularidad de un negocio ya abierto?",
-    "a": "Sí, tramitamos el cambio de titularidad ante el Ayuntamiento de Vélez-Málaga. Primero comprobamos la licencia o declaración existente y el estado real del local. Si todo sigue igual, el trámite se centra en el cambio de titular; si vas a reformar el local o a cambiar de actividad, valoramos si hace falta un proyecto nuevo. Esa valoración la hacemos en el estudio previo, con visita al local."
+    "q": "¿Preparáis el cambio de titularidad de un negocio ya abierto?",
+    "a": "Sí, preparamos la documentación técnica del cambio de titularidad. Primero comprobamos la licencia o declaración existente y el estado real del local. Si todo sigue igual, el trámite se centra en el cambio de titular; si vas a reformar el local o a cambiar de actividad, valoramos si hace falta un proyecto nuevo. Esa valoración la hacemos en el estudio previo, con visita al local."
   },
   {
     "q": "¿Qué es el certificado final y quién lo firma?",
-    "a": "Es el documento con el que el técnico director acredita que el local terminado coincide con el proyecto y que las instalaciones cumplen lo proyectado. Lo firma el ingeniero técnico industrial colegiado tras visitar el local cuando las obras han acabado, y lo incorporamos al expediente ante el Ayuntamiento. Si en la visita final vemos algo que no coincide, te lo indicamos para corregirlo antes de presentarlo."
+    "a": "Es el documento con el que el técnico director acredita que el local terminado coincide con el proyecto y que las instalaciones cumplen lo proyectado. Lo firma el ingeniero técnico industrial colegiado tras visitar el local cuando las obras han acabado, y se incorpora al expediente del Ayuntamiento. Si en la visita final vemos algo que no coincide, te lo indicamos para corregirlo antes de presentarlo."
   }
 ];
 
@@ -91,12 +91,12 @@ const breadcrumbLd = {
 
 const bloques = [
   {
-    "titulo": "Actividades que más tramitamos por zonas",
+    "titulo": "Actividades más habituales por zonas",
     "cuerpo": "Un proyecto de actividad en Vélez-Málaga cambia mucho según el núcleo. En el casco de Vélez y en Torre del Mar abundan los comercios, las oficinas y la hostelería. En la zona industrial se concentran talleres, naves y almacenes. Y en el entorno agrícola, donde el cultivo subtropical tiene peso, se piden almacenes y espacios de manipulado. También nos desplazamos a Caleta de Vélez, Almayate y Benajarafe. Para cada caso definimos qué documentación técnica hace falta: planos, memoria, justificación de instalaciones y, cuando procede, proyecto completo firmado por ingeniero colegiado. No damos por hecho qué exige el Ayuntamiento: lo concretamos en el estudio previo con tu actividad, la superficie y el estado del local."
   },
   {
     "titulo": "Declaración responsable o licencia ante el Ayuntamiento",
-    "cuerpo": "La licencia de apertura en Vélez-Málaga se tramita ante el Ayuntamiento por su sede electrónica, como declaración responsable o como licencia de actividad, según el caso. No afirmamos de antemano cuál te corresponde: depende de lo que vayas a hacer en el local y de sus instalaciones, y se decide en el estudio previo. Una vez elegida la vía, preparamos el expediente completo con la documentación técnica, la firmamos con certificado digital FNMT y la presentamos por vía electrónica. Después seguimos el expediente y contestamos los requerimientos del Ayuntamiento, si los hay. Tú no tienes que desplazarte para firmar: solo necesitamos que nos facilites los datos y la documentación que tengas del local."
+    "cuerpo": "La licencia de apertura en Vélez-Málaga se tramita ante el Ayuntamiento por su sede electrónica, como declaración responsable o como licencia de actividad, según el caso. No afirmamos de antemano cuál te corresponde: depende de lo que vayas a hacer en el local y de sus instalaciones, y se decide en el estudio previo. Una vez elegida la vía, preparamos la documentación técnica y la firmamos con certificado digital FNMT. Después llevamos la dirección técnica de la adecuación y firmamos el certificado final. Tú no tienes que desplazarte para firmar: solo necesitamos que nos facilites los datos y la documentación que tengas del local."
   },
   {
     "titulo": "Qué justifica el proyecto técnico",
@@ -108,7 +108,7 @@ const bloques = [
   },
   {
     "titulo": "Local, cambio de titularidad y certificado final",
-    "cuerpo": "Antes de alquilar o comprar, y antes de pedir la licencia de apertura en Vélez-Málaga, comprobamos que el uso urbanístico del local es compatible con tu actividad y si existe una licencia antigua: qué actividad amparaba y qué instalaciones tenía. Es la comprobación que evita sorpresas después de firmar el contrato. Si te quedas con un negocio ya abierto, tramitamos el cambio de titularidad ante el Ayuntamiento; si vas a reformarlo o a cambiar de actividad, valoramos si hace falta un proyecto nuevo. Cuando el local está listo, volvemos a visitarlo y emitimos el certificado final, que acredita que lo ejecutado coincide con el proyecto y que las instalaciones cumplen lo proyectado, y lo incorporamos al expediente. Si algo no coincide, te lo indicamos para corregirlo antes de presentarlo."
+    "cuerpo": "Antes de alquilar o comprar, y antes de pedir la licencia de apertura en Vélez-Málaga, comprobamos que el uso urbanístico del local es compatible con tu actividad y si existe una licencia antigua: qué actividad amparaba y qué instalaciones tenía. Es la comprobación que evita sorpresas después de firmar el contrato. Si te quedas con un negocio ya abierto, preparamos la documentación técnica del cambio de titularidad; si vas a reformarlo o a cambiar de actividad, valoramos si hace falta un proyecto nuevo. Cuando el local está listo, volvemos a visitarlo y emitimos el certificado final, que acredita que lo ejecutado coincide con el proyecto y que las instalaciones cumplen lo proyectado, y lo incorporamos al expediente. Si algo no coincide, te lo indicamos para corregirlo antes de presentarlo."
   }
 ];
 
@@ -135,7 +135,7 @@ export default function Page() {
         <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Vélez-Málaga · Desplazamiento y online"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura en Vélez-Málaga y Torre del Mar"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Proyecto de actividad y tramitación ante el Ayuntamiento de Vélez-Málaga para comercios, hostelería, oficinas, talleres y naves. Ingeniero técnico industrial colegiado: visitamos el local y llevamos el resto del trámite online."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Proyecto de actividad y dirección técnica en Vélez-Málaga para comercios, hostelería, oficinas, talleres y naves. Ingeniero técnico industrial colegiado: visitamos el local, redactamos el proyecto y dirigimos la adecuación."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -146,7 +146,7 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"Si vas a abrir un negocio, la licencia de apertura en Vélez-Málaga empieza por una pregunta técnica: qué se va a hacer en el local y qué instalaciones necesita. Vélez-Málaga es la capital de la Axarquía y su término reúne núcleos muy distintos: el casco de Vélez, Torre del Mar en la costa, Caleta de Vélez, Almayate y Benajarafe. Cada zona trae su tipo de local, desde el comercio de barrio hasta el bar junto a la playa, la nave o el almacén agrícola. En Abaco Ingeniería redactamos el proyecto de actividad, lo presentamos ante el Ayuntamiento y seguimos el expediente. Nos desplazamos a ver tu local y el resto del trámite lo hacemos online."}</p>
+          <p>{"Si vas a abrir un negocio, la licencia de apertura en Vélez-Málaga empieza por una pregunta técnica: qué se va a hacer en el local y qué instalaciones necesita. Vélez-Málaga es la capital de la Axarquía y su término reúne núcleos muy distintos: el casco de Vélez, Torre del Mar en la costa, Caleta de Vélez, Almayate y Benajarafe. Cada zona trae su tipo de local, desde el comercio de barrio hasta el bar junto a la playa, la nave o el almacén agrícola. En Abaco Ingeniería redactamos el proyecto de actividad, llevamos la dirección técnica y firmamos el certificado final. Nos desplazamos a ver tu local y te entregamos el proyecto firmado digitalmente."}</p>
           <p>{"Detrás de cada expediente hay un ingeniero técnico industrial colegiado desde 1983, con más de 40 años de trayectoria. Empezamos con un estudio previo en el que revisamos el local, la actividad y la documentación disponible, y te damos un presupuesto cerrado antes de empezar. Respondemos en menos de 24 horas. Firmamos los documentos con certificado digital FNMT, así que no tienes que acudir a ninguna oficina para firmar."}</p>
         </div>
       </section>

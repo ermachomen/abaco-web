@@ -65,7 +65,7 @@ const faqs = [
   },
   {
     "q": "¿El proyecto de actividad me da directamente la licencia?",
-    "a": "No exactamente. El proyecto es el documento técnico; la licencia, o la declaración responsable, es la autorización municipal que se obtiene presentándolo. Sin un proyecto firmado por técnico competente no hay apertura legal. Nosotros hacemos las dos partes: redactamos el proyecto y, si lo deseas, tramitamos la licencia de actividad en Almería hasta la resolución. Si quieres ver el trámite completo, tienes más detalle en nuestra página de licencia de actividad en Almería."
+    "a": "No exactamente. El proyecto es el documento técnico; la licencia, o la declaración responsable, es la autorización municipal que se obtiene presentándolo. Sin un proyecto firmado por técnico competente no hay apertura legal. Nosotros redactamos el proyecto y llevamos la dirección técnica hasta el certificado final. Si quieres ver el trámite completo, tienes más detalle en nuestra página de licencia de actividad en Almería."
   },
   {
     "q": "¿Qué normativa se aplica al proyecto de actividad en Almería?",
@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis en toda la provincia y en cuánto tiempo entregáis el proyecto?",
-    "a": "Sí. Trabajamos en toda la provincia: El Ejido, Roquetas de Mar, Níjar, Vícar, Huércal de Almería, Huércal-Overa, Vera, Adra y el resto de municipios. Firmamos con certificado digital FNMT, así que tramitamos el 100% online y nos desplazamos a medir cuando hace falta. La redacción suele llevar entre 7 y 15 días desde que tenemos la información del local. Tras un estudio previo te damos un presupuesto cerrado, sin variaciones posteriores."
+    "a": "Sí. Trabajamos en toda la provincia: El Ejido, Roquetas de Mar, Níjar, Vícar, Huércal de Almería, Huércal-Overa, Vera, Adra y el resto de municipios. Firmamos con certificado digital FNMT y nos desplazamos a medir cuando hace falta. La redacción suele llevar entre 7 y 15 días desde que tenemos la información del local. Tras un estudio previo te damos un presupuesto cerrado, sin variaciones posteriores."
   }
 ];
 
@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "De la firma a la apertura: tramitación en Almería",
-    "cuerpo": "No entregamos solo un PDF. Redactamos el proyecto, lo firmamos digitalmente con certificado FNMT y, si quieres, lo presentamos de forma telemática en la sede electrónica de tu ayuntamiento de Almería junto con la declaración responsable, la comunicación previa o la licencia ambiental que proceda. Coordinamos el proyecto de actividad con el resto de trámites (licencia de obra si hay reforma, boletines e instalaciones, o el cambio de titularidad si reabres un local con licencia anterior) para que todo sea coherente. El objetivo es uno: que abras con toda la documentación en regla y sin requerimientos que retrasen meses la apertura."
+    "cuerpo": "No entregamos solo un PDF. Redactamos el proyecto, lo firmamos digitalmente con certificado FNMT y llevamos la dirección técnica de la adecuación. Sirve para la declaración responsable, la comunicación previa o la licencia ambiental que proceda. Coordinamos el proyecto de actividad con el resto de trámites (licencia de obra si hay reforma, boletines e instalaciones, o el cambio de titularidad si reabres un local con licencia anterior) para que todo sea coherente. El objetivo es uno: que abras con toda la documentación en regla y sin requerimientos que retrasen meses la apertura."
   }
 ];
 
@@ -132,7 +132,7 @@ export default function Page() {
         <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Proyecto de actividad en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Redactamos el proyecto de actividad de tu local, comercio o pequeña industria en Almería: memoria, planos, cálculos e instalaciones, firmado por ingeniero técnico industrial colegiado y competente en actividades calificadas. Estudio previo, presupuesto cerrado y tramitación 100% online."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Redactamos el proyecto de actividad de tu local, comercio o pequeña industria en Almería: memoria, planos, cálculos e instalaciones, firmado por ingeniero técnico industrial colegiado y competente en actividades calificadas. Estudio previo, presupuesto cerrado y firma digital."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>

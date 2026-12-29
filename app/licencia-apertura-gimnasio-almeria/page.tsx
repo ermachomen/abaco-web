@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D local="gimnasio" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Gimnasios, pilates y yoga"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de gimnasio en Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Un gimnasio exige calificación ambiental, y el trámite depende del aforo y de la superficie construida. Visitamos el local antes de que firmes, redactamos el proyecto y el análisis ambiental y presentamos todo en la sede electrónica."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Un gimnasio exige calificación ambiental, y el trámite depende del aforo y de la superficie construida. Visitamos el local antes de que firmes, redactamos el proyecto y el análisis ambiental y dirigimos la adecuación."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Abrir un gimnasio en Almería es más complejo que abrir una tienda. La ley andaluza de gestión integrada de la calidad ambiental incluye a los gimnasios en su anexo de actividades, y lo que cambia es el procedimiento: calificación ambiental completa si el gimnasio admite 150 personas o más, o supera los 500 m² construidos, y calificación ambiental mediante declaración responsable de los efectos ambientales si tiene menos de 150 personas o 500 m² construidos o menos. Además hay problemas propios de la actividad: ruido de impacto, vestuarios, ventilación y evacuación. Esta página recoge qué se pide, qué conviene mirar en el local antes de alquilarlo y cómo se ordena el trámite."}</p>
-          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Visitamos el local antes de que firmes el alquiler y te decimos si el gimnasio es viable, qué aforo admite y qué obras necesita. Después redactamos el proyecto de actividad y el análisis ambiental, dirigimos la adecuación, firmamos el certificado final y presentamos la documentación en la sede electrónica del Ayuntamiento con firma digital FNMT. Atendemos gimnasios, centros de entrenamiento, estudios de pilates y yoga y academias de baile. Trabajamos en Almería capital y en toda la provincia, nos desplazamos al local, damos presupuesto cerrado antes de empezar y respondemos en 24 horas."}</p>
+          <p>{"En Abaco Ingeniería trabajamos con un ingeniero técnico industrial colegiado desde 1983. Visitamos el local antes de que firmes el alquiler y te decimos si el gimnasio es viable, qué aforo admite y qué obras necesita. Después redactamos el proyecto de actividad y el análisis ambiental, dirigimos la adecuación y firmamos el certificado final. Atendemos gimnasios, centros de entrenamiento, estudios de pilates y yoga y academias de baile. Trabajamos en Almería capital y en toda la provincia, nos desplazamos al local, damos presupuesto cerrado antes de empezar y respondemos en 24 horas."}</p>
         </div>
       </section>
 

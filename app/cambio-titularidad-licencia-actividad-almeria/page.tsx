@@ -11,7 +11,7 @@ const path = "/cambio-titularidad-licencia-actividad-almeria";
 
 export const metadata: Metadata = {
   title: "Cambio de Titularidad de Licencia de Actividad en Almería",
-  description: "Tramitamos el cambio de titularidad de tu licencia de actividad en Almería por comunicación previa: traspaso de bar, local u oficina sin cerrar. Ingeniero colegiado, presupuesto cerrado.",
+  description: "Cambio de titularidad de tu licencia de actividad en Almería por comunicación previa: revisión técnica y documentación para el traspaso de bar, local u oficina. Ingeniero colegiado, presupuesto cerrado.",
   keywords: ["cambio de titularidad licencia actividad Almería","comunicación previa cambio titularidad Almería","traspaso licencia actividad Almería","traspaso bar Almería titularidad","cambio titular licencia apertura Almería","transmisión licencia actividad Andalucía","subrogación licencia local Almería","cambio nombre licencia actividad Almería"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/cambio-titularidad-licencia-actividad-almeria",
     siteName: "Abaco Ingeniería",
     title: "Cambio de titularidad de licencia de actividad en Almería",
-    description: "Tramitamos el cambio de titularidad de tu licencia de actividad en Almería por comunicación previa: traspaso de bar, local u oficina sin cerrar. Ingeniero colegiado, presupuesto cerrado.",
+    description: "Cambio de titularidad de tu licencia de actividad en Almería por comunicación previa: revisión técnica y documentación para el traspaso de bar, local u oficina. Ingeniero colegiado, presupuesto cerrado.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Cambio de titularidad de licencia de actividad en Almería – Abaco Ingeniería" }],
   },
   twitter: { card: "summary_large_image", title: "Cambio de titularidad de licencia de actividad en Almería", description: "Ingeniero técnico industrial colegiado en Almería.", images: ["/images/og-abaco.jpg"] },
@@ -47,7 +47,7 @@ const serviceLd = {
     { "@type": "Country", name: "España" },
   ],
   url: "https://www.ingenierial.es/cambio-titularidad-licencia-actividad-almeria",
-  description: "Tramitamos el cambio de titularidad de tu licencia de actividad en Almería por comunicación previa: traspaso de bar, local u oficina sin cerrar. Ingeniero colegiado, presupuesto cerrado.",
+  description: "Cambio de titularidad de tu licencia de actividad en Almería por comunicación previa: revisión técnica y documentación para el traspaso de bar, local u oficina. Ingeniero colegiado, presupuesto cerrado.",
 };
 
 const faqs = [
@@ -99,15 +99,15 @@ const bloques = [
   },
   {
     "titulo": "Documentación para el cambio de titularidad",
-    "cuerpo": "Con carácter general se necesita: identificación del antiguo y del nuevo titular (DNI o NIE de personas físicas, o CIF y escritura en personas jurídicas), copia o referencia de la licencia o declaración responsable anterior en vigor, y el acuerdo entre las partes que sustenta la transmisión, como el contrato de traspaso, la escritura de compraventa o el documento de herencia. Si el antiguo titular no quiere o no puede firmar, basta con aportar el documento que acredite el negocio jurídico y la posesión del local. Revisamos que todo encaje antes de presentar en la sede electrónica."
+    "cuerpo": "Con carácter general se necesita: identificación del antiguo y del nuevo titular (DNI o NIE de personas físicas, o CIF y escritura en personas jurídicas), copia o referencia de la licencia o declaración responsable anterior en vigor, y el acuerdo entre las partes que sustenta la transmisión, como el contrato de traspaso, la escritura de compraventa o el documento de herencia. Si el antiguo titular no quiere o no puede firmar, basta con aportar el documento que acredite el negocio jurídico y la posesión del local. Revisamos que la licencia y el local encajen antes de la presentación."
   },
   {
     "titulo": "El caso típico: traspaso de bar o restaurante",
     "cuerpo": "La hostelería concentra la mayoría de los cambios de titularidad. Al traspasar un bar, cafetería o restaurante en Almería, lo habitual es subrogarse en la licencia existente por comunicación previa. Pero conviene comprobar que esa licencia cubre realmente lo que hay: salida de humos, aforo, aseos adaptados o música. Si el local funcionaba sin ajustarse a su licencia, o el nuevo titular quiere reformar la cocina o poner terraza, ya no basta el cambio de titular. Antes de aceptar un traspaso hacemos una revisión rápida para que no heredes problemas ajenos."
   },
   {
-    "titulo": "Cómo tramitamos tu cambio de titularidad",
-    "cuerpo": "1. Estudio previo: revisamos la licencia anterior y confirmamos si basta la comunicación previa o hace falta algo más. 2. Presupuesto cerrado por escrito, sin variaciones posteriores. 3. Recopilación y comprobación de la documentación de ambos titulares. 4. Presentación telemática en el Ayuntamiento de Almería con firma digital FNMT, sin que tengas que desplazarte. 5. Seguimiento hasta la confirmación y respuesta a cualquier requerimiento municipal. Trabajamos en Almería capital y provincia, de forma presencial u online."
+    "titulo": "Cómo preparamos tu cambio de titularidad",
+    "cuerpo": "1. Estudio previo: revisamos la licencia anterior y confirmamos si basta la comunicación previa o hace falta algo más. 2. Presupuesto cerrado por escrito, sin variaciones posteriores. 3. Visita al local y comprobación de que lo construido coincide con lo autorizado. 4. Documentación técnica o certificado firmado por ingeniero, si el caso lo pide. 5. Proyecto y dirección técnica cuando hay obras o cambia la actividad. Trabajamos en Almería capital y provincia, de forma presencial u online."
   }
 ];
 
@@ -132,7 +132,7 @@ export default function Page() {
         <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Cambio de titularidad de licencia de actividad en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Comunicación previa de traspaso de local, bar o negocio. Cambiamos el titular de tu licencia sin parar la actividad, con firma digital y gestión ante el Ayuntamiento."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Comunicación previa de traspaso de local, bar o negocio. Revisamos la licencia y el local, y preparamos la documentación técnica para que el negocio siga abierto."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>

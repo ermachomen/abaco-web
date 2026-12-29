@@ -33,7 +33,7 @@ const comunes = [
   },
   {
     "titulo": "Cómo trabajamos, paso a paso",
-    "cuerpo": "Primero, visita al local y estudio previo: viabilidad, trámite aplicable y obras previsibles. Segundo, presupuesto cerrado, sin sorpresas. Tercero, proyecto o documentación técnica firmada por ingeniero colegiado, con planos, memoria e instalaciones. Cuarto, si el local necesita adecuación, dirigimos la obra con el contratista que elijas o te proponemos uno. Quinto, certificado final de obra e instalaciones. Sexto, presentamos el expediente en la sede electrónica del Ayuntamiento con firma FNMT y atendemos cualquier requerimiento. Tú sigues con el género, la decoración, la contratación y los proveedores; nosotros llevamos el expediente técnico y administrativo de principio a fin, y te avisamos de cada novedad."
+    "cuerpo": "Primero, visita al local y estudio previo: viabilidad, trámite aplicable y obras previsibles. Segundo, presupuesto cerrado, sin sorpresas. Tercero, proyecto o documentación técnica firmada por ingeniero colegiado, con planos, memoria e instalaciones. Cuarto, si el local necesita adecuación, dirigimos la obra con el contratista que elijas o te proponemos uno. Quinto, certificado final de obra e instalaciones. Sexto, te entregamos la documentación técnica completa con firma FNMT. Tú sigues con el género, la decoración, la contratación y los proveedores; nosotros llevamos el proyecto y la dirección técnica, y te avisamos de cada novedad."
   }
 ];
 
@@ -204,7 +204,7 @@ export default function Page() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
-        <p className="text-slate-700 leading-relaxed">{"Somos una oficina técnica de ingeniería con ingeniero técnico industrial colegiado desde 1983. Redactamos el proyecto o la documentación técnica de tu actividad, dirigimos la adecuación del local cuando hace falta, firmamos el certificado final y lo presentamos en la sede electrónica del Ayuntamiento. Antes de que firmes nada, visitamos el local y te decimos si sirve para tu negocio. Trabajamos en toda la provincia."}</p>
+        <p className="text-slate-700 leading-relaxed">{"Somos una oficina técnica de ingeniería con ingeniero técnico industrial colegiado desde 1983. Redactamos el proyecto o la documentación técnica de tu actividad, dirigimos la adecuación del local cuando hace falta y firmamos el certificado final. Antes de que firmes nada, visitamos el local y te decimos si sirve para tu negocio. Trabajamos en toda la provincia."}</p>
         <h2 className="mt-10 text-2xl font-bold">Elige tu negocio</h2>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {secciones.map((s) => (

@@ -20,9 +20,7 @@ export default function AperturaMunicipio({ municipio }: { municipio: string }) 
           o la memoria técnica, según sea una actividad inocua o calificada.
         </li>
         <li>
-          <strong>3. Presentación y seguimiento.</strong> Presentamos el
-          expediente en la sede electrónica del Ayuntamiento de {municipio} con
-          firma digital FNMT y hacemos el seguimiento hasta la resolución.
+          <strong>3. Dirección técnica y certificado final.</strong> Dirigimos la adecuación del local y firmamos el certificado que acredita que la obra y las instalaciones se ajustan al proyecto.
         </li>
       </ol>
     </section>

@@ -43,7 +43,7 @@ const SERVICIOS: { titulo: string; href: string; texto: string; enlace: string }
   {
     titulo: "Licencias de apertura",
     href: "/licencia-de-actividad",
-    texto: "Proyecto técnico, declaración responsable, cambios de uso y de titularidad, y tramitación ante el ayuntamiento hasta que puedes abrir.",
+    texto: "Proyecto técnico, declaración responsable, cambios de uso y de titularidad, y dirección técnica de la obra hasta el certificado final.",
     enlace: "Ver licencias de apertura",
   },
   {
@@ -82,12 +82,12 @@ const PASOS = [
   ["Análisis", "Vemos tu caso, la documentación y lo que pide la norma."],
   ["Propuesta", "Definimos la solución y te damos un presupuesto cerrado."],
   ["Desarrollo", "Redactamos el proyecto y coordinamos las instalaciones."],
-  ["Legalización", "Lo firmamos y lo tramitamos hasta que queda en regla."],
+  ["Entrega", "Te damos la documentación firmada por el ingeniero responsable."],
 ];
 
 const CIFRAS = [
   ["+40", "años de experiencia"],
-  ["+1.000", "proyectos tramitados"],
+  ["+1.000", "proyectos realizados"],
   ["+200", "licencias de hostelería"],
 ];
 

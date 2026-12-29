@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     "q": "¿Qué instalaciones especiales lleva una clínica dental?",
-    "a": "Además de la electricidad de los equipos, una clínica dental necesita prever el compresor y la aspiración, con su ubicación, su ruido y su evacuación, y la toma de agua y los desagües de cada gabinete. También cuenta la ventilación y la climatización de las salas. Todo se proyecta según el local, conforme al REBT y al RITE, y se refleja en el proyecto y en el certificado final que presentamos."
+    "a": "Además de la electricidad de los equipos, una clínica dental necesita prever el compresor y la aspiración, con su ubicación, su ruido y su evacuación, y la toma de agua y los desagües de cada gabinete. También cuenta la ventilación y la climatización de las salas. Todo se proyecta según el local, conforme al REBT y al RITE, y se refleja en el proyecto y en el certificado final que firmamos."
   },
   {
     "q": "¿Puedo abrir una consulta de fisioterapia en cualquier local?",
@@ -107,11 +107,11 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos",
-    "cuerpo": "Empezamos con una visita al local, antes de que firmes, y con un estudio previo donde te decimos si es viable, qué trámite le corresponde y qué obras harán falta. Después redactamos y firmamos el proyecto con las instalaciones, la accesibilidad y la evacuación, y te damos un presupuesto cerrado. Si el local necesita obras, dirigimos la adecuación y coordinamos a los instaladores. Al terminar emitimos el certificado final, preparamos el expediente y lo presentamos por la sede electrónica del Ayuntamiento con firma FNMT. Mientras tanto avisamos de los documentos que tu trámite sanitario necesita de la parte técnica, para que lleguen a tiempo. Respondemos en 24 horas y damos la cara ante el Ayuntamiento si hay requerimientos."
+    "cuerpo": "Empezamos con una visita al local, antes de que firmes, y con un estudio previo donde te decimos si es viable, qué trámite le corresponde y qué obras harán falta. Después redactamos y firmamos el proyecto con las instalaciones, la accesibilidad y la evacuación, y te damos un presupuesto cerrado. Si el local necesita obras, dirigimos la adecuación y coordinamos a los instaladores. Al terminar emitimos el certificado final y te entregamos la documentación técnica con firma FNMT. Mientras tanto avisamos de los documentos que tu trámite sanitario necesita de la parte técnica, para que lleguen a tiempo. Respondemos en 24 horas a cada consulta."
   },
   {
     "titulo": "Traspaso o cambio de titularidad de una clínica",
-    "cuerpo": "Si compras o te traspasan una clínica que ya funcionaba, no des por buena la licencia sin revisarla. Hay que comprobar que la actividad que figura es la que se ejerce de verdad, que las instalaciones están al día y que el local cumple lo que se exige hoy en accesibilidad, ventilación y electricidad. Con esa revisión sabrás antes de pagar el traspaso si bastará con comunicar el cambio de titular o si habrá que adaptar el local. Tampoco conviene olvidar que la autorización sanitaria de la Junta es un trámite aparte, que también debe actualizarse en la parte que corresponda al nuevo titular. Nosotros revisamos lo técnico y municipal, y coordinamos con quien lleve el trámite sanitario."
+    "cuerpo": "Si compras o te traspasan una clínica que ya funcionaba, no des por buena la licencia sin revisarla. Hay que comprobar que la actividad que figura es la que se ejerce de verdad, que las instalaciones están al día y que el local cumple lo que se exige hoy en accesibilidad, ventilación y electricidad. Con esa revisión sabrás antes de pagar el traspaso si bastará con comunicar el cambio de titular o si habrá que adaptar el local. Tampoco conviene olvidar que la autorización sanitaria de la Junta es un trámite aparte, que también debe actualizarse en la parte que corresponda al nuevo titular. Nosotros revisamos la parte técnica del local, y coordinamos con quien lleve el trámite sanitario."
   }
 ];
 
@@ -138,7 +138,7 @@ export default function Page() {
         <Hero3D local="clinica" fijo>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Clínicas y consultas sanitarias"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Licencia de apertura de clínica en Almería"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Abrimos tu clínica dental, de fisioterapia, consulta médica, de psicología o de podología con la parte técnica resuelta: visita al local, proyecto, obra, certificado final y presentación en el Ayuntamiento de Almería."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Abrimos tu clínica dental, de fisioterapia, consulta médica, de psicología o de podología con la parte técnica resuelta: visita al local, proyecto, dirección técnica de la obra y certificado final."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -149,8 +149,8 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"Abrir una clínica en Almería exige dos caminos distintos que conviene llevar a la vez: la licencia de actividad del Ayuntamiento y la autorización sanitaria de la Junta de Andalucía. No son el mismo trámite ni lo resuelve el mismo técnico, y confundirlos es la causa más habitual de retrasos y de alquileres firmados demasiado pronto. Nosotros nos ocupamos del primero y de toda la parte técnica del local, y la coordinamos con el segundo para que ninguno bloquee al otro."}</p>
-          <p>{"Somos una oficina técnica de ingeniería con un ingeniero técnico industrial colegiado desde 1983. Visitamos el local antes de que firmes, te decimos si es viable para tu tipo de clínica y, si lo es, redactamos y firmamos el proyecto, dirigimos la obra de adecuación cuando procede, emitimos el certificado final y lo presentamos por la sede electrónica con firma FNMT. El presupuesto es cerrado y respondemos en 24 horas. Trabajamos en la capital y en toda la provincia."}</p>
+          <p>{"Abrir una clínica en Almería exige dos caminos distintos que conviene llevar a la vez: la licencia de actividad del Ayuntamiento y la autorización sanitaria de la Junta de Andalucía. No son el mismo trámite ni lo resuelve el mismo técnico, y confundirlos es la causa más habitual de retrasos y de alquileres firmados demasiado pronto. Nosotros nos ocupamos de toda la parte técnica del local, y la coordinamos con los dos para que ninguno bloquee al otro."}</p>
+          <p>{"Somos una oficina técnica de ingeniería con un ingeniero técnico industrial colegiado desde 1983. Visitamos el local antes de que firmes, te decimos si es viable para tu tipo de clínica y, si lo es, redactamos y firmamos el proyecto, dirigimos la obra de adecuación cuando procede y emitimos el certificado final. El presupuesto es cerrado y respondemos en 24 horas. Trabajamos en la capital y en toda la provincia."}</p>
         </div>
       </section>
 

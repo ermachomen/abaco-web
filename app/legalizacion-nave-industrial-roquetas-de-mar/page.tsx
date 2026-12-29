@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis también con naves fuera del Polígono Industrial de las Salinas?",
-    "a": "Sí. Nos desplazamos a las naves y almacenes de todo el término municipal de Roquetas de Mar, estén o no en un polígono. Lo que cambia no es el sitio sino lo que hay que revisar: la actividad, las instalaciones y la situación urbanística de cada nave. Visitamos la nave, tomamos datos y el resto del expediente se hace online con firma digital FNMT."
+    "a": "Sí. Nos desplazamos a las naves y almacenes de todo el término municipal de Roquetas de Mar, estén o no en un polígono. Lo que cambia no es el sitio sino lo que hay que revisar: la actividad, las instalaciones y la situación urbanística de cada nave. Visitamos la nave, tomamos datos y te entregamos los proyectos y certificados con firma digital FNMT."
   },
   {
     "q": "¿Qué hago si el Ayuntamiento o Industria me han enviado un requerimiento sobre mi nave?",
@@ -111,7 +111,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos",
-    "cuerpo": "Primero visitamos la nave para tomar datos y hacer el diagnóstico: es la única parte presencial. Con lo que vemos y con la documentación que tengas, preparamos un estudio previo que dice qué falta, qué vías hay y en qué orden conviene actuar. Si decides seguir, te damos un presupuesto cerrado. Después redactamos y firmamos el proyecto o la memoria técnica, los certificados de instalaciones y, cuando procede, el expediente de la licencia de actividad. Lo tramitamos ante el Ayuntamiento y ante la Delegación de Industria de la Junta de Andalucía, con firma digital FNMT y sin que tengas que desplazarte. Respondemos en 24 horas y te contamos cada paso, sin prometer resultados que dependen de la administración."
+    "cuerpo": "Primero visitamos la nave para tomar datos y hacer el diagnóstico: es la única parte presencial. Con lo que vemos y con la documentación que tengas, preparamos un estudio previo que dice qué falta, qué vías hay y en qué orden conviene actuar. Si decides seguir, te damos un presupuesto cerrado. Después redactamos y firmamos el proyecto o la memoria técnica, los certificados de instalaciones y, cuando procede, el proyecto de actividad. Presentamos las instalaciones ante la Delegación de Industria de la Junta de Andalucía, con firma digital FNMT. Respondemos en 24 horas y te contamos cada paso, sin prometer resultados que dependen de la administración."
   }
 ];
 
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Roquetas de Mar es el municipio más poblado de la provincia después de la capital, con unos 111.240 habitantes según el INE de 2025. Esa densidad se nota en las naves: conviven almacenes, talleres y locales de servicios con zonas residenciales y comerciales, y muchas se levantaron o se reformaron sin cerrar del todo el papeleo. En Abaco Ingeniería nos desplazamos a la nave para medirla, vemos qué se hace realmente dentro y comparamos esa realidad con la licencia, los certificados y la inscripción que constan. Con ese diagnóstico sabes qué falta, en qué orden conviene resolverlo y cuánto cuesta antes de empezar, sin sorpresas ni trámites innecesarios."}</p>
-          <p>{"Trabajamos en el Polígono Industrial de las Salinas y en las naves y almacenes del término municipal de Roquetas de Mar. Un ingeniero técnico industrial colegiado desde 1983 revisa cada caso sobre el terreno y firma los proyectos, memorias técnicas y certificados que hagan falta: baja tensión, protección contra incendios, climatización, autoconsumo solar o la licencia de actividad. El resto del expediente se gestiona online con firma digital FNMT, de modo que no pierdes jornadas de trabajo en ventanillas. Respondemos en 24 horas. Si tu nave no tiene arreglo por la vía que esperabas, te lo decimos con franqueza desde el principio."}</p>
+          <p>{"Trabajamos en el Polígono Industrial de las Salinas y en las naves y almacenes del término municipal de Roquetas de Mar. Un ingeniero técnico industrial colegiado desde 1983 revisa cada caso sobre el terreno y firma los proyectos, memorias técnicas y certificados que hagan falta: baja tensión, protección contra incendios, climatización, autoconsumo solar o la licencia de actividad. Los proyectos y certificados te los entregamos con firma digital FNMT. Respondemos en 24 horas. Si tu nave no tiene arreglo por la vía que esperabas, te lo decimos con franqueza desde el principio."}</p>
         </div>
       </section>
 

@@ -11,13 +11,13 @@ const siteUrl = "https://www.ingenierial.es";
 export const metadata: Metadata = {
   title: "Licencias de Actividad y Apertura en Toda España · Proyecto",
   description:
-    "Proyecto técnico y tramitación completa de licencias de actividad y apertura en toda España: locales, comercios, hostelería, talleres e industrias. Ingeniero técnico colegiado, ámbito nacional, gestión 100% online.",
+    "Proyecto técnico y dirección técnica para licencias de actividad y apertura en toda España: locales, comercios, hostelería, talleres e industrias. Ingeniero técnico colegiado, ámbito nacional y firma digital.",
   keywords: [
     "licencia de actividad España",
     "licencia de apertura España",
     "proyecto licencia de apertura",
     "proyecto técnico de actividad",
-    "tramitación licencia actividad",
+    "ingeniero licencia de actividad",
     "ingeniero licencia apertura",
     "declaración responsable apertura",
     "cambio de titularidad licencia",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: "Abaco Ingeniería",
     title: "Licencias de Actividad y Apertura · Toda España",
     description:
-      "Proyecto técnico y tramitación completa de licencias de actividad y apertura en toda España.",
+      "Proyecto técnico y dirección técnica para licencias de actividad y apertura en toda España.",
     images: [
       {
         url: "/images/og-abaco.jpg",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Licencias de Actividad y Apertura · Toda España",
     description:
-      "Proyecto técnico y tramitación con ingeniero colegiado.",
+      "Proyecto técnico y dirección técnica con ingeniero colegiado.",
     images: ["/images/og-abaco.jpg"],
   },
 };
@@ -75,7 +75,7 @@ const serviceLd = {
   areaServed: { "@type": "Country", name: "España" },
   url: `${siteUrl}/licencia-de-actividad`,
   description:
-    "Redacción del proyecto técnico y tramitación administrativa completa de la licencia de actividad para locales, comercios, talleres e industrias en toda España.",
+    "Redacción del proyecto técnico y dirección técnica para la licencia de actividad de locales, comercios, talleres e industrias en toda España.",
 };
 
 const faqLd = {
@@ -103,7 +103,7 @@ const faqLd = {
       name: "¿Es lo mismo licencia de actividad, licencia de apertura y proyecto de actividad?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Licencia de actividad y licencia de apertura son dos nombres para la misma autorización municipal. El proyecto de actividad (o proyecto de apertura) es el documento técnico firmado por ingeniero colegiado que se presenta para obtenerla: memoria, planos y justificación del cumplimiento normativo. Nosotros redactamos el proyecto y tramitamos la licencia completa.",
+        text: "Licencia de actividad y licencia de apertura son dos nombres para la misma autorización municipal. El proyecto de actividad (o proyecto de apertura) es el documento técnico firmado por ingeniero colegiado que se presenta para obtenerla: memoria, planos y justificación del cumplimiento normativo. Nosotros redactamos el proyecto y llevamos la dirección técnica.",
       },
     },
     {
@@ -119,7 +119,7 @@ const faqLd = {
       name: "¿Qué incluye vuestro servicio de licencia de apertura?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Visita técnica al local, redacción del proyecto y anexos, visado colegial si procede, cálculo de instalaciones, presentación telemática en el ayuntamiento, contestación a requerimientos y seguimiento hasta la obtención de la licencia o la apertura efectiva.",
+        text: "Visita técnica al local, redacción del proyecto y anexos, visado colegial si procede, cálculo de instalaciones, dirección técnica de la adecuación y certificado final.",
       },
     },
     {
@@ -127,7 +127,7 @@ const faqLd = {
       name: "¿Trabajáis con cambios de titularidad y ampliaciones?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. Tramitamos cambios de titular, ampliaciones de superficie, modificaciones de actividad y regularizaciones de locales que operan sin licencia, incluyendo legalización técnica del estado actual.",
+        text: "Sí. Preparamos la documentación técnica de cambios de titular, ampliaciones de superficie, modificaciones de actividad y regularizaciones de locales que operan sin licencia, incluyendo legalización técnica del estado actual.",
       },
     },
     {
@@ -188,11 +188,9 @@ export default function LicenciaActividadPage() {
             Licencias de Actividad y Apertura en toda España
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">
-            Redactamos el proyecto técnico y tramitamos la licencia de
-            actividad y apertura de tu local, comercio, bar, taller, oficina o
+            Redactamos el proyecto técnico y llevamos la dirección técnica para la licencia de actividad y apertura de tu local, comercio, bar, taller, oficina o
             nave industrial en cualquier capital de España. Ingeniero técnico
-            colegiado, firma digital FNMT y seguimiento ante el ayuntamiento
-            hasta la resolución.
+            colegiado, firma digital FNMT y certificado final.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
@@ -220,9 +218,7 @@ export default function LicenciaActividadPage() {
             impacto— y <em>licencia previa</em> —para actividades calificadas,
             con incidencia ambiental o riesgo relevante—. Determinar el régimen
             aplicable es el primer paso y condiciona todos los plazos
-            posteriores. Nos encargamos de analizarlo, redactar el proyecto y
-            presentarlo telemáticamente en tu nombre en cualquier ayuntamiento
-            de España.
+            posteriores. Nos encargamos de analizarlo, redactar el proyecto y llevar la dirección técnica, en cualquier municipio de España.
           </p>
         </div>
 
@@ -242,8 +238,7 @@ export default function LicenciaActividadPage() {
             </Link>{" "}
             (también llamado <em>proyecto de actividad</em>,{" "}
             <em>proyecto de apertura</em> o <em>memoria técnica</em>) es el documento firmado por ingeniero colegiado que se
-            presenta para conseguirla. Nosotros nos encargamos de las dos cosas:
-            redactamos el proyecto y tramitamos la licencia hasta la resolución.
+            presenta para conseguirla. Nosotros redactamos ese proyecto y llevamos la dirección técnica hasta el certificado final.
           </p>
         </div>
       </section>
@@ -254,7 +249,7 @@ export default function LicenciaActividadPage() {
           {[
             { t: "Visita técnica", d: "Evaluamos el local, su actividad y requisitos normativos aplicables." },
             { t: "Proyecto técnico", d: "Redacción y visado del proyecto firmado por ingeniero colegiado." },
-            { t: "Tramitación integral", d: "Presentación en el ayuntamiento y seguimiento hasta la licencia." },
+            { t: "Dirección técnica", d: "Dirección de la adecuación y certificado final firmado por ingeniero." },
           ].map(({ t, d }) => (
             <article key={t} className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
               <h3 className="text-xl font-semibold">{t}</h3>
@@ -266,7 +261,7 @@ export default function LicenciaActividadPage() {
 
       <section className="bg-slate-50">
         <div className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Tipos de actividad que tramitamos</h2>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Actividades para las que redactamos proyectos</h2>
           <ul className="mt-8 grid gap-3 text-slate-700 md:grid-cols-2">
             <li>· Locales comerciales y tiendas</li>
             <li>· Hostelería (bares, restaurantes, cafeterías)</li>
