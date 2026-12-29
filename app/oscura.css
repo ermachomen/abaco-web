@@ -75,3 +75,4 @@ span:is(.bg-sky-500,.bg-sky-600){background:#2f55f0}
 footer.pie-oscuro{background:#050a20;border-top:1px solid #1b2758;color:#b6c2e8;font-family:var(--font-geist-sans),Arial,sans-serif;
  h3{color:#fff}a{text-underline-offset:4px}a:hover{color:#fff;text-decoration:underline}
 }
+@media(max-width:350px){.cabn nav .btn{padding:0 11px;font-size:15px}}

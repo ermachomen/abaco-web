@@ -141,6 +141,7 @@ h1 .pila{color:var(--azul)}h1 .pila span{max-width:9.2em;text-wrap:balance}
 &.sin3d .iw{height:auto}&.sin3d .iw .ini{position:relative}&.sin3d .iw+.rec{margin-top:0}&.sin3d .rec{height:auto}
 &.sin3d .nv{position:relative;height:auto;min-height:0}&.sin3d .nv::after,&.sin3d .nv .bar,&.sin3d canvas{display:none}&.sin3d .nv .pie{position:relative;padding:64px 0}&.sin3d .hero canvas{display:block}
 @media(min-width:901px) and (max-width:1160px){.nv .cab2{align-items:flex-start;flex-direction:column;gap:18px}}
+@media(max-width:350px){.nv .cab2 .acc{flex-wrap:wrap}}
 /* cifras y testimonios */
 .opin{padding:0 0 110px}.opin h2{font-size:clamp(1.6rem,2.6vw,2.2rem)}
 .opin dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-bottom:88px}.opin dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
