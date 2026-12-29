@@ -991,7 +991,7 @@ export const CITY_FAQS: Record<Servicio, Record<string, { q: string; a: string }
     ],
     almeria: [
       { q: "¿Cómo se tramita la licencia en Almería?", a: "Ayuntamiento de Almería por sede electrónica. Aplicamos normativa andaluza y la ordenanza propia municipal. Con más de cuarenta años tramitando en la provincia, conocemos a fondo los criterios específicos." },
-      { q: "¿Trabajáis en El Ejido, Roquetas, Vícar y municipios de la provincia?", a: "Sí. Toda la provincia incluyendo El Ejido, Roquetas de Mar, Vícar, Huércal-Overa, Adra, Berja, Cuevas del Almanzora, Vera, Mojácar y Carboneras. Tenemos landings dedicadas para los principales municipios." },
+      { q: "¿Trabajáis en El Ejido, Roquetas, Vícar y municipios de la provincia?", a: "Sí. Toda la provincia incluyendo El Ejido, Roquetas de Mar, Vícar, Huércal-Overa, Adra, Berja, Cuevas del Almanzora, Vera, Mojácar y Carboneras. Los principales municipios tienen su propia página." },
       { q: "¿Trabajáis con almacenes hortofrutícolas?", a: "Sí. Es uno de los servicios más demandados en Almería. Almacenes de manipulado, cámaras frigoríficas, plantas de envasado. Aplicamos requisitos sanitarios, contraincendios y gestión de residuos." },
       { q: "¿Tramitáis hostelería costera?", a: "Sí. Chiringuitos (con autorización adicional de Costas), bares, restaurantes y locales de música. Aplicamos requisitos acústicos y de salida de humos específicos para zonas costeras y residenciales." },
       { q: "¿Cuánto cuesta el proyecto en Almería?", a: "Desde 600 € para locales pequeños hasta 2.500 € para industrias o hostelería compleja. Visita y presupuesto cerrado tras revisar tu caso." },

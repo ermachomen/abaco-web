@@ -7,12 +7,13 @@ const LINEAS = [
   ["Vehículos", TELEFONO_VEHICULOS],
 ] as const;
 
-export default function ContactoOscuro() {
+export default function ContactoOscuro({ titulo = "Llama a quien lleva tu asunto", texto }: { titulo?: string; texto?: string }) {
   return (
     <section className="cont" id="contacto">
       <div className="w">
         <div>
-          <h2>Llama a quien lleva tu asunto</h2>
+          <h2>{titulo}</h2>
+          {texto && <p className="entrada">{texto}</p>}
           <div className="tel">
             {LINEAS.map(([nombre, t]) => (
               <div key={nombre}>

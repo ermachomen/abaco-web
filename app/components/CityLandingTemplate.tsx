@@ -42,7 +42,6 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
   const config = SERVICIOS[servicio];
   const esPericial = servicio === "peritaciones";
   const telefono = esPericial ? TELEFONO_PERITACIONES : TELEFONO;
-  const path = `${config.pathPrefix}${citySlug}`;
   const contextoLocal = CITY_CONTEXT[servicio][citySlug];
   const faqs = CITY_FAQS[servicio][citySlug];
   const extraLinks = CITY_EXTRA_LINKS[servicio]?.[citySlug] ?? [];
@@ -54,51 +53,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
   // Ciudades hermanas para linkado interno (todas menos la actual)
   const otrasCiudades = CITIES.filter((c) => c.slug !== citySlug);
 
-  // ── JSON-LD ──
-  const serviceLd = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: `${config.nombreSeo} en ${city.nombre}`,
-    serviceType: config.descripcionCorta,
-    provider: {
-      "@type": "ProfessionalService",
-      "@id": `${siteUrl}/#organization`,
-      name: "Abaco Ingeniería",
-      url: siteUrl,
-      telephone: telefono.tel,
-      email: "info@abacoingenieria.es",
-      priceRange: "€€",
-      image: `${siteUrl}/images/og-abaco.jpg`,
-      logo: `${siteUrl}/images/logo-abaco1.jpeg`,
-    },
-    areaServed: {
-      "@type": "City",
-      name: city.nombre,
-      containedInPlace: { "@type": "AdministrativeArea", name: city.comunidad },
-    },
-    url: `${siteUrl}${path}`,
-    description: `${config.descripcionCorta} Servicio en ${city.nombre} y ${city.provincia}.`,
-  };
-
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: f.a },
-    })),
-  };
-
-  const breadcrumbLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl },
-      { "@type": "ListItem", position: 2, name: config.nombre, item: `${siteUrl}${config.hubPath}` },
-      { "@type": "ListItem", position: 3, name: city.nombre, item: `${siteUrl}${path}` },
-    ],
-  };
+  const [serviceLd, faqLd, breadcrumbLd] = datosCiudad(servicio, city);
 
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -389,6 +344,61 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
       <SiteFooter telefono={telefono} />
     </main>
   );
+}
+
+/** JSON-LD de cada landing: servicio, preguntas y migas. */
+export function datosCiudad(servicio: Servicio, city: CityData) {
+  const config = SERVICIOS[servicio];
+  const telefono = servicio === "peritaciones" ? TELEFONO_PERITACIONES : TELEFONO;
+  const path = `${config.pathPrefix}${city.slug}`;
+  const faqs = CITY_FAQS[servicio][city.slug];
+
+  const serviceLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `${config.nombreSeo} en ${city.nombre}`,
+    serviceType: config.descripcionCorta,
+    provider: {
+      "@type": "ProfessionalService",
+      "@id": `${siteUrl}/#organization`,
+      name: "Abaco Ingeniería",
+      url: siteUrl,
+      telephone: telefono.tel,
+      email: "info@abacoingenieria.es",
+      priceRange: "€€",
+      image: `${siteUrl}/images/og-abaco.jpg`,
+      logo: `${siteUrl}/images/logo-abaco1.jpeg`,
+    },
+    areaServed: {
+      "@type": "City",
+      name: city.nombre,
+      containedInPlace: { "@type": "AdministrativeArea", name: city.comunidad },
+    },
+    url: `${siteUrl}${path}`,
+    description: `${config.descripcionCorta} Servicio en ${city.nombre} y ${city.provincia}.`,
+  };
+
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl },
+      { "@type": "ListItem", position: 2, name: config.nombre, item: `${siteUrl}${config.hubPath}` },
+      { "@type": "ListItem", position: 3, name: city.nombre, item: `${siteUrl}${path}` },
+    ],
+  };
+
+  return [serviceLd, faqLd, breadcrumbLd];
 }
 
 /**
