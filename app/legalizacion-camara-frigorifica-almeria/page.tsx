@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "Trabajáis solo en Almería?",
-    "a": "Nos desplazamos por toda la provincia de Almería, además de Granada, Málaga y Murcia. Para el resto de España la documentación se redacta y se firma digitalmente con certificado FNMT, coordinándonos con tu instalador frigorista local."
+    "a": "Nos desplazamos por toda la provincia de Almería."
   }
 ];
 

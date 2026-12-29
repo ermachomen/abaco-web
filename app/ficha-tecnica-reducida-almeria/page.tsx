@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Podéis hacerla online o tengo que desplazarme?",
-    "a": "La hacemos 100% online en toda España: nos envías la documentación y las fotos, y te devolvemos la ficha firmada digitalmente con FNMT, sin desplazamientos. Si prefieres trato presencial, nos desplazamos por la capital y la provincia."
+    "a": "La hacemos 100% online: nos envías la documentación y las fotos, y te devolvemos la ficha firmada digitalmente con FNMT, sin desplazamientos. Si prefieres trato presencial, nos desplazamos por la capital y la provincia."
   }
 ];
 
@@ -95,7 +95,7 @@ const bloques = [
   },
   {
     "titulo": "Qué recoge la ficha y para qué trámites la usarás",
-    "cuerpo": "El documento reúne los datos técnicos verificados del vehículo: marca, modelo, número de bastidor, dimensiones, masa máxima autorizada, plazas, tipo de combustible, emisiones y la contraseña de homologación. Con ella podrás afrontar la matriculación de un coche importado, la rehabilitación de un vehículo en situación de baja definitiva para volver a circular, la catalogación de un clásico o la simple regularización de la tarjeta de ITV cuando se ha perdido o no coincide con el vehículo. Es un documento técnico con plena validez legal ante la DGT y las estaciones de ITV de toda España."
+    "cuerpo": "El documento reúne los datos técnicos verificados del vehículo: marca, modelo, número de bastidor, dimensiones, masa máxima autorizada, plazas, tipo de combustible, emisiones y la contraseña de homologación. Con ella podrás afrontar la matriculación de un coche importado, la rehabilitación de un vehículo en situación de baja definitiva para volver a circular, la catalogación de un clásico o la simple regularización de la tarjeta de ITV cuando se ha perdido o no coincide con el vehículo. Es un documento técnico con plena validez legal ante la DGT y las estaciones de ITV."
   },
   {
     "titulo": "Precio orientativo de la ficha reducida en Almería",
@@ -103,7 +103,7 @@ const bloques = [
   },
   {
     "titulo": "Tramitación online e ITV en la provincia (El Ejido, Roquetas)",
-    "cuerpo": "Trabajamos el 100% del trámite online: nos envías la documentación y las fotografías por WhatsApp, redactamos la ficha y la firmamos digitalmente con certificado FNMT. Recibes el documento listo para presentarlo en la estación de ITV que te corresponda. En la provincia, VEIASA gestiona las estaciones de Almería capital, Huércal de Almería, El Ejido, Roquetas de Mar, Adra, Níjar, Vera, Albox, Carboneras, Cuevas del Almanzora y Huércal-Overa. Si prefieres el trato presencial, nos desplazamos por Almería capital y provincia, y también atendemos Granada, Málaga y Murcia."
+    "cuerpo": "Trabajamos el 100% del trámite online: nos envías la documentación y las fotografías por WhatsApp, redactamos la ficha y la firmamos digitalmente con certificado FNMT. Recibes el documento listo para presentarlo en la estación de ITV que te corresponda. En la provincia, VEIASA gestiona las estaciones de Almería capital, Huércal de Almería, El Ejido, Roquetas de Mar, Adra, Níjar, Vera, Albox, Carboneras, Cuevas del Almanzora y Huércal-Overa. Si prefieres el trato presencial, nos desplazamos por Almería capital y provincia."
   }
 ];
 

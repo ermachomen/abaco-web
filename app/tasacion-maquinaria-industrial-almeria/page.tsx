@@ -53,7 +53,7 @@ const serviceLd = {
 const faqs = [
   {
     "q": "¿Quién puede tasar maquinaria industrial o agrícola?",
-    "a": "La valoración de maquinaria es competencia natural del ingeniero técnico industrial, porque exige entender la máquina, su función, su vida útil y su obsolescencia. En Abaco la firma un ingeniero colegiado desde 1983. El informe tiene plena validez ante Hacienda, aseguradoras, notarías y juzgados de toda España. Es una valoración pericial técnica, con el método y los comparables a la vista."
+    "a": "La valoración de maquinaria es competencia natural del ingeniero técnico industrial, porque exige entender la máquina, su función, su vida útil y su obsolescencia. En Abaco la firma un ingeniero colegiado desde 1983. El informe tiene plena validez ante Hacienda, aseguradoras, notarías y juzgados. Es una valoración pericial técnica, con el método y los comparables a la vista."
   },
   {
     "q": "¿Cómo se calcula el valor de una máquina usada?",
@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Cuánto cuesta y trabajáis en toda la provincia?",
-    "a": "El precio depende del número de equipos y de su complejidad, una sola máquina es más económica que el inventario completo de una fábrica o una cooperativa. Tras un estudio previo damos un presupuesto cerrado, sin sorpresas. Somos una oficina técnica de ingeniería con firma digital FNMT, así que trabajamos el 100 por cien online en toda España y nos desplazamos a inspeccionar a Almería capital y provincia, y también a Granada, Málaga y Murcia. Respondemos en menos de 24 horas."
+    "a": "El precio depende del número de equipos y de su complejidad, una sola máquina es más económica que el inventario completo de una fábrica o una cooperativa. Tras un estudio previo damos un presupuesto cerrado, sin sorpresas. Somos una oficina técnica de ingeniería con firma digital FNMT, así que trabajamos el 100 por cien online y nos desplazamos a inspeccionar a Almería capital y provincia. Respondemos en menos de 24 horas."
   }
 ];
 
@@ -144,7 +144,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La tasación de maquinaria industrial y agrícola es la valoración técnica del equipo productivo de una empresa o explotación: lo que vale hoy, en su estado real y en el mercado, firmado por un ingeniero. En Almería es un activo de primer orden: líneas de confección y manipulado hortofrutícola, cámaras frigoríficas y de pre-frío, calibradoras y confeccionadoras, tractores y cosechadoras, y la maquinaria de corte y pulido del mármol de Macael. A diferencia de un inmueble, la maquinaria no tiene valor de referencia catastral ni tablas oficiales, así que su valor se justifica con un informe pericial de ingeniero que analiza modelo, antigüedad, uso, mantenimiento y obsolescencia."}</p>
-          <p>{"En Abaco Ingeniería, marca abacoingeniería, la firma un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años valorando activos industriales. Es la especialidad natural del ingeniero y, sin embargo, la que menos cubren las sociedades de tasación y los tasadores inmobiliarios de la provincia, lo que nos permite dar un servicio muy diferenciado. Trabajamos con firma digital FNMT en toda España y nos desplazamos a inspeccionar la maquinaria en Almería capital y provincia, y también en Granada, Málaga y Murcia. Estudio previo y presupuesto cerrado."}</p>
+          <p>{"En Abaco Ingeniería, marca abacoingeniería, la firma un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años valorando activos industriales. Es la especialidad natural del ingeniero y, sin embargo, la que menos cubren las sociedades de tasación y los tasadores inmobiliarios de la provincia, lo que nos permite dar un servicio muy diferenciado. Trabajamos con firma digital FNMT y nos desplazamos a inspeccionar la maquinaria en Almería capital y provincia. Estudio previo y presupuesto cerrado."}</p>
         </div>
       </section>
 

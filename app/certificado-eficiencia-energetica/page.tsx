@@ -2,7 +2,7 @@ import CertificadoEnergetico, { metadatosCertificado, type PaginaCertificado } f
 
 const p: PaginaCertificado = {
   path: "/certificado-eficiencia-energetica",
-  titulo: "Certificado de Eficiencia Energética · Venta y Alquiler",
+  titulo: "Certificado Energético para Vender o Alquilar Vivienda",
   descripcion: "Certificado energético para vender o alquilar vivienda, local u oficina: visita, cálculo, registro y etiqueta. Precio cerrado antes de empezar.",
   h1: "Certificado de eficiencia energética",
   entrada: "Para vender, alquilar o reformar un inmueble. Lo visitamos, calculamos su letra, registramos el certificado y te entregamos la etiqueta.",
@@ -26,6 +26,26 @@ const p: PaginaCertificado = {
     ["¿Quién lo registra?", "Lo presenta el propietario o la persona que él autorice. Con tu autorización lo hacemos nosotros en la comunidad autónoma donde está el inmueble."],
     ["¿Hay inmuebles que no lo necesitan?", "Entre otros, los edificios independientes de menos de 50 m² útiles, las construcciones provisionales de hasta dos años y las zonas de taller o proceso industrial de baja demanda energética. Un local de uso industrial tampoco está obligado."],
     ["¿Qué documentación preparo?", "La referencia catastral, los planos si los tienes y los datos de las reformas: ventanas, aislamiento, caldera, aire acondicionado o placas solares."],
+  ],
+  apartados: [
+    ["Qué significa la letra", [
+      "La escala va de la A, en verde, para los inmuebles que menos energía necesitan, a la G, en rojo, para los que más. La letra resume el consumo de energía y las emisiones del edificio en calefacción, refrigeración, agua caliente y, en los locales, también iluminación.",
+      "Cualquier letra sirve para vender o alquilar. Lo que cambia es la impresión que se lleva quien compra o alquila, y el margen que hay para mejorarla.",
+    ]],
+    ["Qué se mira en la visita", [
+      "Las fachadas y la cubierta, su orientación y las sombras. Las ventanas: marco, vidrio y persianas. Los equipos de calefacción, aire acondicionado y agua caliente. Y las reformas que no se ven a simple vista, como un aislamiento añadido, para las que ayudan las facturas o las fotos de la obra.",
+    ]],
+    ["Cómo subir la letra", [
+      "El certificado incluye recomendaciones para tu inmueble. Las que más suelen pesar son cambiar las ventanas, aislar la cubierta o la fachada y sustituir una caldera o un termo antiguo por una bomba de calor.",
+      "Si vas a hacer la reforma, conviene certificar antes y después: así queda documentada la mejora.",
+    ]],
+    ["De qué depende el precio", [
+      "De los metros, del uso y de la complejidad del inmueble: no cuesta lo mismo un piso que un hotel o un edificio completo. El precio se cierra antes de la visita e incluye el desplazamiento, el cálculo, el certificado y la etiqueta.",
+    ]],
+  ],
+  relacionados: [
+    ["Tasaciones de viviendas, locales y naves", "/tasaciones"],
+    ["Licencia de apertura de un local", "/licencia-de-actividad"],
   ],
   zona: [{ "@type": "Country", name: "España" }],
 };

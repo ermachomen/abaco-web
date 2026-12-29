@@ -184,10 +184,10 @@ export default function Page() {
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           <li>·{" "}<Link href="/licencia-actividad-vicar" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad en Vícar"}</Link></li>
-          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una nave industrial en Almería"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una nave industrial"}</Link></li>
           <li>·{" "}<Link href="/proyecto-almacen-hortofruticola-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto de almacén hortofrutícola"}</Link></li>
           <li>·{" "}<Link href="/legalizacion-camara-frigorifica-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una cámara frigorífica"}</Link></li>
-          <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto contra incendios en Almería"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto contra incendios"}</Link></li>
           <li>·{" "}<Link href="/proyecto-electrico-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto eléctrico de nave industrial"}</Link></li>
         </ul>
       </section>

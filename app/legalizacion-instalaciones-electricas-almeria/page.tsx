@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Cuánto cuesta legalizar la instalación eléctrica y trabajáis solo en Almería?",
-    "a": "El precio depende de si basta boletín y memoria o hace falta proyecto, de la potencia y del tipo de local. Como orientación, un boletín de local suele moverse entre 150 y 600 euros y un proyecto parte de cifras superiores según la instalación. Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983; tramitamos el 100% online con firma FNMT en toda España y nos desplazamos a Almería capital y provincia, y también a Granada, Málaga y Murcia. Estudio previo y presupuesto cerrado."
+    "a": "El precio depende de si basta boletín y memoria o hace falta proyecto, de la potencia y del tipo de local. Como orientación, un boletín de local suele moverse entre 150 y 600 euros y un proyecto parte de cifras superiores según la instalación. Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983; tramitamos el 100% online con firma FNMT y nos desplazamos a Almería capital y provincia. Estudio previo y presupuesto cerrado."
   }
 ];
 
@@ -146,7 +146,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La legalización de instalaciones eléctricas de baja tensión es el trámite que deja tu instalación en regla ante Industria conforme al Reglamento Electrotécnico para Baja Tensión (REBT, RD 842/2002). Es obligatoria para dar de alta el suministro de un local o vivienda, ampliar la potencia contratada o adecuar una nave del polígono a una nueva actividad. En Almería la necesitan comercios, bares, talleres, almacenes de manipulado hortofrutícola, oficinas y particulares que contratan luz o cambian de titular. Sin el certificado de instalación eléctrica (CIE) y, cuando procede, la memoria técnica de diseño o el proyecto, la distribuidora no da suministro ni el Ayuntamiento concede la licencia de actividad."}</p>
-          <p>{"Somos oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años en legalizaciones eléctricas. Redactamos y firmamos la memoria de diseño o el proyecto, coordinamos con el instalador habilitado el boletín y presentamos el expediente por TECI o PUES ante la Delegación Territorial de Industria de la Junta de Andalucía. Firmamos con certificado digital FNMT, así que tramitamos el 100% online en toda España y nos desplazamos a tu local o nave en Almería capital y provincia. Estudio previo y presupuesto cerrado."}</p>
+          <p>{"Somos oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años en legalizaciones eléctricas. Redactamos y firmamos la memoria de diseño o el proyecto, coordinamos con el instalador habilitado el boletín y presentamos el expediente por TECI o PUES ante la Delegación Territorial de Industria de la Junta de Andalucía. Firmamos con certificado digital FNMT, así que tramitamos el 100% online y nos desplazamos a tu local o nave en Almería capital y provincia. Estudio previo y presupuesto cerrado."}</p>
         </div>
       </section>
 

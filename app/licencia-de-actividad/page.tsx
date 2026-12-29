@@ -286,6 +286,7 @@ export default function LicenciaActividadPage() {
           <li>· <Link href="/proyecto-nave-industrial" className="text-brand-navy underline hover:no-underline">Proyecto de nave industrial</Link></li>
           <li>· <Link href="/informes-periciales" className="text-brand-navy underline hover:no-underline">Peritaciones judiciales</Link></li>
           <li>· <Link href="/tasaciones" className="text-brand-navy underline hover:no-underline">Tasaciones técnicas</Link></li>
+          <li>· <Link href="/certificado-eficiencia-energetica" className="text-brand-navy underline hover:no-underline">Certificado de eficiencia energética</Link></li>
           <li>· <Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Homologación de vehículos</Link></li>
         </ul>
       </section>

@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis en toda la provincia y en cuánto tiempo entregáis el proyecto?",
-    "a": "Sí. Trabajamos en toda la provincia: El Ejido, Roquetas de Mar, Níjar, Vícar, Huércal de Almería, Huércal-Overa, Vera, Adra y el resto de municipios, además de Granada, Málaga y Murcia. Firmamos con certificado digital FNMT, así que tramitamos el 100% online y nos desplazamos a medir cuando hace falta. La redacción suele llevar entre 7 y 15 días desde que tenemos la información del local. Tras un estudio previo te damos un presupuesto cerrado, sin variaciones posteriores."
+    "a": "Sí. Trabajamos en toda la provincia: El Ejido, Roquetas de Mar, Níjar, Vícar, Huércal de Almería, Huércal-Overa, Vera, Adra y el resto de municipios. Firmamos con certificado digital FNMT, así que tramitamos el 100% online y nos desplazamos a medir cuando hace falta. La redacción suele llevar entre 7 y 15 días desde que tenemos la información del local. Tras un estudio previo te damos un presupuesto cerrado, sin variaciones posteriores."
   }
 ];
 
@@ -132,7 +132,7 @@ export default function Page() {
         <Hero3D>
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Proyecto de actividad en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Redactamos el proyecto de actividad de tu local, comercio o pequeña industria en Almería: memoria, planos, cálculos e instalaciones, firmado por ingeniero técnico industrial colegiado y competente en actividades calificadas. Estudio previo, presupuesto cerrado y tramitación 100% online en toda España."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Redactamos el proyecto de actividad de tu local, comercio o pequeña industria en Almería: memoria, planos, cálculos e instalaciones, firmado por ingeniero técnico industrial colegiado y competente en actividades calificadas. Estudio previo, presupuesto cerrado y tramitación 100% online."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>

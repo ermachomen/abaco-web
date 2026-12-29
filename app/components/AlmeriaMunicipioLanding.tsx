@@ -5,10 +5,7 @@ import ContactForm from "./ContactForm";
 import SiteFooter from "./SiteFooter";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { serviciosMunicipio, TRAMITE_POR_NEGOCIO } from "../_data/municipio-servicios";
-import {
-  MUNICIPIOS_ALMERIA,
-  type MunicipioAlmeria,
-} from "../_data/almeria-municipios";
+import type { MunicipioAlmeria } from "../_data/almeria-municipios";
 
 // Páginas de legalización de naves por municipio (polígonos)
 const NAVES: Record<string, { href: string; label: string }> = {
@@ -16,34 +13,12 @@ const NAVES: Record<string, { href: string; label: string }> = {
   "roquetas-de-mar": { href: "/legalizacion-nave-industrial-roquetas-de-mar", label: "Legalizar naves en Roquetas de Mar" },
   vicar: { href: "/legalizacion-nave-industrial-vicar", label: "Legalizar naves en Vícar: La Gangosa y Agruenco" },
   "huercal-de-almeria": { href: "/legalizacion-nave-industrial-huercal-de-almeria", label: "Legalizar naves en Huércal de Almería" },
-  viator: { href: "/legalizacion-nave-industrial-huercal-de-almeria", label: "Naves en La Juaida, La Cepa y San Rafael" },
   nijar: { href: "/legalizacion-nave-industrial-nijar", label: "Legalizar naves en Níjar" },
   "huercal-overa": { href: "/legalizacion-nave-industrial-huercal-overa", label: "Legalizar naves en Huércal-Overa" },
-  pulpi: { href: "/legalizacion-nave-industrial-huercal-overa", label: "Naves industriales en el Levante almeriense" },
-  "cuevas-del-almanzora": { href: "/legalizacion-nave-industrial-huercal-overa", label: "Naves industriales en el Levante almeriense" },
   albox: { href: "/legalizacion-nave-industrial-albox", label: "Legalizar naves en Albox" },
-  "olula-del-rio": { href: "/legalizacion-nave-industrial-albox", label: "Naves industriales en el Valle del Almanzora" },
-  macael: { href: "/legalizacion-nave-industrial-albox", label: "Naves industriales en el Valle del Almanzora" },
-  "la-mojonera": { href: "/legalizacion-nave-industrial-vicar", label: "Naves industriales en el Poniente" },
-  adra: { href: "/legalizacion-nave-industrial-el-ejido", label: "Naves industriales en el Poniente" },
 };
 
 const siteUrl = "https://www.ingenierial.es";
-
-function relacionados(actual: MunicipioAlmeria) {
-  const otros = MUNICIPIOS_ALMERIA.filter((m) => m.slug !== actual.slug);
-  // Prioriza los de la misma comarca, luego completa con el resto
-  const mismaComarca = otros.filter((m) => m.comarca === actual.comarca);
-  const resto = otros.filter((m) => m.comarca !== actual.comarca);
-  const ordenados = [
-    ...mismaComarca,
-    ...resto,
-  ].map((m) => ({
-    slug: m.slug,
-    nombre: m.nombre,
-  }));
-  return ordenados.slice(0, 6);
-}
 
 export default function AlmeriaMunicipioLanding({
   m,
@@ -106,7 +81,6 @@ export default function AlmeriaMunicipioLanding({
     ],
   };
 
-  const otros = relacionados(m);
   const servicios = serviciosMunicipio(m.slug, m.nombre);
 
   return (
@@ -242,20 +216,11 @@ export default function AlmeriaMunicipioLanding({
       </section>
 
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
-        <h2 className="text-2xl font-bold">Otros municipios y servicios</h2>
+        <h2 className="text-2xl font-bold">Más sobre tu licencia</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          {otros.map((o) => (
-            <li key={o.slug}>
-              ·{" "}
-              <Link href={`/licencia-actividad-${o.slug}`} className="text-sky-700 underline hover:no-underline">
-                Licencia de actividad en {o.nombre}
-              </Link>
-            </li>
-          ))}
           {NAVES[m.slug] && (
             <li>·{" "}<Link href={NAVES[m.slug].href} className="text-sky-700 underline hover:no-underline">{NAVES[m.slug].label}</Link></li>
           )}
-          <li>·{" "}<Link href="/licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">Licencia de apertura en Almería capital</Link></li>
           <li>·{" "}<Link href="/proyecto-de-actividad" className="text-sky-700 underline hover:no-underline">Proyecto técnico para licencia de apertura</Link></li>
           <li>·{" "}<Link href="/precio-licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">Precio de la licencia de actividad</Link></li>
           <li>·{" "}<Link href="/licencia-de-actividad" className="text-sky-700 underline hover:no-underline">Licencia de actividad (general)</Link></li>

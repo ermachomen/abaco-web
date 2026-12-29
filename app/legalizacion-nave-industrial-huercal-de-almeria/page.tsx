@@ -67,8 +67,8 @@ const faqs = [
     "a": "Toda nave industrial se clasifica según el Real Decreto 164/2025 por su tipo y su nivel de riesgo intrínseco, sea grande o pequeña. Lo que cambia con esa clasificación es qué instalaciones exige y si basta una memoria técnica o hace falta proyecto. No lo afirmamos sin conocer la actividad y lo que se almacena. En la visita lo determinamos y te explicamos qué documentación corresponde."
   },
   {
-    "q": "¿Trabajáis también en Viator, Benahadux y Pechina?",
-    "a": "Sí. Nos desplazamos a naves de Viator, donde está el Polígono Industrial La Juaida, y también de Benahadux y Pechina, además de las de Huércal de Almería. La visita se hace en la propia nave para tomar datos y ver la actividad real; el resto del expediente, desde los proyectos hasta la tramitación, se gestiona online con firma digital FNMT."
+    "q": "¿Vais a naves de todos los polígonos?",
+    "a": "Sí. Vamos a La Cepa, San Rafael, Venta Alegre, San Silvestre y Alfa, y también a las naves que están fuera de ellos. La visita se hace en la propia nave para tomar datos y ver la actividad real; el resto del expediente, desde los proyectos hasta la tramitación, se gestiona online con firma digital FNMT."
   },
   {
     "q": "¿Qué debo tener a mano antes de que vayáis a ver la nave?",
@@ -95,7 +95,7 @@ const bloques = [
   },
   {
     "titulo": "Los polígonos de Huércal de Almería",
-    "cuerpo": "El Polígono Industrial La Cepa, el Polígono Industrial San Rafael, el Polígono Industrial Venta Alegre, el Polígono Industrial San Silvestre y el Polígono Industrial Alfa son los entornos industriales donde más a menudo nos piden visitar una nave. En polígonos así es habitual encontrar naves de almacenaje, talleres, pequeña industria, distribución y logística, muchas divididas en módulos que se alquilan o se venden por separado. Esa división es una fuente de problemas: cada módulo puede tener un uso distinto del que figura en el expediente original. No damos por supuesto qué hay en cada polígono; lo comprobamos en la nave. Si la tuya está en otro punto del término, también vamos, y lo mismo si está en Viator, en el Polígono Industrial La Juaida, o en Benahadux y Pechina."
+    "cuerpo": "El Polígono Industrial La Cepa, el Polígono Industrial San Rafael, el Polígono Industrial Venta Alegre, el Polígono Industrial San Silvestre y el Polígono Industrial Alfa son los entornos industriales donde más a menudo nos piden visitar una nave. En polígonos así es habitual encontrar naves de almacenaje, talleres, pequeña industria, distribución y logística, muchas divididas en módulos que se alquilan o se venden por separado. Esa división es una fuente de problemas: cada módulo puede tener un uso distinto del que figura en el expediente original. No damos por supuesto qué hay en cada polígono; lo comprobamos en la nave. Si la tuya está en otro punto del término, también vamos."
   },
   {
     "titulo": "Incendios según el Real Decreto 164/2025",
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Una nave en Huércal de Almería rara vez falla por una sola cosa. Lo habitual es que la actividad cambie de manos, que alguien añada un altillo o una cámara, que el contrato de alquiler pida un certificado que nadie tiene y que el expediente acabe contando algo distinto de lo que hay dentro. Esa distancia entre papeles y realidad la vemos una y otra vez, y casi siempre se puede ordenar si se empieza por mirar la nave y no por rellenar impresos. Trabajamos en los polígonos La Cepa, San Rafael, Venta Alegre, San Silvestre y Alfa, y nos desplazamos a la nave para tomar datos y hacer el diagnóstico antes de proponerte ningún gasto."}</p>
-          <p>{"Somos un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia en instalaciones. Redactamos y firmamos los proyectos, memorias técnicas y certificados de la nave: baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad. Presentamos el expediente ante el Ayuntamiento y ante la Delegación de Industria de la Junta. Después de la visita, todo se hace online con firma digital FNMT. Trabajamos también en el vecino Viator, donde está el Polígono Industrial La Juaida, y en Benahadux y Pechina. El presupuesto es cerrado y respondemos en 24 h."}</p>
+          <p>{"Somos un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia en instalaciones. Redactamos y firmamos los proyectos, memorias técnicas y certificados de la nave: baja tensión, alta tensión y centros de transformación, protección contra incendios, climatización y ventilación, autoconsumo solar y licencia de actividad. Presentamos el expediente ante el Ayuntamiento y ante la Delegación de Industria de la Junta. Después de la visita, todo se hace online con firma digital FNMT. El presupuesto es cerrado y respondemos en 24 h."}</p>
         </div>
       </section>
 
@@ -184,11 +184,11 @@ export default function Page() {
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           <li>·{" "}<Link href="/licencia-actividad-huercal-de-almeria" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad en Huércal de Almería"}</Link></li>
-          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una nave industrial en Almería"}</Link></li>
-          <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto contra incendios en Almería"}</Link></li>
-          <li>·{" "}<Link href="/boletin-electrico-almeria" className="text-sky-700 underline hover:no-underline">{"Boletín eléctrico en Almería"}</Link></li>
-          <li>·{" "}<Link href="/registro-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Registro industrial en Almería"}</Link></li>
-          <li>·{" "}<Link href="/proyecto-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto de nave industrial en Almería"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una nave industrial"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto contra incendios"}</Link></li>
+          <li>·{" "}<Link href="/boletin-electrico-almeria" className="text-sky-700 underline hover:no-underline">{"Boletín eléctrico"}</Link></li>
+          <li>·{" "}<Link href="/registro-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Registro industrial"}</Link></li>
+          <li>·{" "}<Link href="/proyecto-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto de nave industrial"}</Link></li>
         </ul>
       </section>
 

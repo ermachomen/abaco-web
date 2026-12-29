@@ -12,6 +12,7 @@ const MODELOS = {
   coche: ["Coche", "Dimensiones", "Ejes y motor"],
   camper: ["Furgoneta camper", "Reforma camper", "Enganche"],
   invernadero: ["Invernadero", "Riego", "Linderos"],
+  certificado: ["Vivienda junto a la escala de colores de la etiqueta energética", "Etiqueta energética", "Pérdidas de calor"],
 } as const;
 export type Modelo = keyof typeof MODELOS;
 

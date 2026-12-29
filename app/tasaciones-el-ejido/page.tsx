@@ -186,7 +186,7 @@ export default function Page() {
           <li>·{" "}<Link href="/legalizacion-nave-industrial-el-ejido" className="text-sky-700 underline hover:no-underline">Legalizar nave en El Ejido</Link></li>
           <li>·{" "}<Link href="/tasacion-agricola-almeria" className="text-sky-700 underline hover:no-underline">{"Tasación de invernaderos y fincas rústicas"}</Link></li>
           <li>·{" "}<Link href="/perito-danos-invernadero-almeria" className="text-sky-700 underline hover:no-underline">{"Perito de daños en invernaderos"}</Link></li>
-          <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">{"Tasaciones periciales en Almería"}</Link></li>
+          <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">{"Tasaciones periciales"}</Link></li>
           <li>·{" "}<Link href="/tasacion-herencia-divorcio-almeria" className="text-sky-700 underline hover:no-underline">{"Tasación para herencias y divorcios"}</Link></li>
           <li>·{" "}<Link href="/tasacion-pericial-contradictoria-almeria" className="text-sky-700 underline hover:no-underline">{"Tasación pericial contradictoria"}</Link></li>
           <li>·{" "}<Link href="/licencia-actividad-el-ejido" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad en El Ejido"}</Link></li>

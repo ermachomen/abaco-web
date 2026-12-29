@@ -60,8 +60,8 @@ const faqs = [
     "a": "Depende de la actividad, de la superficie y de las instalaciones del local, y lo concretamos en el estudio previo. Para empezar nos basta con la dirección, la actividad prevista, la superficie aproximada y, si existe, la licencia anterior del local. Cuando hay proyecto, lo firma un ingeniero técnico industrial colegiado y justifica el CTE (DB-SI, DB-SUA y DB-HS), el REBT, el RITE y el ruido."
   },
   {
-    "q": "¿Atendéis en Torre del Mar y en el resto de la Axarquía?",
-    "a": "Sí. Dentro de Vélez-Málaga nos desplazamos al casco, a Torre del Mar, Caleta de Vélez, Almayate y Benajarafe, y también atendemos Nerja, Torrox, Rincón de la Victoria y Algarrobo. Vemos el local en persona y el resto del trámite lo hacemos online. Cada municipio tiene su propio Ayuntamiento, así que preparamos la documentación para el del municipio donde está tu local."
+    "q": "¿Atendéis en Torre del Mar y en los demás núcleos?",
+    "a": "Sí. Dentro de Vélez-Málaga nos desplazamos al casco, a Torre del Mar, Caleta de Vélez, Almayate y Benajarafe. Vemos el local en persona y el resto del trámite lo hacemos online."
   },
   {
     "q": "¿Qué debo comprobar del local antes de alquilarlo o comprarlo?",
@@ -147,7 +147,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Si vas a abrir un negocio, la licencia de apertura en Vélez-Málaga empieza por una pregunta técnica: qué se va a hacer en el local y qué instalaciones necesita. Vélez-Málaga es la capital de la Axarquía y su término reúne núcleos muy distintos: el casco de Vélez, Torre del Mar en la costa, Caleta de Vélez, Almayate y Benajarafe. Cada zona trae su tipo de local, desde el comercio de barrio hasta el bar junto a la playa, la nave o el almacén agrícola. En Abaco Ingeniería redactamos el proyecto de actividad, lo presentamos ante el Ayuntamiento y seguimos el expediente. Nos desplazamos a ver tu local y el resto del trámite lo hacemos online."}</p>
-          <p>{"Detrás de cada expediente hay un ingeniero técnico industrial colegiado desde 1983, con más de 40 años de trayectoria. Empezamos con un estudio previo en el que revisamos el local, la actividad y la documentación disponible, y te damos un presupuesto cerrado antes de empezar. Respondemos en menos de 24 horas. Firmamos los documentos con certificado digital FNMT, así que no tienes que acudir a ninguna oficina para firmar. Además de Vélez-Málaga, damos servicio en el resto de la Axarquía: Nerja, Torrox, Rincón de la Victoria y Algarrobo. Si tu local está en otro municipio de la comarca, cuéntanos el caso y te decimos qué documentación hace falta."}</p>
+          <p>{"Detrás de cada expediente hay un ingeniero técnico industrial colegiado desde 1983, con más de 40 años de trayectoria. Empezamos con un estudio previo en el que revisamos el local, la actividad y la documentación disponible, y te damos un presupuesto cerrado antes de empezar. Respondemos en menos de 24 horas. Firmamos los documentos con certificado digital FNMT, así que no tienes que acudir a ninguna oficina para firmar."}</p>
         </div>
       </section>
 
@@ -180,8 +180,6 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          <li>·{" "}<Link href="/licencia-actividad-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad y apertura en Málaga"}</Link></li>
-          <li>·{" "}<Link href="/licencia-bar-restaurante-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de bar o restaurante en Málaga"}</Link></li>
           <li>·{" "}<Link href="/proyecto-de-actividad" className="text-sky-700 underline hover:no-underline">{"Proyecto de actividad"}</Link></li>
           <li>·{" "}<Link href="/licencia-de-actividad" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad"}</Link></li>
         </ul>

@@ -213,7 +213,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "nombre": "Níjar",
     "comarca": "Área Metropolitana de Almería",
     "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Níjar para almacenes y manipulados hortofrutícolas, naves del polígono de San Isidro, comercios y talleres, restaurantes y alojamientos del Parque Natural de Cabo de Gata y talleres artesanos de la villa de Níjar.",
-    "intro1": "Níjar es, después de El Ejido, el segundo municipio de Europa en producción hortofrutícola bajo invernadero: miles de hectáreas de tomate, calabacín, pepino y pimiento sostienen una intensa actividad de almacenes de manipulado, cooperativas y empresas auxiliares repartidas por el Campo de Níjar, Campohermoso y San Isidro. A esa base agrícola se suma un potente sector turístico ligado al Parque Natural de Cabo de Gata, con hostelería, restaurantes y alojamientos en San José, Las Negras o Agua Amarga, y la tradición artesana de la villa de Níjar, reconocida por sus jarapas, su cerámica y el esparto. Es un término municipal extenso y muy diverso donde cada mes se abren negocios de perfiles muy distintos.",
+    "intro1": "Níjar es uno de los mayores municipios de Europa en producción hortofrutícola bajo invernadero: miles de hectáreas de tomate, calabacín, pepino y pimiento sostienen una intensa actividad de almacenes de manipulado, cooperativas y empresas auxiliares repartidas por el Campo de Níjar, Campohermoso y San Isidro. A esa base agrícola se suma un potente sector turístico ligado al Parque Natural de Cabo de Gata, con hostelería, restaurantes y alojamientos en San José, Las Negras o Agua Amarga, y la tradición artesana de la villa de Níjar, reconocida por sus jarapas, su cerámica y el esparto. Es un término municipal extenso y muy diverso donde cada mes se abren negocios de perfiles muy distintos.",
     "intro2": "Para abrir cualquier local, nave o alojamiento en Níjar necesitas licencia municipal de actividad. Según el epígrafe, se resuelve por declaración responsable, con apertura inmediata, o como actividad calificada, con proyecto técnico y resolución expresa del ayuntamiento. Redactamos y firmamos el proyecto como ingeniero técnico industrial colegiado y lo presentamos a través de la Oficina Virtual y la sede electrónica del Ayuntamiento de Níjar, con seguimiento en las oficinas municipales de la villa de Níjar, Campohermoso o San Isidro hasta la resolución.",
     "zonas": [
       {
@@ -431,7 +431,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       },
       {
         "zona": "Accesos y carretera A-347",
-        "desc": "naves, talleres y almacenes en los principales viales hacia Adra y Alcolea"
+        "desc": "naves, talleres y almacenes en los principales viales de entrada al municipio"
       }
     ],
     "faqs": [
@@ -468,7 +468,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "slug": "vera",
     "nombre": "Vera",
     "comarca": "Levante Almeriense",
-    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Vera para tu licencia de actividad: restaurantes y chiringuitos de Vera Playa, comercios y oficinas del casco urbano, apartamentos turísticos, naves y talleres del corredor Vera-Garrucha y locales de hostelería.",
+    "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Vera para tu licencia de actividad: restaurantes y chiringuitos de Vera Playa, comercios y oficinas del casco urbano, apartamentos turísticos, naves y talleres del corredor industrial y locales de hostelería.",
     "intro1": "Vera es el gran núcleo comercial y turístico del Levante Almeriense, con más de 20.000 habitantes y una notable presencia de residentes extranjeros. Su economía combina el comercio tradicional (el mercadillo de los sábados sigue atrayendo compradores de toda la comarca), el turismo de sol y playa a lo largo de sus casi cinco kilómetros de litoral y, de forma singular, el turismo naturista de Vera Playa, pionero en España. A ello se suman una restauración muy activa, los apartamentos turísticos, la agricultura de cítricos y hortalizas y un tejido de talleres, almacenes y comercio de proximidad. Este dinamismo genera en Vera una demanda constante de licencias de apertura y actividad.",
     "intro2": "Cada apertura en Vera sigue uno de dos caminos. Las actividades inocuas (pequeño comercio, oficinas y muchos servicios) arrancan mediante declaración responsable, de efecto prácticamente inmediato. Las actividades calificadas (hostelería con cocina, talleres, industrias o locales con afección ambiental) exigen proyecto técnico y un procedimiento más largo. En Abaco Ingeniería redactamos el proyecto y la documentación técnica y la presentamos por vía telemática en la sede electrónica del Ayuntamiento de Vera, con desplazamiento presencial al local cuando el trámite lo requiere.",
     "zonas": [
@@ -489,7 +489,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
         "desc": "Supermercados, restauración, retail textil y locales de servicios"
       },
       {
-        "zona": "Corredor industrial Vera-Garrucha",
+        "zona": "Corredor industrial de Vera",
         "desc": "Naves, talleres, almacenes y empresas de construcción y distribución"
       },
       {
@@ -523,7 +523,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
       "licencia apertura restaurante Vera Playa",
       "licencia chiringuito Vera",
       "licencia apartamento turístico Vera",
-      "proyecto actividad nave Vera-Garrucha",
+      "proyecto actividad nave Vera",
       "licencia comercio casco urbano Vera"
     ]
   },
@@ -847,7 +847,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "nombre": "Pulpí",
     "comarca": "Levante Almeriense",
     "heroSub": "Proyecto técnico y tramitación ante el Ayuntamiento de Pulpí para tu licencia de actividad: comercios y oficinas en el casco urbano, chiringuitos y restaurantes en San Juan de los Terreros, y almacenes de manipulado hortofrutícola, talleres y naves en el Polígono Industrial.",
-    "intro1": "Pulpí es el municipio más septentrional de la provincia, en el Levante Almeriense y a un paso de Murcia, y su economía descansa sobre dos motores muy distintos. Por un lado, una potente agricultura intensiva al aire libre: sus campos figuran entre los mayores productores europeos de lechuga iceberg, cogollos, brócoli, apio, sandía y melón, con grandes almacenes de manipulado y comercializadoras que exportan a Alemania, Reino Unido y Francia. Por otro, el turismo del litoral en San Juan de los Terreros, con trece kilómetros de costa, urbanizaciones residenciales y una hostelería estacional muy viva. A ello se suma el tirón geoturístico de la Geoda de Pulpí, en Pilar de Jaravía. Todo este tejido genera una demanda constante de licencias para comercios, restaurantes, alojamientos, talleres y naves agroindustriales.",
+    "intro1": "Pulpí es el municipio más septentrional de la provincia, en el Levante Almeriense, y su economía descansa sobre dos motores muy distintos. Por un lado, una potente agricultura intensiva al aire libre: sus campos figuran entre los mayores productores europeos de lechuga iceberg, cogollos, brócoli, apio, sandía y melón, con grandes almacenes de manipulado y comercializadoras que exportan a Alemania, Reino Unido y Francia. Por otro, el turismo del litoral en San Juan de los Terreros, con trece kilómetros de costa, urbanizaciones residenciales y una hostelería estacional muy viva. A ello se suma el tirón geoturístico de la Geoda de Pulpí, en Pilar de Jaravía. Todo este tejido genera una demanda constante de licencias para comercios, restaurantes, alojamientos, talleres y naves agroindustriales.",
     "intro2": "En la mayoría de comercios, oficinas y pequeños locales la apertura se resuelve mediante declaración responsable, que permite iniciar la actividad de forma casi inmediata tras su presentación. Las actividades calificadas o con incidencia ambiental (hostelería con cocina, talleres, industria agroalimentaria o naves con procesos) exigen proyecto técnico y calificación, con plazos más amplios. En Abaco Ingeniería redactamos el proyecto, la memoria y la documentación técnica y la presentamos telemáticamente en la sede electrónica del Ayuntamiento de Pulpí, integrada en la plataforma provincial de la Diputación de Almería y accesible con Cl@ve.",
     "zonas": [
       {
@@ -1099,7 +1099,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "nombre": "Viator",
     "comarca": "Área Metropolitana de Almería",
     "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en Viator: comercios, hostelería, clínicas, gestorías y naves del Polígono Industrial La Juaida, a un paso de la capital, con visita previa al local.",
-    "intro1": "Viator, con más de 6.300 habitantes, forma parte del área metropolitana y está muy cerca de la capital y de Huércal de Almería. Esa cercanía lo convierte en un municipio residencial con un comercio y unos servicios en crecimiento: tiendas, bares, consultas, academias, gimnasios y pequeños servicios profesionales que dan servicio a los vecinos sin obligarles a desplazarse. Además, el Polígono Industrial La Juaida acoge naves, talleres y almacenes de empresas que buscan suelo industrial bien comunicado. La mezcla de uso residencial y actividad económica exige prestar atención al ruido, la ventilación y la convivencia con las viviendas cercanas desde el primer momento.",
+    "intro1": "Viator, con más de 6.300 habitantes, forma parte del área metropolitana y está muy cerca de la capital. Esa cercanía lo convierte en un municipio residencial con un comercio y unos servicios en crecimiento: tiendas, bares, consultas, academias, gimnasios y pequeños servicios profesionales que dan servicio a los vecinos sin obligarles a desplazarse. Además, el Polígono Industrial La Juaida acoge naves, talleres y almacenes de empresas que buscan suelo industrial bien comunicado. La mezcla de uso residencial y actividad económica exige prestar atención al ruido, la ventilación y la convivencia con las viviendas cercanas desde el primer momento.",
     "intro2": "Con un ingeniero técnico industrial colegiado desde 1983, trabajamos en Viator: nos desplazamos al local, lo visitamos antes de que firmes el alquiler y valoramos con honestidad su estado real y las obras necesarias. Después redactamos el proyecto o la documentación técnica, dirigimos la adecuación, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. El trámite que corresponde depende de la actividad, de la superficie y del estado del local, y lo concretamos en el estudio previo, con presupuesto cerrado y respuesta en 24 horas.",
     "zonas": [
       {
@@ -1162,7 +1162,7 @@ export const MUNICIPIOS_ALMERIA: MunicipioAlmeria[] = [
     "nombre": "Olula del Río",
     "comarca": "Valle del Almanzora",
     "heroSub": "Proyecto técnico y tramitación de la licencia de actividad en Olula del Río: naves del Polígono Industrial Olula del Río, talleres de piedra y mármol, comercios y hostelería, con presupuesto cerrado.",
-    "intro1": "Olula del Río, con más de 6.500 habitantes, pertenece al corazón de la comarca del mármol, junto a Macael. Su economía se apoya en la extracción, elaboración y comercialización de la piedra, y en torno a ella se ha formado un tejido de talleres, naves de corte y pulido, empresas de transporte y almacenes de maquinaria. Esa industria convive con un comercio y una hostelería que atienden a los vecinos y a quienes llegan por trabajo. Las naves de elaboración de piedra tienen necesidades técnicas muy particulares, como instalaciones eléctricas de potencia, captación de polvo, ruido de maquinaria y protección contra incendios, que conviene resolver desde el proyecto.",
+    "intro1": "Olula del Río, con más de 6.500 habitantes, pertenece al corazón de la comarca del mármol. Su economía se apoya en la extracción, elaboración y comercialización de la piedra, y en torno a ella se ha formado un tejido de talleres, naves de corte y pulido, empresas de transporte y almacenes de maquinaria. Esa industria convive con un comercio y una hostelería que atienden a los vecinos y a quienes llegan por trabajo. Las naves de elaboración de piedra tienen necesidades técnicas muy particulares, como instalaciones eléctricas de potencia, captación de polvo, ruido de maquinaria y protección contra incendios, que conviene resolver desde el proyecto.",
     "intro2": "Como ingeniero técnico industrial colegiado desde 1983, trabajamos en Olula del Río y nos desplazamos a tu nave o local. Lo visitamos antes de que firmes el alquiler, redactamos el proyecto o la documentación técnica, dirigimos la adecuación, firmamos el certificado final con firma digital FNMT y lo presentamos en la sede electrónica del Ayuntamiento. Aplicamos el CTE, el REBT y el RITE cuando corresponde, y te explicamos cada paso con claridad. El trámite concreto depende de la actividad y lo decidimos en un estudio previo, con respuesta en 24 horas.",
     "zonas": [
       {

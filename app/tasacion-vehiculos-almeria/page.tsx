@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Tasáis coches clásicos o históricos? ¿Cuánto cuesta y en qué zona trabajáis?",
-    "a": "Sí, incluidos los vehículos catalogados como históricos según el nuevo reglamento de 2024, con más de treinta años de antigüedad, cuyo valor depende de la rareza, el estado y la autenticidad, no de una tabla de depreciación estándar. El precio depende del tipo de vehículo y de si es una unidad o una flota completa; tras un estudio previo damos un presupuesto cerrado, sin sorpresas. Somos una oficina técnica de ingeniería, trabajamos online con firma digital FNMT en toda España y nos desplazamos a inspeccionar en Almería capital y provincia, y también en Granada, Málaga y Murcia."
+    "a": "Sí, incluidos los vehículos catalogados como históricos según el nuevo reglamento de 2024, con más de treinta años de antigüedad, cuyo valor depende de la rareza, el estado y la autenticidad, no de una tabla de depreciación estándar. El precio depende del tipo de vehículo y de si es una unidad o una flota completa; tras un estudio previo damos un presupuesto cerrado, sin sorpresas. Somos una oficina técnica de ingeniería, trabajamos online con firma digital FNMT y nos desplazamos a inspeccionar en Almería capital y provincia."
   }
 ];
 
@@ -144,7 +144,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La tasación de un vehículo determina cuánto vale hoy, en su estado real, y no es un trámite genérico: hay que distinguir entre el valor venal, el que usa la aseguradora antes del siniestro para fijar el capital asegurado, y el valor de mercado real, el precio al que se vendería hoy ese turismo, furgoneta o maquinaria concreta según kilometraje, estado, mantenimiento y demanda en la provincia. Lo dejamos por escrito en un informe pericial de ingeniero, pensado para vehículos, flotas y maquinaria móvil."}</p>
-          <p>{"Trabajamos cuatro situaciones habituales en Almería: la discrepancia con la aseguradora cuando declara el siniestro total y el propietario cree que el valor venal ofrecido es bajo; el reparto de vehículos en una herencia, donde Hacienda exige un valor de mercado justificado; la valoración de flotas y maquinaria agrícola o industrial autopropulsada, como tractores o carretillas; y los vehículos clásicos o históricos, con un mercado de coleccionismo propio. Firmamos con firma digital FNMT, trabajamos online en toda España y nos desplazamos a inspeccionar en Almería capital y provincia."}</p>
+          <p>{"Trabajamos cuatro situaciones habituales en Almería: la discrepancia con la aseguradora cuando declara el siniestro total y el propietario cree que el valor venal ofrecido es bajo; el reparto de vehículos en una herencia, donde Hacienda exige un valor de mercado justificado; la valoración de flotas y maquinaria agrícola o industrial autopropulsada, como tractores o carretillas; y los vehículos clásicos o históricos, con un mercado de coleccionismo propio. Firmamos con firma digital FNMT, trabajamos online y nos desplazamos a inspeccionar en Almería capital y provincia."}</p>
         </div>
       </section>
 
@@ -181,7 +181,7 @@ export default function Page() {
           <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">Tasaciones y valoraciones técnicas en Almería</Link></li>
           <li>·{" "}<Link href="/tasacion-maquinaria-industrial-almeria" className="text-sky-700 underline hover:no-underline">Tasación de maquinaria industrial y agrícola</Link></li>
           <li>·{" "}<Link href="/perito-ingeniero-industrial-almeria" className="text-sky-700 underline hover:no-underline">Perito ingeniero industrial colegiado en Almería</Link></li>
-          <li>·{" "}<Link href="/peritaciones-judiciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales en Almería</Link></li>
+          <li>·{" "}<Link href="/informes-periciales" className="text-sky-700 underline hover:no-underline">Informes periciales</Link></li>
         </ul>
       </section>
 

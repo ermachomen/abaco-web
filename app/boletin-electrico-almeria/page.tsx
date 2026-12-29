@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "Trabajáis solo en Almería capital?",
-    "a": "Damos servicio en Almería capital y en toda la provincia, con desplazamiento presencial cuando el caso lo requiere. El resto de la tramitación la hacemos online con firma digital FNMT, así que también atendemos Granada, Málaga, Murcia y el resto de España."
+    "a": "Damos servicio en Almería capital y en toda la provincia, con desplazamiento presencial cuando el caso lo requiere. El resto de la tramitación la hacemos online con firma digital FNMT, así que casi todo se resuelve sin que tengas que moverte."
   }
 ];
 
@@ -146,7 +146,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"El boletín eléctrico, cuyo nombre oficial es Certificado de Instalación Eléctrica de Baja Tensión (CIE), es el documento que acredita que una instalación cumple el Reglamento Electrotécnico de Baja Tensión (RD 842/2002) y que permite a la distribuidora dar de alta o ampliar el suministro. Lo emite y firma una empresa instaladora autorizada, no un ingeniero, y en Andalucía se registra de forma telemática en Industria de la Junta mediante los aplicativos TECI o PUES. Es obligatorio para altas de suministro nuevas, ampliaciones de potencia contratada, cambios de titularidad, instalaciones con más de veinte años o tras un corte por impago. Su vigencia legal es de veinte años."}</p>
-          <p>{"En Abaco Ingeniería (abacoingeniería) somos una oficina técnica de ingeniería: un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia. No competimos por el boletín más barato; te orientamos con claridad sobre si tu caso se resuelve con boletín del instalador o exige proyecto de ingeniero, y en ese segundo supuesto lo redactamos y visamos. Trabajamos en toda España de forma online con firma digital FNMT y nos desplazamos a Almería capital y provincia. Presupuesto cerrado."}</p>
+          <p>{"En Abaco Ingeniería (abacoingeniería) somos una oficina técnica de ingeniería: un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia. No competimos por el boletín más barato; te orientamos con claridad sobre si tu caso se resuelve con boletín del instalador o exige proyecto de ingeniero, y en ese segundo supuesto lo redactamos y visamos. Trabajamos de forma online con firma digital FNMT y nos desplazamos a Almería capital y provincia. Presupuesto cerrado."}</p>
         </div>
       </section>
 

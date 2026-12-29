@@ -10,9 +10,9 @@ const siteUrl = "https://www.ingenierial.es";
 const path = "/legalizacion-nave-industrial-huercal-overa";
 
 export const metadata: Metadata = {
-  title: "Legalizar nave industrial en Huércal-Overa y el Levante",
-  description: "Legalización de naves en Huércal-Overa, Antas, Cuevas del Almanzora y Pulpí: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.",
-  keywords: ["legalizar nave en Huércal-Overa","legalización de nave industrial Huércal-Overa","Polígono Industrial de Huércal-Overa","licencia de actividad nave Huércal-Overa","legalizar nave Levante Almeriense","ingeniero nave industrial Huércal-Overa","legalizar nave Antas Cuevas del Almanzora Pulpí","regularizar nave sin licencia Levante","proyecto contra incendios nave Huércal-Overa"],
+  title: "Legalizar Nave Industrial en Huércal-Overa · Licencia",
+  description: "Legalización de naves y almacenes en Huércal-Overa y su polígono industrial: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.",
+  keywords: ["legalizar nave en Huércal-Overa","legalización de nave industrial Huércal-Overa","Polígono Industrial de Huércal-Overa","licencia de actividad nave Huércal-Overa","legalizar nave Levante Almeriense","ingeniero nave industrial Huércal-Overa","legalizar almacén Huércal-Overa","regularizar nave sin licencia Levante","proyecto contra incendios nave Huércal-Overa"],
   alternates: { canonical: path, languages: { "es-ES": path } },
   openGraph: {
     type: "article",
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     url: "https://www.ingenierial.es/legalizacion-nave-industrial-huercal-overa",
     siteName: "Abaco Ingeniería",
     title: "Legalizar nave industrial en Huércal-Overa",
-    description: "Legalización de naves en Huércal-Overa, Antas, Cuevas del Almanzora y Pulpí: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.",
+    description: "Legalización de naves y almacenes en Huércal-Overa y su polígono industrial: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.",
     images: [{ url: "/images/og-abaco.jpg", width: 1200, height: 630, alt: "Legalización de naves e instalaciones en Huércal-Overa – Abaco Ingeniería" }],
   },
-  twitter: { card: "summary_large_image", title: "Legalizar nave industrial en Huércal-Overa", description: "Legalización de naves en Huércal-Overa, Antas, Cuevas del Almanzora y Pulpí: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.", images: ["/images/og-abaco.jpg"] },
+  twitter: { card: "summary_large_image", title: "Legalizar nave industrial en Huércal-Overa", description: "Legalización de naves y almacenes en Huércal-Overa y su polígono industrial: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.", images: ["/images/og-abaco.jpg"] },
 };
 
 const serviceLd = {
@@ -46,7 +46,7 @@ const serviceLd = {
     { "@type": "AdministrativeArea", name: "Provincia de Almería" },
   ],
   url: "https://www.ingenierial.es/legalizacion-nave-industrial-huercal-overa",
-  description: "Legalización de naves en Huércal-Overa, Antas, Cuevas del Almanzora y Pulpí: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.",
+  description: "Legalización de naves y almacenes en Huércal-Overa y su polígono industrial: licencia de actividad, instalaciones y urbanismo. Presupuesto cerrado.",
 };
 
 const faqs = [
@@ -55,8 +55,8 @@ const faqs = [
     "a": "No damos plazos sin ver la nave. Dependen de si ya existe licencia o hay que tramitarla, de cuántas instalaciones deben documentarse, de si hay que corregir algo en la obra y del ritmo de respuesta del Ayuntamiento y de la Delegación de Industria. Con el estudio previo te explicamos qué trámites pueden avanzar a la vez y cuáles esperan a otros, para que organices tu negocio con realismo."
   },
   {
-    "q": "¿Os desplazáis a Antas, Cuevas del Almanzora o Pulpí?",
-    "a": "Sí. Trabajamos en todo el Levante Almeriense: en Antas, el Polígono Industrial El Real y el Polígono Industrial El Aljoroque; en Cuevas del Almanzora, el Polígono Industrial Valle de Almanzora; y en Pulpí, el Polígono Industrial La Fuente. También vamos a naves que están fuera de cualquier polígono. Visitamos la nave y el resto del expediente se tramita online con firma digital FNMT."
+    "q": "¿Vais también a naves fuera del polígono?",
+    "a": "Sí. Vamos al Polígono Industrial de Huércal-Overa, a las pedanías y a las naves aisladas en suelo rústico. Visitamos la nave y el resto del expediente se tramita online con firma digital FNMT."
   },
   {
     "q": "¿Puedo alquilar una nave en Huércal-Overa para un almacén?",
@@ -94,24 +94,24 @@ const bloques = [
     "cuerpo": "En Huércal-Overa, como en cualquier municipio, legalizar una nave significa revisar tres cosas que se tramitan por separado. La licencia de actividad se resuelve ante el Ayuntamiento y ampara la actividad concreta que se ejerce en la nave. Las instalaciones, eléctrica, de incendios, de climatización o de frío, se documentan y se registran ante la Delegación de Industria de la Junta de Andalucía. Y la situación urbanística de la nave depende de cómo y cuándo se construyó, con la Ley 7/2021 (LISTA) como marco en Andalucía. Conviene saber en cuál de las tres está el problema antes de contratar nada, porque corregir una no arregla las demás y el orden de los trámites importa."
   },
   {
-    "titulo": "Polígonos de Huércal-Overa y del Levante",
-    "cuerpo": "El Polígono Industrial de Huércal-Overa concentra buena parte de las naves que revisamos en el municipio: es habitual encontrar naves de almacenaje, talleres, pequeña industria y servicios para el campo, siempre con matices según cada nave. Nuestro trabajo no se limita a él. En Antas actuamos en el Polígono Industrial El Real y en el Polígono Industrial El Aljoroque; en Cuevas del Almanzora, en el Polígono Industrial Valle de Almanzora; y en Pulpí, en el Polígono Industrial La Fuente. El Levante es un territorio extenso y nos desplazamos a cada polígono y a cada nave aislada; la parte documental se resuelve online, sin que tengas que moverte."
+    "titulo": "El Polígono Industrial de Huércal-Overa y las pedanías",
+    "cuerpo": "El Polígono Industrial de Huércal-Overa concentra buena parte de las naves que revisamos en el municipio: es habitual encontrar naves de almacenaje, talleres, pequeña industria y servicios para el campo, siempre con matices según cada nave. También vamos a las pedanías y a cada nave aislada del término; la parte documental se resuelve online, sin que tengas que moverte."
   },
   {
     "titulo": "Incendios según el Real Decreto 164/2025",
-    "cuerpo": "En el Levante hay naves de usos muy distintos y por eso no existe una respuesta única en incendios. El Real Decreto 164/2025 obliga a empezar clasificando el establecimiento por su tipo, de la A a la E, y por su nivel de riesgo intrínseco, que depende de la actividad. Con esa clasificación se determina qué medidas de protección corresponden y qué documentación las acredita. En naves de Huércal-Overa y su entorno solemos encontrar actividades que han cambiado sin revisar la protección, instalaciones sin certificar o sin mantenimiento acreditado conforme al Real Decreto 513/2017 (RIPCI), y almacenamientos que han crecido sobre lo que se previó. Nuestro trabajo es ajustar la protección a la nave tal como está hoy."
+    "cuerpo": "En Huércal-Overa hay naves de usos muy distintos y por eso no existe una respuesta única en incendios. El Real Decreto 164/2025 obliga a empezar clasificando el establecimiento por su tipo, de la A a la E, y por su nivel de riesgo intrínseco, que depende de la actividad. Con esa clasificación se determina qué medidas de protección corresponden y qué documentación las acredita. En naves de Huércal-Overa y su entorno solemos encontrar actividades que han cambiado sin revisar la protección, instalaciones sin certificar o sin mantenimiento acreditado conforme al Real Decreto 513/2017 (RIPCI), y almacenamientos que han crecido sobre lo que se previó. Nuestro trabajo es ajustar la protección a la nave tal como está hoy."
   },
   {
     "titulo": "Electricidad, autoconsumo y alta tensión",
-    "cuerpo": "La baja tensión de una nave se rige por el Real Decreto 842/2002 (REBT). Que haga falta proyecto o baste una memoria técnica depende de las características de la instalación y de la actividad, y lo valoramos tras la visita. En naves del Levante es frecuente que la instalación haya crecido con cada máquina nueva, con cuadros ampliados y líneas sin documentar, o que se haya sumado una instalación de autoconsumo solar, regulada por el Real Decreto 244/2019. Si la nave dispone de centro de transformación o de línea de alta tensión, interviene además el Real Decreto 337/2014, con su propia documentación. Para las zonas no industriales, como la administrativa y los aseos, tenemos presente el CTE (Real Decreto 314/2006)."
+    "cuerpo": "La baja tensión de una nave se rige por el Real Decreto 842/2002 (REBT). Que haga falta proyecto o baste una memoria técnica depende de las características de la instalación y de la actividad, y lo valoramos tras la visita. En estas naves es frecuente que la instalación haya crecido con cada máquina nueva, con cuadros ampliados y líneas sin documentar, o que se haya sumado una instalación de autoconsumo solar, regulada por el Real Decreto 244/2019. Si la nave dispone de centro de transformación o de línea de alta tensión, interviene además el Real Decreto 337/2014, con su propia documentación. Para las zonas no industriales, como la administrativa y los aseos, tenemos presente el CTE (Real Decreto 314/2006)."
   },
   {
     "titulo": "Los casos que más nos llegan",
     "cuerpo": "En Huércal-Overa y comarca los casos se repiten. Quien compra o alquila una nave ya en uso y quiere asegurarse de que lo que recibe está en regla. Quien cambia de actividad y no sabe si su licencia le sigue valiendo. Quien amplía una nave y necesita encajar la ampliación en lo ya autorizado. Quien tiene una nave antigua sin papeles, levantada hace años sin licencia o con ampliaciones sin declarar, y necesita conocer su situación urbanística. Y quien ha recibido un requerimiento de inspección y no sabe cómo responder. En todos ellos empezamos igual: visita, comparación entre lo construido y lo documentado, y un plan de trámites ordenado por prioridades."
   },
   {
-    "titulo": "Cómo trabajamos en el Levante",
-    "cuerpo": "La visita es presencial y sirve para tomar datos y diagnosticar; en el Levante nos desplazamos a la nave, esté en un polígono o aislada. Con esos datos preparamos un estudio previo y un presupuesto cerrado, para que sepas qué vas a pagar antes de empezar. Después redactamos y firmamos el proyecto, las memorias técnicas y los certificados que haga falta, y los presentamos ante el Ayuntamiento y la Delegación de Industria de la Junta. Todo el trámite posterior es online, con firma digital FNMT. Contestamos en 24 horas y te explicamos cada paso con claridad, sin prometer resultados que dependen de la administración."
+    "titulo": "Cómo trabajamos en Huércal-Overa",
+    "cuerpo": "La visita es presencial y sirve para tomar datos y diagnosticar; nos desplazamos a la nave, esté en un polígono o aislada. Con esos datos preparamos un estudio previo y un presupuesto cerrado, para que sepas qué vas a pagar antes de empezar. Después redactamos y firmamos el proyecto, las memorias técnicas y los certificados que haga falta, y los presentamos ante el Ayuntamiento y la Delegación de Industria de la Junta. Todo el trámite posterior es online, con firma digital FNMT. Contestamos en 24 horas y te explicamos cada paso con claridad, sin prometer resultados que dependen de la administración."
   }
 ];
 
@@ -136,9 +136,9 @@ export default function Page() {
 
       <section className="bg-slate-900 text-white">
         <Hero3D modelo="nave">
-          <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Naves en Huércal-Overa y Levante"}</p>
+          <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">{"Naves en Huércal-Overa"}</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{"Legalización de naves e instalaciones en Huércal-Overa"}</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos naves y almacenes en Huércal-Overa, en su polígono industrial y en el resto del Levante Almeriense: licencia de actividad, instalaciones ante Industria y situación urbanística. Presupuesto cerrado."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos naves y almacenes en Huércal-Overa, en su polígono industrial y en las pedanías: licencia de actividad, instalaciones ante Industria y situación urbanística. Presupuesto cerrado."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -149,8 +149,8 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"Huércal-Overa, con unos 20.860 habitantes, es uno de los núcleos del Levante Almeriense y punto de paso entre varios municipios de la comarca. Sus naves y almacenes atienden actividades muy variadas, desde talleres y almacenaje hasta pequeña industria y servicios al campo, y es frecuente que hayan crecido por fases, con ampliaciones y cambios de uso que nunca llegaron al expediente. Cuando llega una compraventa, un alquiler, una financiación o un requerimiento, esa diferencia entre lo construido y lo documentado aparece de golpe. Nos desplazamos a tu nave, revisamos qué hay y te decimos qué falta antes de que gastes en proyectos."}</p>
-          <p>{"Trabajamos en el Polígono Industrial de Huércal-Overa y en el resto del Levante: en Antas, el Polígono Industrial El Real y el Polígono Industrial El Aljoroque; en Cuevas del Almanzora, el Polígono Industrial Valle de Almanzora; y en Pulpí, el Polígono Industrial La Fuente. Un ingeniero técnico industrial colegiado desde 1983 firma los proyectos, memorias técnicas y certificados, y tramitamos ante el Ayuntamiento y ante la Delegación de Industria de la Junta. Tras la visita, todo se hace online con firma digital FNMT. Estudio previo, presupuesto cerrado y respuesta en 24 horas."}</p>
+          <p>{"Huércal-Overa, con unos 20.860 habitantes, es uno de los núcleos del Levante Almeriense. Sus naves y almacenes atienden actividades muy variadas, desde talleres y almacenaje hasta pequeña industria y servicios al campo, y es frecuente que hayan crecido por fases, con ampliaciones y cambios de uso que nunca llegaron al expediente. Cuando llega una compraventa, un alquiler, una financiación o un requerimiento, esa diferencia entre lo construido y lo documentado aparece de golpe. Nos desplazamos a tu nave, revisamos qué hay y te decimos qué falta antes de que gastes en proyectos."}</p>
+          <p>{"Trabajamos en el Polígono Industrial de Huércal-Overa, en las pedanías y en las naves aisladas del término. Un ingeniero técnico industrial colegiado desde 1983 firma los proyectos, memorias técnicas y certificados, y tramitamos ante el Ayuntamiento y ante la Delegación de Industria de la Junta. Tras la visita, todo se hace online con firma digital FNMT. Estudio previo, presupuesto cerrado y respuesta en 24 horas."}</p>
         </div>
       </section>
 
@@ -183,11 +183,11 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una nave industrial en Almería"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar una nave industrial"}</Link></li>
           <li>·{" "}<Link href="/licencia-actividad-huercal-overa" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad en Huércal-Overa"}</Link></li>
-          <li>·{" "}<Link href="/boletin-electrico-almeria" className="text-sky-700 underline hover:no-underline">{"Boletín eléctrico en Almería"}</Link></li>
-          <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto contra incendios en Almería"}</Link></li>
-          <li>·{" "}<Link href="/registro-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Registro industrial en Almería"}</Link></li>
+          <li>·{" "}<Link href="/boletin-electrico-almeria" className="text-sky-700 underline hover:no-underline">{"Boletín eléctrico"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">{"Proyecto contra incendios"}</Link></li>
+          <li>·{" "}<Link href="/registro-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Registro industrial"}</Link></li>
           <li>·{" "}<Link href="/legalizacion-alta-tension-almeria" className="text-sky-700 underline hover:no-underline">{"Alta tensión y centros de transformación"}</Link></li>
         </ul>
       </section>

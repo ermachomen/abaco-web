@@ -26,6 +26,15 @@ const p: PaginaCertificado = {
     ["¿Lo necesito para el anuncio?", "Sí. Los portales, las agencias y los carteles tienen que mostrar la calificación energética de la vivienda o del local."],
     ["¿Y si voy a comprar para reformar?", "Quien compra un edificio para hacer una reforma importante puede quedar exento presentando una declaración responsable. Cuéntanos el caso y lo comprobamos."],
   ],
+  apartados: [
+    ["Qué suele bajar la letra en Almería", [
+      "Muchas viviendas de la provincia se construyeron sin aislamiento en fachada, con ventanas correderas de aluminio y vidrio sencillo. En los áticos y las casas de cubierta plana, el calor entra sobre todo por el techo.",
+      "También cuenta cómo se calienta el agua: un termo eléctrico penaliza más que una bomba de calor o una instalación solar en buen estado.",
+    ]],
+    ["Vender o alquilar sin estar en Almería", [
+      "Si vives fuera o tienes el apartamento cerrado, basta con que alguien nos abra: la inmobiliaria, un vecino o el conserje. Medimos, hacemos el certificado, lo registramos con tu autorización y te enviamos la etiqueta por correo o WhatsApp.",
+    ]],
+  ],
   zona: [
     { "@type": "City", name: "Almería" },
     { "@type": "AdministrativeArea", name: "Provincia de Almería" },

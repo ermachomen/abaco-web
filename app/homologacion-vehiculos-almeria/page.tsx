@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Qué diferencia a Ábaco de otras ingenierías de homologación de Almería?",
-    "a": "La trayectoria y la responsabilidad directa. El expediente lo lleva un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años tramitando homologaciones, no un intermediario. Sumamos estudio previo, presupuesto cerrado y la posibilidad de resolverlo todo online con FNMT en toda España, además del desplazamiento presencial por la provincia cuando hace falta."
+    "a": "La trayectoria y la responsabilidad directa. El expediente lo lleva un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años tramitando homologaciones, no un intermediario. Sumamos estudio previo, presupuesto cerrado y la posibilidad de resolverlo todo online con FNMT, además del desplazamiento presencial por la provincia cuando hace falta."
   }
 ];
 
@@ -143,7 +143,7 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
-          <p>{"Si necesitas homologar un vehículo en Almería, esta es tu página de referencia. Reunimos en un solo sitio todos los trámites de homologación e ingeniería de vehículos que un particular, un carrocero o una empresa de la provincia puede necesitar: coche importado de la Unión Europea, coche americano o de fuera de la UE, reformas y modificaciones, transformación a camper, instalación de enganche, ficha técnica reducida y catalogación de vehículo histórico. Lo firma un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de ejercicio. Trabajamos 100% online con firma digital FNMT en toda España y nos desplazamos a Almería capital y provincia cuando el caso lo requiere."}</p>
+          <p>{"Si necesitas homologar un vehículo en Almería, esta es tu página de referencia. Reunimos en un solo sitio todos los trámites de homologación e ingeniería de vehículos que un particular, un carrocero o una empresa de la provincia puede necesitar: coche importado de la Unión Europea, coche americano o de fuera de la UE, reformas y modificaciones, transformación a camper, instalación de enganche, ficha técnica reducida y catalogación de vehículo histórico. Lo firma un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de ejercicio. Trabajamos 100% online con firma digital FNMT y nos desplazamos a Almería capital y provincia cuando el caso lo requiere."}</p>
           <p>{"En abacoingeniería® no te damos una tarifa genérica: estudiamos tu vehículo, comprobamos qué documentación tiene y qué reforma o procedimiento le corresponde según el Manual de Reformas del Ministerio de Industria, y te pasamos un presupuesto cerrado tras un estudio previo. Preparamos el proyecto técnico, lo firmamos digitalmente y te lo entregamos listo para la inspección en cualquier estación ITV de la provincia: Almería capital, El Ejido o Huércal de Almería. Tú solo tienes que pedir cita y presentarlo."}</p>
         </div>
       </section>

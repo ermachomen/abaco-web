@@ -338,7 +338,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...cityLandings,
 
     // ── Informes periciales, certificados energéticos y mapa ──
-    ...([["informes-periciales", 0.95], ["certificado-eficiencia-energetica", 0.95], ["certificado-eficiencia-energetica-almeria", 0.85], ["mapa-web", 0.3]] as const).map(([slug, priority]) => ({
+    ...([["informes-periciales", 0.95], ["certificado-eficiencia-energetica", 0.95], ["certificado-eficiencia-energetica-almeria", 0.85], ["certificado-eficiencia-energetica-granada", 0.85], ["certificado-eficiencia-energetica-malaga", 0.85], ["mapa-web", 0.3]] as const).map(([slug, priority]) => ({
       url: `${siteUrl}/${slug}`,
       lastModified: now,
       changeFrequency: "monthly" as const,

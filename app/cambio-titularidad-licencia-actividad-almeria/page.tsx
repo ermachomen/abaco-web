@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo tramitamos tu cambio de titularidad",
-    "cuerpo": "1. Estudio previo: revisamos la licencia anterior y confirmamos si basta la comunicación previa o hace falta algo más. 2. Presupuesto cerrado por escrito, sin variaciones posteriores. 3. Recopilación y comprobación de la documentación de ambos titulares. 4. Presentación telemática en el Ayuntamiento de Almería con firma digital FNMT, sin que tengas que desplazarte. 5. Seguimiento hasta la confirmación y respuesta a cualquier requerimiento municipal. Trabajamos en Almería capital y provincia, de forma presencial u online en toda España."
+    "cuerpo": "1. Estudio previo: revisamos la licencia anterior y confirmamos si basta la comunicación previa o hace falta algo más. 2. Presupuesto cerrado por escrito, sin variaciones posteriores. 3. Recopilación y comprobación de la documentación de ambos titulares. 4. Presentación telemática en el Ayuntamiento de Almería con firma digital FNMT, sin que tengas que desplazarte. 5. Seguimiento hasta la confirmación y respuesta a cualquier requerimiento municipal. Trabajamos en Almería capital y provincia, de forma presencial u online."
   }
 ];
 

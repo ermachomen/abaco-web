@@ -123,7 +123,7 @@ export const SERVICIOS = {
     nombreSeo: "Perito Ingeniero y Peritaciones Judiciales",
     nombreCorto: "Peritaciones",
     descripcionCorta: "Informes periciales de ingeniería para juzgados, abogados y aseguradoras: incendios, accidentes, instalaciones, maquinaria y patologías constructivas.",
-    hubPath: "/peritaciones-judiciales",
+    hubPath: "/informes-periciales",
     pathPrefix: "/peritaciones-",
   },
   tasaciones: {
@@ -186,6 +186,22 @@ export const ESPECIALIDADES: Record<
   },
 };
 
+/** Los demás servicios de la misma ciudad. Nunca de otra: cada página local se ve como propia de su zona. */
+export function enlacesCiudad(servicio: Servicio, city: CityData): { label: string; href: string }[] {
+  const { slug, nombre } = city;
+  const base = (Object.keys(SERVICIOS) as Servicio[])
+    .filter((s) => s !== servicio)
+    .map((s) => ({ label: `${SERVICIOS[s].nombreCorto} en ${nombre}`, href: `${SERVICIOS[s].pathPrefix}${slug}` }));
+  const conMas = ["almeria", "granada", "malaga"].includes(slug)
+    ? [
+        { label: `Certificado energético en ${nombre}`, href: `/certificado-eficiencia-energetica-${slug}` },
+        { label: `Homologación de vehículos en ${nombre}`, href: `/homologacion-vehiculos-${slug}` },
+      ]
+    : [];
+  const ya = new Set((CITY_EXTRA_LINKS[servicio]?.[slug] ?? []).map((l) => l.href));
+  return [...base, ...conMas].filter((l) => !ya.has(l.href));
+}
+
 /**
  * Enlaces locales adicionales por ciudad y servicio (silo local).
  * Se muestran en la landing de esa ciudad para reforzar el linkado interno
@@ -194,46 +210,7 @@ export const ESPECIALIDADES: Record<
 export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: string; href: string }[]>>> = {
   peritaciones: {
     almeria: [
-      { label: "Peritaciones judiciales: cómo trabajamos y qué dice la ley", href: "/peritaciones-judiciales" },
       { label: "Perito judicial en Almería", href: "/perito-judicial-almeria" },
-      { label: "Peritaciones judiciales en Granada", href: "/peritaciones-granada" },
-      { label: "Peritaciones judiciales en Málaga", href: "/peritaciones-malaga" },
-    ],
-    granada: [
-      {
-        "label": "Peritaciones judiciales: cómo trabajamos y qué dice la ley",
-        "href": "/peritaciones-judiciales"
-      },
-      {
-        "label": "Perito judicial en Almería",
-        "href": "/perito-judicial-almeria"
-      },
-      {
-        "label": "Peritaciones judiciales en Málaga",
-        "href": "/peritaciones-malaga"
-      },
-      {
-        "label": "Tasaciones periciales en Granada",
-        "href": "/tasaciones-granada"
-      }
-    ],
-    malaga: [
-      {
-        "label": "Peritaciones judiciales: cómo trabajamos y qué dice la ley",
-        "href": "/peritaciones-judiciales"
-      },
-      {
-        "label": "Peritaciones judiciales en Granada",
-        "href": "/peritaciones-granada"
-      },
-      {
-        "label": "Perito judicial en Almería",
-        "href": "/perito-judicial-almeria"
-      },
-      {
-        "label": "Tasaciones periciales en Málaga",
-        "href": "/tasaciones-malaga"
-      }
     ],
   },
   tasaciones: {
@@ -254,7 +231,6 @@ export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: 
       { label: "Perito judicial en Granada: informes periciales", href: "/peritaciones-granada" },
       { label: "Licencia de apertura en Granada", href: "/licencia-actividad-granada" },
       { label: "Homologación de vehículos en Granada", href: "/homologacion-vehiculos-granada" },
-      { label: "Tasaciones en Almería", href: "/tasaciones-almeria" },
     ],
     malaga: [
       { label: "Perito judicial en Málaga: informes periciales", href: "/peritaciones-malaga" },
@@ -280,16 +256,30 @@ export const CITY_EXTRA_LINKS: Partial<Record<Servicio, Record<string, { label: 
       { label: "Proyecto de actividad en Almería", href: "/proyecto-de-actividad-almeria" },
       { label: "Cambio de titularidad de la licencia en Almería", href: "/cambio-titularidad-licencia-actividad-almeria" },
       { label: "Cuánto cuesta una licencia de actividad en Almería", href: "/precio-licencia-actividad-almeria" },
-      { label: "Licencia de actividad en Huércal de Almería", href: "/licencia-actividad-huercal-de-almeria" },
-      { label: "Licencia de actividad en Níjar", href: "/licencia-actividad-nijar" },
-      { label: "Licencia de actividad en Roquetas de Mar", href: "/licencia-actividad-roquetas-de-mar" },
       { label: "Licencia de actividad en El Ejido", href: "/licencia-actividad-el-ejido" },
+      { label: "Licencia de actividad en Roquetas de Mar", href: "/licencia-actividad-roquetas-de-mar" },
       { label: "Licencia de actividad en Vícar", href: "/licencia-actividad-vicar" },
+      { label: "Licencia de actividad en Níjar", href: "/licencia-actividad-nijar" },
+      { label: "Licencia de actividad en Huércal-Overa", href: "/licencia-actividad-huercal-overa" },
+      { label: "Licencia de actividad en Adra", href: "/licencia-actividad-adra" },
+      { label: "Licencia de actividad en Berja", href: "/licencia-actividad-berja" },
+      { label: "Licencia de actividad en Vera", href: "/licencia-actividad-vera" },
+      { label: "Licencia de actividad en Mojácar", href: "/licencia-actividad-mojacar" },
+      { label: "Licencia de actividad en Cuevas del Almanzora", href: "/licencia-actividad-cuevas-del-almanzora" },
+      { label: "Licencia de actividad en Huércal de Almería", href: "/licencia-actividad-huercal-de-almeria" },
+      { label: "Licencia de actividad en Macael", href: "/licencia-actividad-macael" },
+      { label: "Licencia de actividad en Albox", href: "/licencia-actividad-albox" },
+      { label: "Licencia de actividad en Pulpí", href: "/licencia-actividad-pulpi" },
+      { label: "Licencia de actividad en Carboneras", href: "/licencia-actividad-carboneras" },
+      { label: "Licencia de actividad en Garrucha", href: "/licencia-actividad-garrucha" },
+      { label: "Licencia de actividad en La Mojonera", href: "/licencia-actividad-la-mojonera" },
+      { label: "Licencia de actividad en Viator", href: "/licencia-actividad-viator" },
+      { label: "Licencia de actividad en Olula del Río", href: "/licencia-actividad-olula-del-rio" },
+      { label: "Licencia de actividad en Vélez-Rubio", href: "/licencia-actividad-velez-rubio" },
       { label: "Guía gratuita: checklist de licencia de actividad", href: "/guia-licencia-actividad" },
     ],
     malaga: [
       { label: "Licencia de apertura de bar o restaurante en Málaga", href: "/licencia-bar-restaurante-malaga" },
-      { label: "Licencia de apertura en Vélez-Málaga y la Axarquía", href: "/licencia-actividad-velez-malaga" },
       { label: "Cuánto cuesta una licencia de actividad en Málaga", href: "/precio-licencia-actividad-malaga" },
       { label: "Peritaciones en Málaga", href: "/peritaciones-malaga" },
       { label: "Tasaciones en Málaga", href: "/tasaciones-malaga" },

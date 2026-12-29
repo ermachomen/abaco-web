@@ -7,7 +7,7 @@ import PeritoFicha from "./PeritoFicha";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { TELEFONO, TELEFONO_PERITACIONES } from "../_data/telefonos";
 import {
-  CITIES,
+  enlacesCiudad,
   CITY_CONTEXT,
   CITY_EXTRA_LINKS,
   CITY_EXTRA_SECTION,
@@ -52,9 +52,6 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
   const extraSection = CITY_EXTRA_SECTION[servicio]?.[citySlug];
   const guia = CITY_GUIA[servicio]?.[citySlug];
   const materias = esPericial ? CITY_MATERIAS[citySlug] : undefined;
-
-  // Ciudades hermanas para linkado interno (todas menos la actual)
-  const otrasCiudades = CITIES.filter((c) => c.slug !== citySlug);
 
   const [serviceLd, faqLd, breadcrumbLd] = datosCiudad(servicio, city);
 
@@ -241,7 +238,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-navy">
-                {esPericial ? "Inspección, informe y ratificación" : "Servicio nacional · 100% online"}
+                {esPericial ? "Inspección, informe y ratificación" : "Visita y trámite online"}
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
                 {esPericial ? "Vamos a verlo, lo escribimos y lo defendemos" : "Tramitación sin desplazamientos, estés donde estés"}
@@ -249,7 +246,7 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
               <p className="mt-5 text-base leading-8 text-slate-600">
                 {esPericial
                   ? "Puedes enviarnos la documentación por correo electrónico o WhatsApp. La inspección la hacemos en persona, el informe se entrega firmado digitalmente con certificado FNMT y, si te citan a juicio, el perito que lo ha firmado acude a explicarlo."
-                  : "Abaco Ingeniería trabaja en toda España. La documentación se envía por correo electrónico y se firma digitalmente con FNMT, con plena validez ante cualquier ayuntamiento, juzgado, ITV o Jefatura Provincial de Tráfico. No necesitas desplazarte: si hay que ver el local o el vehículo, vamos nosotros."}
+                  : "La documentación se envía por correo electrónico y se firma digitalmente con FNMT, con plena validez ante cualquier ayuntamiento, juzgado, ITV o Jefatura Provincial de Tráfico. No necesitas desplazarte: si hay que ver el local o el vehículo, vamos nosotros."}
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -284,32 +281,22 @@ export default function CityLandingTemplate({ servicio, citySlug }: CityLandingP
         </div>
       </section>
 
-      {/* ── OTRAS CIUDADES ── */}
+      {/* ── OTROS SERVICIOS EN LA CIUDAD ── */}
       <section className="bg-slate-50">
         <div className="mx-auto max-w-5xl px-6 py-16 lg:px-8">
-          <h2 className="text-2xl font-bold tracking-tight">{config.nombre} en otras ciudades</h2>
-          <p className="mt-3 text-slate-600">
-            También trabajamos en estas provincias. ¿Eres de otra?{" "}
-            {esPericial ? "Cuéntanos el caso y te decimos si podemos desplazarnos." : "Igualmente trabajamos contigo: el servicio es 100% online."}
-          </p>
+          <h2 className="text-2xl font-bold tracking-tight">Otros servicios en {city.nombre}</h2>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {otrasCiudades.map((c) => (
-              <li key={c.slug}>
+            {enlacesCiudad(servicio, city).map((l) => (
+              <li key={l.href}>
                 <Link
-                  href={`${config.pathPrefix}${c.slug}`}
+                  href={l.href}
                   className="block rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-navy hover:text-brand-navy"
                 >
-                  {config.nombreCorto} en {c.nombre} →
+                  {l.label} →
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="mt-8 text-sm text-slate-600">
-            ¿Buscas otros servicios? <Link href={SERVICIOS["licencia-actividad"].hubPath} className="text-brand-navy underline hover:no-underline">Licencias</Link>
-            {" · "}<Link href={SERVICIOS.peritaciones.hubPath} className="text-brand-navy underline hover:no-underline">Peritaciones</Link>
-            {" · "}<Link href={SERVICIOS.tasaciones.hubPath} className="text-brand-navy underline hover:no-underline">Tasaciones</Link>
-            {" · "}<Link href="/fichas-tecnicas" className="text-brand-navy underline hover:no-underline">Vehículos</Link>
-          </p>
         </div>
       </section>
 

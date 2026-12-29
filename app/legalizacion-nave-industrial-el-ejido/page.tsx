@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     "q": "¿Os desplazáis a Almerimar, Balerma o Las Norias de Daza?",
-    "a": "Sí. Nos desplazamos a todos los núcleos del término de El Ejido, como Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana, y también a La Mojonera, Vícar, Roquetas de Mar y Adra. Visitamos la nave para medir y el resto del expediente se gestiona con firma digital FNMT, sin que tengas que desplazarte."
+    "a": "Sí. Nos desplazamos a todos los núcleos del término de El Ejido, como Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana. Visitamos la nave para medir y el resto del expediente se gestiona con firma digital FNMT, sin que tengas que desplazarte."
   }
 ];
 
@@ -150,7 +150,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"El Poniente almeriense está lleno de naves que crecieron al ritmo del negocio: un almacén de manipulado hortofrutícola al que se añadió una cámara, una nave de suministros agrícolas ampliada hacia la parcela contigua, un taller de maquinaria que empezó como simple almacén o una nave de transporte refrigerado que cambió de uso sin tocar la documentación. Cada fase se hizo con prisa y casi nunca se cerró el papel. El resultado es una nave en pleno funcionamiento cuyo expediente no coincide con lo construido. Eso se nota el día que quieres vender, pedir financiación, contratar un seguro o ampliar, y también cuando llega un requerimiento. Nos desplazamos a cualquier núcleo de El Ejido para medir y diagnosticar."}</p>
-          <p>{"Trabajamos en El Ejido, Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana, y también en La Mojonera, Vícar, Roquetas de Mar y Adra. Un ingeniero técnico industrial colegiado desde 1983 revisa tu nave sobre el terreno, contrasta lo construido con lo autorizado y te explica, antes de que gastes en proyectos, qué capas hay que resolver: la obra, la actividad y las instalaciones. Redactamos y firmamos los proyectos y certificados, y tramitamos ante el Ayuntamiento de El Ejido y ante la Junta de Andalucía con firma digital FNMT."}</p>
+          <p>{"Trabajamos en El Ejido, Santa María del Águila, Las Norias de Daza, San Agustín, Balerma, Almerimar, Matagorda, Pampanico y Tarambana. Un ingeniero técnico industrial colegiado desde 1983 revisa tu nave sobre el terreno, contrasta lo construido con lo autorizado y te explica, antes de que gastes en proyectos, qué capas hay que resolver: la obra, la actividad y las instalaciones. Redactamos y firmamos los proyectos y certificados, y tramitamos ante el Ayuntamiento de El Ejido y ante la Junta de Andalucía con firma digital FNMT."}</p>
         </div>
       </section>
 
@@ -182,13 +182,13 @@ export default function Page() {
 
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
         <h2 className="text-2xl font-bold">Polígonos industriales de El Ejido</h2>
-        <p className="mt-4 text-slate-700 leading-relaxed">Legalizamos naves en el Polígono Industrial La Redonda, en el Polígono Industrial Tres Algibes, en el Centro Integral de Mercancías y en las naves y almacenes repartidos por Santa María del Águila, Las Norias, San Agustín y el resto del término. También en los municipios vecinos: <Link href="/legalizacion-nave-industrial-vicar" className="font-semibold text-sky-700 underline hover:no-underline">Vícar</Link> y <Link href="/legalizacion-nave-industrial-roquetas-de-mar" className="font-semibold text-sky-700 underline hover:no-underline">Roquetas de Mar</Link>.</p>
+        <p className="mt-4 text-slate-700 leading-relaxed">Legalizamos naves en el Polígono Industrial La Redonda, en el Polígono Industrial Tres Algibes, en el Centro Integral de Mercancías y en las naves y almacenes repartidos por Santa María del Águila, Las Norias, San Agustín y el resto del término.</p>
       </section>
 
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar nave industrial en Almería"}</Link></li>
+          <li>·{" "}<Link href="/legalizacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">{"Legalizar nave industrial"}</Link></li>
           <li>·{" "}<Link href="/legalizacion-nave-agricola-almeria" className="text-sky-700 underline hover:no-underline">{"Legalización de nave agrícola"}</Link></li>
           <li>·{" "}<Link href="/licencia-actividad-el-ejido" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad en El Ejido"}</Link></li>
           <li>·{" "}<Link href="/tasaciones-el-ejido" className="text-sky-700 underline hover:no-underline">{"Tasaciones en El Ejido"}</Link></li>

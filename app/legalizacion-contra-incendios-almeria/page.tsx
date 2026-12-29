@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis solo en Almería y también hacéis el plan de autoprotección?",
-    "a": "Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983. Tramitamos el 100% online con firma FNMT en toda España y nos desplazamos a Almería capital y provincia (y a Granada, Málaga y Murcia) para medir e inspeccionar. Si tu actividad está obligada por aforo, altura o carga de fuego, redactamos también el plan de autoprotección y lo inscribimos en el registro de la Junta de Andalucía."
+    "a": "Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983. Tramitamos el 100% online con firma FNMT y nos desplazamos a Almería capital y provincia para medir e inspeccionar. Si tu actividad está obligada por aforo, altura o carga de fuego, redactamos también el plan de autoprotección y lo inscribimos en el registro de la Junta de Andalucía."
   }
 ];
 
@@ -146,7 +146,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La protección contra incendios (PCI) es el conjunto de medidas constructivas y de instalación (sectorización, resistencia al fuego de la estructura, detección, extintores, BIEs, hidrantes, rociadores, control de humo, alumbrado de emergencia y señalización) que un edificio debe cumplir para funcionar con seguridad. Legalizarla significa justificar por proyecto o memoria que la nave o el local cumple la normativa y dejar la instalación registrada ante Industria. Es obligatoria al abrir o reformar naves industriales, almacenes, talleres, comercios y locales de pública concurrencia, y es una de las piezas centrales de la licencia de actividad. En Almería la necesitan a diario polígonos, almacenes de manipulado hortofrutícola, naves logísticas y hostelería."}</p>
-          <p>{"En Abaco Ingeniería lo resolvemos como oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia. Calculamos la carga de fuego y el nivel de riesgo, redactamos el proyecto o la memoria de PCI, coordinamos con la empresa instaladora autorizada el certificado de instalación y tramitamos la puesta en servicio ante la Junta de Andalucía. Firmamos con certificado digital FNMT, así que trabajamos el 100% online en toda España y nos desplazamos a Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
+          <p>{"En Abaco Ingeniería lo resolvemos como oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años de experiencia. Calculamos la carga de fuego y el nivel de riesgo, redactamos el proyecto o la memoria de PCI, coordinamos con la empresa instaladora autorizada el certificado de instalación y tramitamos la puesta en servicio ante la Junta de Andalucía. Firmamos con certificado digital FNMT, así que trabajamos el 100% online y nos desplazamos a Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
         </div>
       </section>
 

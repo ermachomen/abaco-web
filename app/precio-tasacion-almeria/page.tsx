@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "Estudio previo y presupuesto cerrado",
-    "cuerpo": "Primero estudiamos tu caso. Nos cuentas qué bien hay que tasar, para qué lo necesitas y dónde está, y te damos un presupuesto cerrado por escrito, sin variaciones posteriores. Trabajamos 100% online con firma digital FNMT, válida en toda España, y nos desplazamos a Almería capital y provincia cuando hay que inspeccionar el inmueble, la nave o la maquinaria. El plazo habitual de entrega es de 7 a 15 días desde la visita. Si el encargo no te compensa, te lo decimos antes de empezar."
+    "cuerpo": "Primero estudiamos tu caso. Nos cuentas qué bien hay que tasar, para qué lo necesitas y dónde está, y te damos un presupuesto cerrado por escrito, sin variaciones posteriores. Trabajamos 100% online con firma digital FNMT, y nos desplazamos a Almería capital y provincia cuando hay que inspeccionar el inmueble, la nave o la maquinaria. El plazo habitual de entrega es de 7 a 15 días desde la visita. Si el encargo no te compensa, te lo decimos antes de empezar."
   }
 ];
 
@@ -183,7 +183,7 @@ export default function Page() {
           <li>·{" "}<Link href="/tasacion-nave-industrial-almeria" className="text-sky-700 underline hover:no-underline">Tasación de nave industrial en Almería</Link></li>
           <li>·{" "}<Link href="/tasacion-maquinaria-industrial-almeria" className="text-sky-700 underline hover:no-underline">Tasación de maquinaria e industria</Link></li>
           <li>·{" "}<Link href="/tasacion-agricola-almeria" className="text-sky-700 underline hover:no-underline">Tasación de invernaderos y fincas rústicas</Link></li>
-          <li>·{" "}<Link href="/tasaciones" className="text-sky-700 underline hover:no-underline">Tasaciones técnicas en toda España</Link></li>
+          <li>·{" "}<Link href="/tasaciones" className="text-sky-700 underline hover:no-underline">Tasaciones técnicas</Link></li>
         </ul>
       </section>
 

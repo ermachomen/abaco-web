@@ -84,7 +84,7 @@ const breadcrumbLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl },
-    { "@type": "ListItem", position: 2, name: "Peritaciones", item: "https://www.ingenierial.es/peritaciones-judiciales" },
+    { "@type": "ListItem", position: 2, name: "Peritaciones", item: "https://www.ingenierial.es/informes-periciales" },
     { "@type": "ListItem", position: 3, name: "Perito de daños en invernadero en Almería", item: "https://www.ingenierial.es/perito-danos-invernadero-almeria" },
   ],
 };
@@ -129,7 +129,7 @@ export default function Page() {
         <ol className="flex flex-wrap items-center gap-2">
           <li><Link href="/" className="hover:text-slate-900">Inicio</Link></li>
           <li aria-hidden>›</li>
-          <li><Link href="/peritaciones-judiciales" className="hover:text-slate-900">Peritaciones</Link></li>
+          <li><Link href="/informes-periciales" className="hover:text-slate-900">Peritaciones</Link></li>
           <li aria-hidden>›</li>
           <li aria-current="page" className="text-slate-700">{"Perito de daños en invernadero en Almería"}</li>
         </ol>

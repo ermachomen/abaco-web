@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis solo en Almería y cuánto cuesta legalizar?",
-    "a": "Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983. Tramitamos el 100% online con firma digital FNMT en toda España y nos desplazamos de forma presencial a Almería capital y provincia (y también a Granada, Málaga y Murcia) cuando hay que medir o inspeccionar la instalación. El coste depende del tipo de instalación y de su potencia; tras un estudio previo te damos un presupuesto cerrado, sin variaciones posteriores."
+    "a": "Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983. Tramitamos el 100% online con firma digital FNMT y nos desplazamos de forma presencial a Almería capital y provincia cuando hay que medir o inspeccionar la instalación. El coste depende del tipo de instalación y de su potencia; tras un estudio previo te damos un presupuesto cerrado, sin variaciones posteriores."
   }
 ];
 
@@ -132,7 +132,7 @@ export default function Page() {
         <Hero3D modelo="nave">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Legalización de instalaciones y registro industrial en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos instalaciones eléctricas de baja y alta tensión, climatización (RITE), protección contra incendios y autoconsumo fotovoltaico en Almería, con boletines, proyectos, puesta en servicio y alta en el registro industrial. Ingeniero técnico industrial colegiado, presupuesto cerrado y tramitación 100% online en toda España con desplazamiento presencial a Almería."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"Legalizamos instalaciones eléctricas de baja y alta tensión, climatización (RITE), protección contra incendios y autoconsumo fotovoltaico en Almería, con boletines, proyectos, puesta en servicio y alta en el registro industrial. Ingeniero técnico industrial colegiado, presupuesto cerrado y tramitación 100% online con desplazamiento presencial a Almería."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34670607830" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 670 607 830</a>
@@ -144,7 +144,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La legalización de instalaciones es el trámite que convierte una instalación ya ejecutada en una instalación legal, con su documentación técnica registrada ante Industria y lista para funcionar. En Abaco Ingeniería la gestionamos para empresas, autónomos y particulares de Almería que necesitan dar de alta el suministro eléctrico de un local, adecuar una nave del polígono, poner en marcha la climatización de un comercio o inscribir su actividad en el registro industrial. El tejido almeriense (invernaderos, almacenes de manipulado, talleres, naves logísticas y hostelería en la capital y la provincia) genera a diario instalaciones que hay que legalizar antes de abrir o de contratar potencia. Nosotros nos ocupamos del proyecto, la memoria y la puesta en servicio."}</p>
-          <p>{"Trabajamos como oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años legalizando instalaciones. Firmamos digitalmente con certificado FNMT, de modo que tramitamos el 100% online en toda España y, cuando el caso lo pide, nos desplazamos a tu local, nave o parcela en Almería capital y provincia. Antes de empezar hacemos un estudio previo, te explicamos si basta un boletín o hace falta proyecto y te damos un presupuesto cerrado, sin sorpresas ni añadidos posteriores."}</p>
+          <p>{"Trabajamos como oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años legalizando instalaciones. Firmamos digitalmente con certificado FNMT, de modo que tramitamos el 100% online y, cuando el caso lo pide, nos desplazamos a tu local, nave o parcela en Almería capital y provincia. Antes de empezar hacemos un estudio previo, te explicamos si basta un boletín o hace falta proyecto y te damos un presupuesto cerrado, sin sorpresas ni añadidos posteriores."}</p>
         </div>
       </section>
 

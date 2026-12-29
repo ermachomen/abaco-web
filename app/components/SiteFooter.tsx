@@ -4,7 +4,7 @@ import "../oscura.css";
 import { CABECERAS } from "../_data/servicios";
 import { TELEFONO, TELEFONO_VEHICULOS, TELEFONO_PERITACIONES, type Telefono } from "../_data/telefonos";
 
-/** `nacional`: páginas a las que se llega desde la portada, que no enlazan al mapa con las páginas de zona. */
+/** `nacional`: páginas a las que se llega desde la portada. Ninguna página enlaza al mapa web, para que cada zona se vea como propia. */
 export default function SiteFooter({ telefono = TELEFONO, nacional = false }: { telefono?: Telefono; nacional?: boolean }) {
   return (
     <footer className="pie-oscuro">
@@ -15,7 +15,7 @@ export default function SiteFooter({ telefono = TELEFONO, nacional = false }: { 
               <Image src="/images/logo-abaco-blanco.png" alt="Abaco Ingeniería" width={53} height={40} className="h-10 w-auto" />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-6">
-              Oficina técnica de ingeniería con cobertura nacional. Ingeniero colegiado desde 1983.
+              Oficina técnica de ingeniería{nacional && " con cobertura nacional"}. Ingeniero colegiado desde 1983.
             </p>
             <p className="mt-3 text-xs">abacoingeniería® · Marca registrada</p>
           </div>
@@ -52,7 +52,6 @@ export default function SiteFooter({ telefono = TELEFONO, nacional = false }: { 
               <li><Link href="/aviso-legal">Aviso legal</Link></li>
               <li><Link href="/politica-privacidad">Política de privacidad</Link></li>
               <li><Link href="/politica-cookies">Política de cookies</Link></li>
-              {!nacional && <li><Link href="/mapa-web">Mapa web</Link></li>}
             </ul>
           </nav>
         </div>

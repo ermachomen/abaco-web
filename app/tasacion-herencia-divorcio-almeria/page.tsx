@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis solo en Almería capital?",
-    "a": "Cubrimos Almería capital y toda la provincia (Poniente, Levante, Valle del Almanzora, Los Filabres y la Alpujarra almeriense), además de Granada, Málaga y Murcia. Gran parte del trabajo es online con firma digital FNMT, y nos desplazamos para la visita cuando el bien lo requiere."
+    "a": "Cubrimos Almería capital y toda la provincia (Poniente, Levante, Valle del Almanzora, Los Filabres y la Alpujarra almeriense). Gran parte del trabajo es online con firma digital FNMT, y nos desplazamos para la visita cuando el bien lo requiere."
   },
   {
     "q": "¿Cuánto tarda y cuánto cuesta el informe?",
@@ -103,7 +103,7 @@ const bloques = [
   },
   {
     "titulo": "Qué valoramos y por qué el informe tiene validez",
-    "cuerpo": "Valoramos viviendas, pisos y chalets, locales y naves, solares, fincas rústicas e invernaderos, maquinaria y el fondo de comercio de un negocio: el patrimonio típico de una herencia o un divorcio en Almería. Cada informe aplica metodología reconocida (comparación de mercado, coste o capitalización según el bien), se motiva con testigos y visita cuando hace falta, y lo firma un ingeniero técnico industrial colegiado con más de cuarenta años de ejercicio. Trabajamos con firma digital FNMT para toda España y nos desplazamos a Almería capital y provincia. El resultado es un documento pericial válido ante notaría, Hacienda y tribunales."
+    "cuerpo": "Valoramos viviendas, pisos y chalets, locales y naves, solares, fincas rústicas e invernaderos, maquinaria y el fondo de comercio de un negocio: el patrimonio típico de una herencia o un divorcio en Almería. Cada informe aplica metodología reconocida (comparación de mercado, coste o capitalización según el bien), se motiva con testigos y visita cuando hace falta, y lo firma un ingeniero técnico industrial colegiado con más de cuarenta años de ejercicio. Trabajamos con firma digital FNMT y nos desplazamos a Almería capital y provincia. El resultado es un documento pericial válido ante notaría, Hacienda y tribunales."
   },
   {
     "titulo": "Cómo trabajamos y precios en Almería",
@@ -183,7 +183,7 @@ export default function Page() {
           <li>·{" "}<Link href="/precio-tasacion-almeria" className="text-sky-700 underline hover:no-underline">Precios de tasación en Almería</Link></li>
           <li>·{" "}<Link href="/peritaciones-almeria" className="text-sky-700 underline hover:no-underline">Peritaciones y periciales en Almería</Link></li>
           <li>·{" "}<Link href="/tasacion-maquinaria-industrial-almeria" className="text-sky-700 underline hover:no-underline">Tasación de maquinaria y negocio en herencia</Link></li>
-          <li>·{" "}<Link href="/tasaciones" className="text-sky-700 underline hover:no-underline">Tasaciones y valoraciones en toda España</Link></li>
+          <li>·{" "}<Link href="/tasaciones" className="text-sky-700 underline hover:no-underline">Tasaciones y valoraciones</Link></li>
         </ul>
       </section>
 

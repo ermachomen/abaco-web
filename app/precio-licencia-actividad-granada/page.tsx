@@ -52,8 +52,8 @@ const faqs = [
     "a": "Depende del tipo de actividad, la superficie y las instalaciones. Para un local pequeño, el proyecto técnico suele oscilar entre 600 € y 1.200 €. Para hostelería con cocina, talleres o locales con música puede superar los 2.000 €. A eso se suman las tasas del Ayuntamiento y, si procede, el visado colegial."
   },
   {
-    "q": "¿Cobráis lo mismo en Granada que en Almería?",
-    "a": "Sí. Los honorarios del proyecto son los mismos que aplicamos en Almería. Nos desplazamos a ver el local en Granada capital y la provincia y el resto del trámite se hace online, con firma digital FNMT."
+    "q": "¿Cuánto cobráis por el proyecto en Granada?",
+    "a": "Los honorarios de referencia son los de la tabla y se cierran por escrito antes de empezar. Nos desplazamos a ver el local en Granada capital y la provincia y el resto del trámite se hace online, con firma digital FNMT."
   },
   {
     "q": "¿Qué partidas incluye el precio total?",
@@ -121,7 +121,7 @@ export default function PrecioLicenciaActividadGranada() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Tabla orientativa de honorarios</h2>
-        <p className="mt-4 text-slate-600">Honorarios de referencia del proyecto técnico, iguales a los que aplicamos en Almería. No incluyen tasas municipales ni visado colegial.</p>
+        <p className="mt-4 text-slate-600">Honorarios de referencia del proyecto técnico. No incluyen tasas municipales ni visado colegial.</p>
         <div className="mt-8 overflow-x-auto">
           <table className="w-full border-collapse text-left text-sm">
             <thead>

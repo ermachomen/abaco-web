@@ -68,8 +68,6 @@ const serviceLd = {
   },
   areaServed: [
     { "@type": "AdministrativeArea", name: "Almería" },
-    { "@type": "AdministrativeArea", name: "Málaga" },
-    { "@type": "AdministrativeArea", name: "Murcia" },
   ],
   url: `${siteUrl}${path}`,
   description:
@@ -291,7 +289,7 @@ export default function LicenciaBarRestauranteAlmeria() {
         <ul className="mt-4 space-y-2 text-slate-700">
           <li>·{" "}<Link href="/licencia-de-actividad" className="text-sky-700 underline hover:no-underline">Licencia de actividad y apertura en Almería</Link></li>
           <li>·{" "}<Link href="/precio-licencia-actividad-almeria" className="text-sky-700 underline hover:no-underline">Cuánto cuesta una licencia de actividad en Almería</Link></li>
-          <li>·{" "}<Link href="/peritaciones-judiciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
+          <li>·{" "}<Link href="/informes-periciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
         </ul>
       </section>
 

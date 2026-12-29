@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     "q": "¿Tienes que venir a mi vivienda en Almería?",
-    "a": "El diagnóstico de humedades exige inspección presencial, que realizo en Almería capital y en toda la provincia, además de Granada, Málaga y Murcia. La redacción, las aclaraciones y la entrega del informe se gestionan online, con firma digital FNMT de plena validez ante juzgados, aseguradoras y administraciones."
+    "a": "El diagnóstico de humedades exige inspección presencial, que realizo en Almería capital y en toda la provincia. La redacción, las aclaraciones y la entrega del informe se gestionan online, con firma digital FNMT de plena validez ante juzgados, aseguradoras y administraciones."
   },
   {
     "q": "¿Cuánto cuesta y en cuánto tiempo tengo el informe?",
@@ -182,7 +182,7 @@ export default function Page() {
           <li>·{" "}<Link href="/perito-seguros-almeria" className="text-sky-700 underline hover:no-underline">Perito de seguros y daños por agua en Almería</Link></li>
           <li>·{" "}<Link href="/perito-ingeniero-industrial-almeria" className="text-sky-700 underline hover:no-underline">Perito ingeniero industrial en Almería</Link></li>
           <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">Tasaciones y valoraciones inmobiliarias en Almería</Link></li>
-          <li>·{" "}<Link href="/peritaciones-judiciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales de ámbito nacional</Link></li>
+          <li>·{" "}<Link href="/informes-periciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
         </ul>
       </section>
 

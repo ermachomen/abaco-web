@@ -18,8 +18,10 @@ export type PaginaCertificado = {
   intro: string[];
   bloques: [string, string][];
   faqs: [string, string][];
+  /** Apartados propios de la página: título y párrafos. */
+  apartados: [string, string[]][];
   zona: { "@type": string; name: string }[];
-  /** Solo en las páginas de zona: enlaces a otras páginas de la misma zona. */
+  /** Otras páginas: en las de zona, solo de la misma zona. */
   relacionados?: [string, string][];
 };
 
@@ -90,7 +92,7 @@ export default function CertificadoEnergetico({ p }: { p: PaginaCertificado }) {
       </nav>
 
       <section className="bg-slate-900 text-white">
-        <Hero3D modelo="casa">
+        <Hero3D modelo="certificado">
           <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{p.h1}</h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300">{p.entrada}</p>
           <div className="mt-8 flex flex-wrap gap-4">
@@ -134,6 +136,17 @@ export default function CertificadoEnergetico({ p }: { p: PaginaCertificado }) {
         </ol>
       </section>
 
+      <section className="mx-auto max-w-5xl space-y-14 px-6 pb-20 lg:px-8">
+        {p.apartados.map(([t, parrafos]) => (
+          <div key={t}>
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">{t}</h2>
+            <div className="mt-6 space-y-4 text-slate-700 leading-relaxed">
+              {parrafos.map((x) => <p key={x}>{x}</p>)}
+            </div>
+          </div>
+        ))}
+      </section>
+
       <section className="mx-auto max-w-5xl px-6 pb-20 lg:px-8">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Preguntas frecuentes</h2>
         <div className="mt-8 space-y-6">
@@ -168,7 +181,7 @@ export default function CertificadoEnergetico({ p }: { p: PaginaCertificado }) {
         </div>
       </section>
 
-      <SiteFooter telefono={TELEFONO_CERTIFICADOS} nacional={!p.relacionados} />
+      <SiteFooter telefono={TELEFONO_CERTIFICADOS} nacional={p.zona[0]["@type"] === "Country"} />
     </main>
   );
 }

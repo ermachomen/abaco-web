@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis en toda la provincia de Almería y cuánto cuesta legalizar la alta tensión?",
-    "a": "Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983. Tramitamos online con firma FNMT en toda España y nos desplazamos a Almería capital y provincia (y a Granada, Málaga y Murcia) para el reconocimiento del CT o de la línea. El coste depende de la potencia del transformador, de la tensión y de si va por ficha técnica o por proyecto; tras un estudio previo damos un presupuesto cerrado, sin variaciones posteriores."
+    "a": "Somos una oficina técnica de ingeniería con ingeniero colegiado desde 1983. Tramitamos online con firma FNMT y nos desplazamos a Almería capital y provincia para el reconocimiento del CT o de la línea. El coste depende de la potencia del transformador, de la tensión y de si va por ficha técnica o por proyecto; tras un estudio previo damos un presupuesto cerrado, sin variaciones posteriores."
   }
 ];
 
@@ -146,7 +146,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"La legalización de alta tensión es el conjunto de trámites que dejan en regla una instalación eléctrica que trabaja por encima de 1 kV: un centro de transformación (CT), una línea aérea o subterránea de alta tensión o la acometida propia de una industria o explotación agrícola. La normativa de referencia es el Reglamento sobre condiciones técnicas y garantías de seguridad en instalaciones de alta tensión (RD 337/2014, RAT) y sus instrucciones ITC-RAT, que exigen un proyecto firmado por ingeniero para ejecutar y poner en marcha este tipo de instalaciones. Afecta a naves y polígonos de Almería, invernaderos, bombeos de riego, plantas de manipulado y a cualquier consumo que se conecta en media tensión a la red de distribución."}</p>
-          <p>{"En Abaco Ingeniería somos oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años en instalaciones industriales. Redactamos el proyecto o la ficha técnica de un solo usuario, asumimos la dirección de obra, coordinamos el punto de conexión con la distribuidora y presentamos la puesta en servicio ante Industria de la Junta de Andalucía. Firmamos con certificado FNMT y tramitamos online en toda España, con desplazamiento presencial a Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
+          <p>{"En Abaco Ingeniería somos oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años en instalaciones industriales. Redactamos el proyecto o la ficha técnica de un solo usuario, asumimos la dirección de obra, coordinamos el punto de conexión con la distribuidora y presentamos la puesta en servicio ante Industria de la Junta de Andalucía. Firmamos con certificado FNMT y tramitamos online, con desplazamiento presencial a Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
         </div>
       </section>
 

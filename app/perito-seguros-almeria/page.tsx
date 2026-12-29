@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis de forma online o presencial en Almería?",
-    "a": "Las dos. Redactamos y firmamos el informe 100% online con firma digital FNMT, válida en toda España, y nos desplazamos a Almería capital y provincia para inspeccionar el siniestro cuando hace falta ver los daños in situ. También cubrimos Granada, Málaga y Murcia. La inspección presencial es especialmente importante en incendios y en maquinaria, donde el estado de las instalaciones aporta prueba."
+    "a": "Las dos. Redactamos y firmamos el informe 100% online con firma digital FNMT, y nos desplazamos a Almería capital y provincia para inspeccionar el siniestro cuando hace falta ver los daños in situ. La inspección presencial es especialmente importante en incendios y en maquinaria, donde el estado de las instalaciones aporta prueba."
   },
   {
     "q": "Mi coche es siniestro total y me ofrecen el valor venal, ¿puedo reclamar más?",
@@ -133,7 +133,7 @@ export default function Page() {
         <Hero3D modelo="siniestro">
           <p className="text-sm font-semibold uppercase tracking-wider text-sky-400">Almería · Oficina técnica · 100% online</p>
           <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Perito de seguros y contraperitaje en Almería</h1>
-          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"¿Discrepas de tu aseguradora tras un siniestro? Informe pericial de parte que firma un ingeniero técnico industrial colegiado desde 1983, para reclamar la indemnización justa por la vía del artículo 38 LCS o judicial. Online en toda España y presencial en Almería."}</p>
+          <p className="mt-6 max-w-2xl text-lg text-slate-300">{"¿Discrepas de tu aseguradora tras un siniestro? Informe pericial de parte que firma un ingeniero técnico industrial colegiado desde 1983, para reclamar la indemnización justa por la vía del artículo 38 LCS o judicial. Online y presencial en Almería."}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#contacto" className="rounded-xl bg-sky-500 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-400">Solicitar presupuesto</a>
             <a href="tel:+34687465486" className="rounded-xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800">Llamar 687 465 486</a>
@@ -145,7 +145,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Has tenido un siniestro y la indemnización que te ofrece tu compañía no cubre ni de lejos el daño real. Es la situación más frecuente en un seguro de daños: el perito de la aseguradora trabaja para la aseguradora, y tú te quedas sin una valoración técnica que defienda tus intereses. Abaco Ingeniería actúa como perito de seguros de parte: un ingeniero técnico industrial colegiado desde 1983 estudia tu siniestro, cuantifica el daño con criterio y emite un informe pericial con el que negociar de igual a igual o reclamar por la vía del artículo 38 de la Ley de Contrato de Seguro."}</p>
-          <p>{"Cubrimos incendios, daños por agua, fenómenos atmosféricos y averías en maquinaria e instalaciones industriales, además del sub-nicho de vehículos: siniestro total, valor venal frente a valor de mercado y discrepancias de tasación. Trabajamos 100% online con firma digital FNMT en toda España y nos desplazamos a Almería capital y provincia para inspeccionar el siniestro. El presupuesto es cerrado. Importante: como ingenieros somos competentes en instalaciones, industria y causa-origen de incendios, no en las competencias reservadas de la edificación."}</p>
+          <p>{"Cubrimos incendios, daños por agua, fenómenos atmosféricos y averías en maquinaria e instalaciones industriales, además del sub-nicho de vehículos: siniestro total, valor venal frente a valor de mercado y discrepancias de tasación. Trabajamos 100% online con firma digital FNMT y nos desplazamos a Almería capital y provincia para inspeccionar el siniestro. El presupuesto es cerrado. Importante: como ingenieros somos competentes en instalaciones, industria y causa-origen de incendios, no en las competencias reservadas de la edificación."}</p>
         </div>
       </section>
 
@@ -179,7 +179,7 @@ export default function Page() {
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           <li>·{" "}<Link href="/peritaciones-almeria" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales en Almería</Link></li>
-          <li>·{" "}<Link href="/peritaciones-judiciales" className="text-sky-700 underline hover:no-underline">Peritaje judicial en toda España</Link></li>
+          <li>·{" "}<Link href="/informes-periciales" className="text-sky-700 underline hover:no-underline">Peritaje judicial</Link></li>
           <li>·{" "}<Link href="/perito-humedades-vicios-ocultos-almeria" className="text-sky-700 underline hover:no-underline">Perito de humedades y vicios ocultos</Link></li>
           <li>·{" "}<Link href="/perito-ingeniero-industrial-almeria" className="text-sky-700 underline hover:no-underline">Perito ingeniero industrial en Almería</Link></li>
           <li>·{" "}<Link href="/tasaciones-almeria" className="text-sky-700 underline hover:no-underline">Tasaciones y valoraciones en Almería</Link></li>

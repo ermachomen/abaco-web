@@ -107,7 +107,7 @@ const bloques = [
   },
   {
     "titulo": "Cómo trabajamos en Almería",
-    "cuerpo": "Estudio previo para orientar valor y plazo, y presupuesto cerrado antes de empezar, sin sorpresas. El trabajo es cien por cien online con firma digital FNMT válida en toda España, con desplazamiento presencial a la capital y la provincia cuando la nave, el invernadero o la finca requieren visita e inspección. Más de cuarenta años de ejercicio colegiado y trato directo con el ingeniero que firma, no con un centro de llamadas. Puede consultar los precios orientativos por tipo de inmueble antes de decidir."
+    "cuerpo": "Estudio previo para orientar valor y plazo, y presupuesto cerrado antes de empezar, sin sorpresas. El trabajo es cien por cien online con firma digital FNMT, con desplazamiento presencial a la capital y la provincia cuando la nave, el invernadero o la finca requieren visita e inspección. Más de cuarenta años de ejercicio colegiado y trato directo con el ingeniero que firma, no con un centro de llamadas. Puede consultar los precios orientativos por tipo de inmueble antes de decidir."
   }
 ];
 

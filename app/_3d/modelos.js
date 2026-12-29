@@ -59,7 +59,7 @@ const creaVisor=({requestAnimationFrame,IntersectionObserver,ResizeObserver})=>f
  function pinta(){if(!W)return;g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);g.lineCap='round';
   g.lineWidth=1;for(let i=-5;i<=5;i++){const t=i*.4,f=.16*(1-Math.abs(i)/6.5);g.strokeStyle=`rgba(120,150,255,${f})`;for(const q of [[t,-2,t,2],[-2,t,2,t]]){const a=pt(q[0],q[1],0),b=pt(q[2],q[3],0);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}
   opts.dibuja(g,pt)}
- function bucle(t){raf=0;const dt=Math.min(.05,(t-ult)/1000||0);ult=t;if(arr)yawD=null;if(yawD!==null){yaw+=(yawD-yaw)*(RM?1:Math.min(1,dt*4));if(Math.abs(yawD-yaw)<.02)yawD=null}else if(!RM&&!arr)yaw+=vel*dt;const sigue=opts.paso(dt);pinta();if(vis&&(!RM||sigue||arr))raf=requestAnimationFrame(bucle)}
+ function bucle(t){raf=0;const dt=Math.min(.05,(t-ult)/1000||0);ult=t;if(arr)yawD=null;if(yawD!==null){yaw+=(yawD-yaw)*(RM?1:Math.min(1,dt*4));if(Math.abs(yawD-yaw)<.02)yawD=null}else if(!RM&&!arr){const d=yaw-opts.yaw;if(opts.vaiven&&Math.abs(d)>opts.vaiven)vel=-Math.sign(d)*Math.abs(vel);yaw+=vel*dt}const sigue=opts.paso(dt);pinta();if(vis&&(!RM||sigue||arr))raf=requestAnimationFrame(bucle)}
  const pide=()=>{if(!raf&&vis){ult=performance.now();raf=requestAnimationFrame(bucle)}};
  new ResizeObserver(med).observe(cv);new IntersectionObserver(e=>{vis=e[0].isIntersecting;pide()}).observe(cv);
  if(opts.girar){cv.onpointerdown=e=>{arr=[e.clientX,yaw];cv.setPointerCapture(e.pointerId);pide()};cv.onpointermove=e=>{if(arr)yaw=arr[1]+(e.clientX-arr[0])*.008};cv.onpointerup=cv.onpointercancel=()=>{arr=null}}
@@ -97,4 +97,21 @@ function invernadero(){const o=[],n=3,an=.52,l=1.3,h=.42;
  for(const s of [-.78,.78])lin(o,[-l,s,0],[l,s,0],0,1.4,4);for(const x of [-l,l])lin(o,[x,-.78,0],[x,.78,0],0,1.3,2);poli(o,[[l,-.14,0],[l,-.14,.36],[l,.14,.36],[l,.14,0]],0,1.6,false);
  const P=[[-1.78,-1.02],[1.6,-1.06],[1.66,1.04],[-1.72,1.1]];for(let i=0;i<4;i++){const p=P[i],q=P[(i+1)%4],m=13;for(let j=0;j<m;j++){const t=j/m,u=t+.6/m;lin(o,[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t,0],[p[0]+(q[0]-p[0])*u,p[1]+(q[1]-p[1])*u,0],2,2.2)}lin(o,[p[0],p[1],0],[p[0],p[1],.16],2,2.6)}
  return o}
-export { L, A, E, C, COL, lin, poli, caja, nave, siniestro, furgo, casa, local, coche, invernadero, creaVisor, traza };
+/* Casa y, a su lado, la escala de siete flechas de la etiqueta energética (verde arriba, rojo abajo). Octavo elemento: color propio. */
+const LETRAS=[[0,190,96],[88,206,74],[186,222,52],[255,226,40],[255,178,40],[255,122,44],[255,66,66]];
+function certificado(){const o=[],x0=-1.5,x1=-.3,b=.5,h=.62,R=1.06,xm=(x0+x1)/2;
+ for(const y of [-b,b]){poli(o,[[x0,y,0],[x1,y,0],[x1,y,h],[x0,y,h]],0,1.8)}
+ for(const x of [x0,x1]){for(const z of [0,h])lin(o,[x,-b,z],[x,b,z],0,1.8);lin(o,[x,-b,h],[x,0,R],0,1.8);lin(o,[x,b,h],[x,0,R],0,1.8)}
+ lin(o,[x0-.07,0,R],[x1+.07,0,R],0,2);for(const s of [-1,1]){lin(o,[x0-.07,s*(b+.08),h-.07],[x1+.07,s*(b+.08),h-.07],0,1.8);for(const x of [x0-.07,x1+.07])lin(o,[x,s*(b+.08),h-.07],[x,0,R],0,1.6);for(const t of [.33,.66])lin(o,[x0-.07,s*b*(1-t),h+(R-h)*t],[x1+.07,s*b*(1-t),h+(R-h)*t],0,.6)}
+ for(const s of [-b,b]){for(const x of [x0+.12,x1-.4]){poli(o,[[x,s,.2],[x+.28,s,.2],[x+.28,s,.46],[x,s,.46]],0,1.4);lin(o,[x+.14,s,.2],[x+.14,s,.46],0,.8)}poli(o,[[xm-.09,s,0],[xm-.09,s,.42],[xm+.09,s,.42],[xm+.09,s,0]],0,1.4,false)}
+ caja(o,x0+.2,-.32,.8,.13,.13,.36,0,1.2);
+ const f=.08,al=.13;LETRAS.forEach((c,i)=>{const z=1.2-i*.185,l=.5+i*.115,X=.12,p=y=>[[X,y,z],[X+l,y,z],[X+l+.09,y,z+al/2],[X+l,y,z+al],[X,y,z+al]],q=[];
+  poli(q,p(-f),1,2.2);poli(q,p(f),1,2.2);p(-f).forEach((v,k)=>lin(q,v,p(f)[k],1,1.4));
+  for(const y of [-f,f])for(let k=1;k<6;k++){const u=k/6;lin(q,[X,y,z+al*u],[X+l+.09*(1-Math.abs(2*u-1)),y,z+al*u],1,1.8)}
+  q.forEach(v=>{v[8]=c;o.push(v)})});
+ const onda=(a,d,n)=>{const P=[];for(let k=0;k<=14;k++){const t=k/14,w=.035*Math.sin(t*12.566);P.push([a[0]+d[0]*t+n[0]*w,a[1]+d[1]*t+n[1]*w,a[2]+d[2]*t+n[2]*w])}poli(o,P,2,2.2,false);const e=P[14];for(const s of [-1,1])lin(o,e,[e[0]-d[0]*.22+n[0]*s*.05,e[1]-d[1]*.22+n[1]*s*.05,e[2]-d[2]*.22+n[2]*s*.05],2,2.2)};
+ for(const x of [x0+.5,x0+.8,x0+1.08])for(const s of [-1,1])onda([x,s*.2,.95],[0,s*.1,.36],[1,0,0]);
+ for(const s of [-1,1])for(const x of [x0+.26,x1-.26])onda([x,s*(b+.03),.34],[0,s*.38,.04],[1,0,0]);
+ onda([x0-.03,0,.4],[-.36,0,.04],[0,1,0]);
+ return o}
+export { certificado, L, A, E, C, COL, lin, poli, caja, nave, siniestro, furgo, casa, local, coche, invernadero, creaVisor, traza };

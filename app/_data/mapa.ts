@@ -97,5 +97,7 @@ export const PAGINAS: [string, [string, string][]][] = [
   ["Certificados energéticos", [
     ["Certificado de eficiencia energética", "/certificado-eficiencia-energetica"],
     ["Certificado energético en Almería", "/certificado-eficiencia-energetica-almeria"],
+    ["Certificado energético en Granada", "/certificado-eficiencia-energetica-granada"],
+    ["Certificado energético en Málaga", "/certificado-eficiencia-energetica-malaga"],
   ]],
 ];

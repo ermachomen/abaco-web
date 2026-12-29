@@ -1,7 +1,7 @@
 import Link from "next/link";
 import "../portada.css";
 import {
-  CITIES,
+  enlacesCiudad,
   CITY_CONTEXT,
   CITY_EXTRA_LINKS,
   CITY_EXTRA_SECTION,
@@ -134,7 +134,7 @@ export default function LicenciaCiudad({ citySlug, negocios }: { citySlug: strin
             <h2>Tramitación sin desplazamientos, estés donde estés</h2>
             <div>
               <p>
-                Abaco Ingeniería trabaja en toda España. La documentación se envía por correo electrónico y se firma
+                La documentación se envía por correo electrónico y se firma
                 digitalmente con FNMT, con plena validez ante cualquier ayuntamiento, juzgado, ITV o Jefatura Provincial
                 de Tráfico. No necesitas desplazarte: si hay que ver el local o el vehículo, vamos nosotros.
               </p>
@@ -164,12 +164,9 @@ export default function LicenciaCiudad({ citySlug, negocios }: { citySlug: strin
                 </ul>
               </>
             )}
-            <h2>{config.nombre} en otras ciudades</h2>
-            <p>También trabajamos en estas provincias. ¿Eres de otra? Igualmente trabajamos contigo: el servicio es 100% online.</p>
+            <h2>Otros servicios en {city.nombre}</h2>
             <ul className="enl">
-              {CITIES.filter((c) => c.slug !== citySlug).map((c) => (
-                <li key={c.slug}><Link href={`${config.pathPrefix}${c.slug}`}>{config.nombreCorto} en {c.nombre}</Link></li>
-              ))}
+              {enlacesCiudad(SERVICIO, city).map((l) => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}
             </ul>
           </div>
         </section>

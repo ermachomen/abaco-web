@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     "q": "Os desplazáis fuera de Almería capital?",
-    "a": "Sí. Cubrimos toda la provincia de Almería con desplazamiento presencial, incluido el poniente y el levante almeriense, y también Granada, Málaga y Murcia. Para el resto de España valoramos cada caso, porque en accidentes la inspección presencial suele ser determinante."
+    "a": "Sí. Cubrimos toda la provincia de Almería con desplazamiento presencial, incluido el poniente y el levante almeriense."
   }
 ];
 
@@ -145,7 +145,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Después de un accidente, lo que decide la responsabilidad no es la versión de cada parte: es la reconstrucción técnica de lo que falló. Como ingeniero técnico industrial colegiado desde 1983, peritamos accidentes laborales, accidentes con maquinaria y equipos de trabajo, accidentes por fallo de instalación y accidentes de tráfico con componente técnica. El informe establece la secuencia de los hechos, identifica la causa y determina si hubo defecto de diseño, de ejecución, de mantenimiento o de uso, que es exactamente lo que discuten el juzgado, la mutua y la aseguradora."}</p>
-          <p>{"Trabajamos como perito de parte, contratados por el accidentado, la empresa o su abogado, y también por designación judicial. Actuamos igual del lado de quien reclama que de quien se defiende de una reclamación que considera injusta: el criterio técnico es el mismo. Desplazamiento a toda la provincia para la inspección, y firma digital FNMT para el resto de España. Estudio previo y presupuesto cerrado antes de empezar."}</p>
+          <p>{"Trabajamos como perito de parte, contratados por el accidentado, la empresa o su abogado, y también por designación judicial. Actuamos igual del lado de quien reclama que de quien se defiende de una reclamación que considera injusta: el criterio técnico es el mismo. Desplazamiento a toda la provincia para la inspección, y firma digital FNMT. Estudio previo y presupuesto cerrado antes de empezar."}</p>
         </div>
       </section>
 
@@ -181,7 +181,7 @@ export default function Page() {
           <li>·{" "}<Link href="/perito-ingeniero-industrial-almeria" className="text-sky-700 underline hover:no-underline">Perito ingeniero industrial en Almería</Link></li>
           <li>·{" "}<Link href="/perito-incendios-almeria" className="text-sky-700 underline hover:no-underline">Perito de causa y origen de incendios</Link></li>
           <li>·{" "}<Link href="/perito-seguros-almeria" className="text-sky-700 underline hover:no-underline">Perito de seguros y contraperitaje</Link></li>
-          <li>·{" "}<Link href="/peritaciones-judiciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
+          <li>·{" "}<Link href="/informes-periciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
           <li>·{" "}<Link href="/peritaciones-almeria" className="text-sky-700 underline hover:no-underline">Peritaciones técnicas en Almería</Link></li>
         </ul>
       </section>

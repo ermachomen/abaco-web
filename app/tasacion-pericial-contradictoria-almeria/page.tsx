@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Trabajáis en Almería y de forma online?",
-    "a": "Somos una oficina técnica de ingeniería, con ingeniero técnico industrial colegiado desde 1983 y más de cuarenta años de experiencia. Firmamos con certificado digital FNMT, así que tramitamos el 100% online en toda España y nos desplazamos a inspeccionar el inmueble en Almería capital y provincia, como El Ejido, Roquetas de Mar, Níjar o Huércal-Overa, y también a Granada, Málaga y Murcia. Estudio previo y respuesta en menos de 24 horas en el 670 60 78 30."
+    "a": "Somos una oficina técnica de ingeniería, con ingeniero técnico industrial colegiado desde 1983 y más de cuarenta años de experiencia. Firmamos con certificado digital FNMT, así que tramitamos el 100% online y nos desplazamos a inspeccionar el inmueble en Almería capital y provincia, como El Ejido, Roquetas de Mar, Níjar o Huércal-Overa. Estudio previo y respuesta en menos de 24 horas en el 670 60 78 30."
   }
 ];
 

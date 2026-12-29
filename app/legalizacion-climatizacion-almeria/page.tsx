@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     "q": "¿Tramitáis solo en Almería capital?",
-    "a": "No. Somos una oficina técnica de ingeniería y tramitamos el 100% online con firma FNMT en toda España. Nos desplazamos de forma presencial a Almería capital y a la provincia (El Ejido, Roquetas, Níjar, Vera, el Poniente y el Levante) y también a Granada, Málaga y Murcia cuando hay que medir la instalación."
+    "a": "No. Somos una oficina técnica de ingeniería y tramitamos el 100% online con firma FNMT. Nos desplazamos de forma presencial a Almería capital y a la provincia (El Ejido, Roquetas, Níjar, Vera, el Poniente y el Levante) cuando hay que medir la instalación."
   }
 ];
 
@@ -146,7 +146,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Tengo que legalizar mi aire acondicionado: es la primera duda de cualquier comercio, oficina o vivienda de Almería que instala frío o calor, y la respuesta depende de la potencia térmica. El Reglamento de Instalaciones Térmicas en los Edificios (RITE, RD 1027/2007, actualizado por el RD 178/2021) considera instalación térmica cualquier equipo destinado al bienestar de las personas: aire acondicionado, bomba de calor, aerotermia o climatización. Por debajo de 5 kW no hay que presentar documentación; a partir de esa cifra la instalación queda sujeta y hay que registrarla ante Industria. Un split doméstico de 3,5 kW no obliga, pero varios equipos que sumen más de 5 kW en un mismo local sí lo requieren."}</p>
-          <p>{"En Abaco Ingeniería somos oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años en legalizaciones. Redactamos la memoria técnica o el proyecto RITE según los kilovatios de tu instalación, emitimos el certificado y tramitamos la puesta en servicio ante la Delegación de Industria de la Junta de Andalucía. Firmamos con certificado digital FNMT, así que trabajamos el 100% online en toda España y nos desplazamos a tu local o nave en Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
+          <p>{"En Abaco Ingeniería somos oficina técnica dirigida por un ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años en legalizaciones. Redactamos la memoria técnica o el proyecto RITE según los kilovatios de tu instalación, emitimos el certificado y tramitamos la puesta en servicio ante la Delegación de Industria de la Junta de Andalucía. Firmamos con certificado digital FNMT, así que trabajamos el 100% online y nos desplazamos a tu local o nave en Almería capital y provincia. Estudio previo y presupuesto cerrado, sin sorpresas."}</p>
         </div>
       </section>
 

@@ -52,8 +52,8 @@ const faqs = [
     "a": "Depende del tipo de actividad, la superficie y las instalaciones. Para un local pequeño, el proyecto técnico suele oscilar entre 600 € y 1.200 €. Para hostelería con cocina, talleres o locales con música puede superar los 2.000 €. A eso se suman las tasas del Ayuntamiento y, si procede, el visado colegial."
   },
   {
-    "q": "¿Cobráis lo mismo en Málaga que en Almería?",
-    "a": "Sí. Los honorarios del proyecto son los mismos que aplicamos en Almería. Nos desplazamos a ver el local en Málaga capital y la provincia y el resto del trámite se hace online, con firma digital FNMT."
+    "q": "¿Cuánto cobráis por el proyecto en Málaga?",
+    "a": "Los honorarios de referencia son los de la tabla y se cierran por escrito antes de empezar. Nos desplazamos a ver el local en Málaga capital y la provincia y el resto del trámite se hace online, con firma digital FNMT."
   },
   {
     "q": "¿Qué partidas incluye el precio total?",
@@ -121,7 +121,7 @@ export default function PrecioLicenciaActividadMalaga() {
 
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Tabla orientativa de honorarios</h2>
-        <p className="mt-4 text-slate-600">Honorarios de referencia del proyecto técnico, iguales a los que aplicamos en Almería. No incluyen tasas municipales ni visado colegial.</p>
+        <p className="mt-4 text-slate-600">Honorarios de referencia del proyecto técnico. No incluyen tasas municipales ni visado colegial.</p>
         <div className="mt-8 overflow-x-auto">
           <table className="w-full border-collapse text-left text-sm">
             <thead>
@@ -188,7 +188,6 @@ export default function PrecioLicenciaActividadMalaga() {
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
             <li>·{" "}<Link href="/licencia-actividad-malaga" className="text-sky-700 underline hover:no-underline">Licencia de apertura en Málaga y Costa del Sol: trámites</Link></li>
             <li>·{" "}<Link href="/licencia-bar-restaurante-malaga" className="text-sky-700 underline hover:no-underline">Licencia de bar en Málaga</Link></li>
-            <li>·{" "}<Link href="/licencia-actividad-velez-malaga" className="text-sky-700 underline hover:no-underline">Licencia de apertura en Vélez-Málaga</Link></li>
         </ul>
       </section>
 
@@ -209,7 +208,6 @@ export default function PrecioLicenciaActividadMalaga() {
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           <li>·{" "}<Link href="/licencia-actividad-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad y apertura en Málaga"}</Link></li>
           <li>·{" "}<Link href="/licencia-bar-restaurante-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de bar o restaurante en Málaga"}</Link></li>
-          <li>·{" "}<Link href="/licencia-actividad-velez-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de apertura en Vélez-Málaga"}</Link></li>
           <li>·{" "}<Link href="/proyecto-de-actividad" className="text-sky-700 underline hover:no-underline">{"Proyecto de actividad"}</Link></li>
         </ul>
       </section>

@@ -83,7 +83,7 @@ export function serviciosMunicipio(slug: string, nombre: string): { titulo: stri
       titulo: `Perito en ${nombre}`,
       texto: t.peritaciones,
       enlaces: [
-        { href: "/peritaciones-almeria", label: "Peritaciones en Almería" },
+        { href: "/peritaciones-almeria", label: "Peritaciones judiciales" },
         { href: "/perito-incendios-almeria", label: "Perito de incendios" },
         { href: "/perito-seguros-almeria", label: "Perito de seguros" },
       ],
@@ -103,10 +103,11 @@ export function serviciosMunicipio(slug: string, nombre: string): { titulo: stri
       enlaces: [
         slug === "el-ejido" || slug === "nijar"
           ? { href: `/tasaciones-${slug}`, label: `Tasaciones en ${nombre}` }
-          : { href: "/tasaciones-almeria", label: "Tasaciones en Almería" },
+          : { href: "/tasaciones-almeria", label: "Tasaciones periciales" },
         { href: "/tasacion-herencia-divorcio-almeria", label: "Tasación para herencia o divorcio" },
         { href: "/tasacion-vehiculos-almeria", label: "Tasación de vehículos" },
         { href: "/precio-tasacion-almeria", label: "Precio de una tasación" },
+        { href: "/certificado-eficiencia-energetica-almeria", label: "Certificado energético" },
       ],
     },
     {

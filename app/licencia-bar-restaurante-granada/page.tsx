@@ -182,7 +182,6 @@ export default function Page() {
           <li>·{" "}<Link href="/licencia-actividad-granada" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad y apertura en Granada"}</Link></li>
           <li>·{" "}<Link href="/proyecto-de-actividad" className="text-sky-700 underline hover:no-underline">{"Proyecto de actividad"}</Link></li>
           <li>·{" "}<Link href="/licencia-de-actividad" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad"}</Link></li>
-          <li>·{" "}<Link href="/licencia-bar-restaurante-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de bar o restaurante en Málaga"}</Link></li>
         </ul>
       </section>
 

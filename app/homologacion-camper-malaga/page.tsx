@@ -71,7 +71,7 @@ const faqs = [
     "a": "El art. 8.1 del RD 866/2010 obliga al titular del vehículo, o a la persona que él autorice, a presentarlo a inspección técnica en un plazo máximo de quince días, aportando la documentación que determina el Manual de Reformas. Por eso el expediente (proyecto, certificados y demás) debe estar preparado antes de terminar la obra, no después. Si aún no has empezado, es el mejor momento para consultarnos."
   },
   {
-    "q": "¿Tengo que llevar la furgoneta a Almería para homologarla?",
+    "q": "¿Tengo que llevar la furgoneta a algún sitio para homologarla?",
     "a": "No. Nos desplazamos a ver tu furgoneta en la provincia de Málaga, ya esté en la Costa del Sol, la Axarquía, Antequera, Ronda o el Valle del Guadalhorce, y el resto del trámite lo hacemos online, con firma digital con certificado FNMT. Empezamos con un estudio previo y te damos un presupuesto cerrado antes de arrancar."
   }
 ];
@@ -182,7 +182,6 @@ export default function Page() {
           <li>·{" "}<Link href="/homologacion-vehiculos-malaga" className="text-sky-700 underline hover:no-underline">{"Homologación de vehículos en Málaga"}</Link></li>
           <li>·{" "}<Link href="/ficha-tecnica-reducida-malaga" className="text-sky-700 underline hover:no-underline">{"Ficha técnica reducida en Málaga"}</Link></li>
           <li>·{" "}<Link href="/homologacion-reforma-vehiculo" className="text-sky-700 underline hover:no-underline">{"Reformas de vehículos y códigos de reforma"}</Link></li>
-          <li>·{" "}<Link href="/homologacion-camper-granada" className="text-sky-700 underline hover:no-underline">{"Homologar camper en Granada"}</Link></li>
           <li>·{" "}<Link href="/fichas-tecnicas" className="text-sky-700 underline hover:no-underline">{"Fichas técnicas y homologaciones"}</Link></li>
         </ul>
       </section>

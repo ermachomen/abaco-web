@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     "q": "Trabajan fuera de Almería capital?",
-    "a": "Sí. Cubrimos toda la provincia de Almería con desplazamiento presencial, además de Granada, Málaga y Murcia. Para el resto de España el peritaje y la firma del informe se gestionan de forma 100 por cien online con certificado digital FNMT."
+    "a": "Sí. Cubrimos toda la provincia de Almería con desplazamiento presencial."
   }
 ];
 
@@ -145,7 +145,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Un incendio de origen eléctrico en un cuadro, una línea o una máquina no se explica solo, se demuestra. Abaco Ingeniería es un perito de causa y origen de incendios en Almería especializado en peritaje forense industrial de siniestros eléctricos: reconstruimos el foco de ignición, seguimos el patrón de propagación de las llamas y analizamos los restos de conductores, protecciones y cuadros para determinar si el origen fue una sobrecarga, un cortocircuito, un defecto de aislamiento o una mala ejecución de la instalación. Con más de 40 años de colegiación como ingeniero técnico industrial, el informe se redacta con el rigor técnico que exigen aseguradoras y juzgados, útil tanto para reclamar la indemnización como para depurar responsabilidades del instalador, mantenedor o fabricante."}</p>
-          <p>{"El peritaje se apoya en inspección ocular del siniestro, fotografía técnica del patrón de calcinación, toma de restos de cableado y elementos de protección, y contraste con la instalación eléctrica original (REBT, boletines, mantenimientos). Trabajamos como perito de parte para el asegurado o la aseguradora y también con designación judicial, con ratificación en sala si el procedimiento lo requiere. Firmamos el informe con certificado digital FNMT, lo que permite gestionar todo el proceso online desde cualquier punto de España, con desplazamiento presencial a Almería capital y provincia, Granada, Málaga y Murcia. Estudio previo y presupuesto cerrado antes de empezar."}</p>
+          <p>{"El peritaje se apoya en inspección ocular del siniestro, fotografía técnica del patrón de calcinación, toma de restos de cableado y elementos de protección, y contraste con la instalación eléctrica original (REBT, boletines, mantenimientos). Trabajamos como perito de parte para el asegurado o la aseguradora y también con designación judicial, con ratificación en sala si el procedimiento lo requiere. Firmamos el informe con certificado digital FNMT, lo que permite gestionar todo el proceso online, con desplazamiento presencial a Almería capital y provincia. Estudio previo y presupuesto cerrado antes de empezar."}</p>
         </div>
       </section>
 
@@ -181,7 +181,7 @@ export default function Page() {
           <li>·{" "}<Link href="/perito-ingeniero-industrial-almeria" className="text-sky-700 underline hover:no-underline">Perito ingeniero industrial en Almería</Link></li>
           <li>·{" "}<Link href="/legalizacion-contra-incendios-almeria" className="text-sky-700 underline hover:no-underline">Legalización de instalaciones contra incendios</Link></li>
           <li>·{" "}<Link href="/perito-seguros-almeria" className="text-sky-700 underline hover:no-underline">Perito de seguros en Almería</Link></li>
-          <li>·{" "}<Link href="/peritaciones-judiciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
+          <li>·{" "}<Link href="/informes-periciales" className="text-sky-700 underline hover:no-underline">Peritaciones judiciales</Link></li>
           <li>·{" "}<Link href="/peritaciones-almeria" className="text-sky-700 underline hover:no-underline">Peritaciones técnicas en Almería</Link></li>
         </ul>
       </section>

@@ -181,7 +181,6 @@ export default function Page() {
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           <li>·{" "}<Link href="/homologacion-vehiculos-granada" className="text-sky-700 underline hover:no-underline">{"Homologación de vehículos en Granada"}</Link></li>
           <li>·{" "}<Link href="/homologacion-reforma-vehiculo" className="text-sky-700 underline hover:no-underline">{"Reformas de vehículos y códigos de reforma"}</Link></li>
-          <li>·{" "}<Link href="/homologacion-camper-malaga" className="text-sky-700 underline hover:no-underline">{"Homologar camper en Málaga"}</Link></li>
           <li>·{" "}<Link href="/fichas-tecnicas" className="text-sky-700 underline hover:no-underline">{"Fichas técnicas y homologaciones"}</Link></li>
         </ul>
       </section>

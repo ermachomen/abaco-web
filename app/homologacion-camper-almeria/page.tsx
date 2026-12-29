@@ -144,7 +144,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-8">
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>{"Convertir una furgoneta en camper sin regularizarla en la ficha técnica es circular al margen de la ley: en la próxima ITV la reforma sale a la luz y el vehículo queda desfavorable. En Abaco Ingeniería, homologamos tu camperización de principio a fin conforme al Manual de Reformas de Vehículos y el RD 866/2010. Redactamos el proyecto técnico, coordinamos los certificados de instalación y preparamos la ITV de reforma para que tu furgoneta pase a clasificarse como vivienda o autocaravana. Ingeniero técnico industrial colegiado desde 1983, con más de cuarenta años tramitando reformas en Almería capital y provincia."}</p>
-          <p>{"Trabajamos de dos formas: 100% online con firma digital FNMT, válida en toda España, o con desplazamiento presencial a tu localidad para ver la furgoneta cuando el caso lo requiere. Cada trabajo arranca con un estudio previo en el que revisamos fotos y datos del vehículo, te decimos qué es homologable y qué no, y cerramos un presupuesto cerrado sin sorpresas. Nada de tarifas por horas ni sobrecostes de última hora. Cuéntanos qué has montado o qué quieres montar y te respondemos en menos de 24 horas."}</p>
+          <p>{"Trabajamos de dos formas: 100% online con firma digital FNMT, o con desplazamiento presencial a tu localidad para ver la furgoneta cuando el caso lo requiere. Cada trabajo arranca con un estudio previo en el que revisamos fotos y datos del vehículo, te decimos qué es homologable y qué no, y cerramos un presupuesto cerrado sin sorpresas. Nada de tarifas por horas ni sobrecostes de última hora. Cuéntanos qué has montado o qué quieres montar y te respondemos en menos de 24 horas."}</p>
         </div>
       </section>
 
@@ -177,7 +177,7 @@ export default function Page() {
       <section className="mx-auto max-w-5xl px-6 pb-16 lg:px-8">
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
-          <li>·{" "}<Link href="/homologacion-reforma-vehiculo" className="text-sky-700 underline hover:no-underline">Homologación de reformas de vehículos (ámbito nacional)</Link></li>
+          <li>·{" "}<Link href="/homologacion-reforma-vehiculo" className="text-sky-700 underline hover:no-underline">Homologación de reformas de vehículos</Link></li>
           <li>·{" "}<Link href="/homologacion-vehiculos-almeria" className="text-sky-700 underline hover:no-underline">Homologación de vehículos en Almería</Link></li>
           <li>·{" "}<Link href="/ficha-tecnica-reducida-almeria" className="text-sky-700 underline hover:no-underline">Ficha técnica reducida en Almería</Link></li>
           <li>·{" "}<Link href="/homologacion-enganche-remolque-almeria" className="text-sky-700 underline hover:no-underline">Homologar enganche o remolque en Almería</Link></li>

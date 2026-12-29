@@ -180,7 +180,6 @@ export default function Page() {
         <h2 className="text-2xl font-bold">Servicios relacionados</h2>
         <ul className="mt-4 grid gap-2 text-slate-700 md:grid-cols-2">
           <li>·{" "}<Link href="/licencia-actividad-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad y apertura en Málaga"}</Link></li>
-          <li>·{" "}<Link href="/licencia-actividad-velez-malaga" className="text-sky-700 underline hover:no-underline">{"Licencia de apertura en Vélez-Málaga"}</Link></li>
           <li>·{" "}<Link href="/proyecto-de-actividad" className="text-sky-700 underline hover:no-underline">{"Proyecto de actividad"}</Link></li>
           <li>·{" "}<Link href="/licencia-de-actividad" className="text-sky-700 underline hover:no-underline">{"Licencia de actividad"}</Link></li>
         </ul>
