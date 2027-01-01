@@ -231,14 +231,14 @@ export default function WhatsAppWidget() {
         </div>
       )}
 
-      {/* ── Botón flotante (FAB) ── */}
+      {/* ── Botón flotante (FAB): en móvil, solo el icono ── */}
       <button
         ref={fabRef}
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-label={open ? "Cerrar chat de WhatsApp" : "Abrir chat de WhatsApp"}
-        className="flotante fixed bottom-6 right-4 z-[60] flex items-center gap-2 rounded-full bg-green-500 px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-green-500/40 transition hover:scale-105 hover:bg-green-600 sm:right-6"
+        className="flotante fixed bottom-6 right-4 z-[60] flex h-14 w-14 items-center justify-center gap-2 rounded-full bg-green-500 text-sm font-semibold text-white shadow-xl shadow-green-500/40 transition hover:scale-105 hover:bg-green-600 sm:right-6 md:h-auto md:w-auto md:px-5 md:py-3"
       >
         {open ? (
           <>
@@ -250,16 +250,16 @@ export default function WhatsAppWidget() {
               strokeWidth="2.5"
               strokeLinecap="round"
               aria-hidden="true"
-              className="h-5 w-5"
+              className="h-7 w-7 md:h-5 md:w-5"
             >
               <path d="M6 6l12 12M18 6L6 18" />
             </svg>
-            Cerrar
+            <span className="hidden md:inline">Cerrar</span>
           </>
         ) : (
           <>
-            <WhatsAppGlyph className="h-5 w-5 shrink-0" />
-            WhatsApp
+            <WhatsAppGlyph className="h-[30px] w-[30px] shrink-0 md:h-5 md:w-5" />
+            <span className="hidden md:inline">WhatsApp</span>
           </>
         )}
       </button>
